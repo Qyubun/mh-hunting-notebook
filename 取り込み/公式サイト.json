@@ -1,0 +1,147 @@
+{
+ "説明": "シリーズ一覧の「公式サイト」ボタンの行き先。出典: カプコン公式「タイトルラインナップ」(https://www.monsterhunter.com/ja/lineup/) から辿り、ブラウザで開けることを確かめたものだけ。見つからなかった作品（フロンティア＝メンテナンス表示のみ、スピリッツ、メダルハンティング、エクスプロア、Netflix版など）は書いていない",
+ "確認日": "2026-12-03",
+ "サイト": {
+  "モンスターハンター": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンターG": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunterg/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター2（ドス）": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter2/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター3（トライ）": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter3/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター3（トライ）G": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter3g/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ（3DS版）"
+  },
+  "モンスターハンター4": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter4/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター4G": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter4g/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンタークロス": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunter-cross/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンターダブルクロス": {
+   "url": "https://www.monsterhunter.com/xx/",
+   "確認日": "2026-12-03",
+   "メモ": "Nintendo Switch Ver. の公式サイト（3DS版は /xx/3ds/）"
+  },
+  "モンスターハンター:ワールド": {
+   "url": "https://www.monsterhunter.com/world/",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターワールド:アイスボーン": {
+   "url": "https://www.monsterhunter.com/world/",
+   "確認日": "2026-12-03",
+   "メモ": "ワールドと同じサイト"
+  },
+  "モンスターハンターライズ": {
+   "url": "https://www.monsterhunter.com/rise/platform.html",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターライズ:サンブレイク": {
+   "url": "https://www.monsterhunter.com/rise-sunbreak/platform.html",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターワイルズ": {
+   "url": "https://www.monsterhunter.com/wilds/ja-jp/",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターワイルズ：アセンダンス": {
+   "url": "https://www.monsterhunter.com/wilds-ascendance/ja-jp/",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンター ポータブル": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunterportable/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンターポータブル 2nd": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunterportable2nd/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンターポータブル 2nd G": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunterportable2ndg/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンターポータブル 3rd": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monsterhunterportable3rd/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター ストーリーズ": {
+   "url": "https://www.monsterhunter.com/stories/ja-jp/",
+   "確認日": "2026-12-03",
+   "メモ": "今のページは HD 版（Switch・PS4・Steam）"
+  },
+  "モンスターハンターストーリーズ2 〜破滅の翼〜": {
+   "url": "https://www.monsterhunter.com/stories2/ja/",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターストーリーズ3 〜運命の双竜〜": {
+   "url": "https://www.monsterhunter.com/stories3/ja-jp/",
+   "確認日": "2026-12-03"
+  },
+  "モンハン日記 ぽかぽかアイルー村": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monhannikki-pokapokaairoumura/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンハン日記 ぽかぽかアイルー村G": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monhannikki-pokapokaairoumurag/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンハン日記 ぽかぽかアイルー村DX": {
+   "url": "https://www.capcom-games.com/product/ja-jp/monhannikki-pokapokaairoumuradx/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "アイルーでパズルー": {
+   "url": "https://www.capcom-games.com/product/ja-jp/airoudepuzzle/",
+   "確認日": "2026-12-03",
+   "メモ": "製品情報ページ"
+  },
+  "モンスターハンター ライダーズ": {
+   "url": "https://mobile.capcom.com/mh-r/",
+   "確認日": "2026-12-03",
+   "メモ": "サービス終了後もページは残っている"
+  },
+  "モンスターハンターNow": {
+   "url": "https://monsterhunternow.com/",
+   "確認日": "2026-12-03"
+  },
+  "モンスターハンターパズル アイルーアイランド": {
+   "url": "https://www.monsterhunter.com/mhpuzzlef/ja-jp/",
+   "確認日": "2026-12-03",
+   "メモ": "今のページは「いつまでも版」"
+  },
+  "モンスターハンターアウトランダーズ": {
+   "url": "https://monsterhunteroutlanders.com/ja/",
+   "確認日": "2026-12-03"
+  }
+ }
+}

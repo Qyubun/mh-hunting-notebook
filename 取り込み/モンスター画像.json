@@ -1,0 +1,1703 @@
+{
+ "説明": "図鑑の画像の場所。出典 Monster Hunter Wiki（monsterhunterwiki.org・非公式）の各ページの画像。モンスター画像_取得.py が作る。画像は保存せず URL だけ持つ",
+ "画像": {
+  "リオレイア": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4b/MHWA-Rathian_Render_001.webp/160px-MHWA-Rathian_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rathian",
+   "取得日": "2026-12-03"
+  },
+  "リオレイア亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f4/MHWI-Pink_Rathian_Render.png/160px-MHWI-Pink_Rathian_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Pink_Rathian",
+   "取得日": "2026-12-03"
+  },
+  "リオレイア希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/8a/MHRS-Gold_Rathian_Render.png/160px-MHRS-Gold_Rathian_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gold_Rathian",
+   "取得日": "2026-12-03"
+  },
+  "紫毒姫リオレイア": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b0/MHGU-Dreadqueen_Rathian_Render.png/160px-MHGU-Dreadqueen_Rathian_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dreadqueen_Rathian",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・リオレイア": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b6/MHRS-Apex_Rathian_Render.png/160px-MHRS-Apex_Rathian_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Rathian",
+   "取得日": "2026-12-03"
+  },
+  "リオレウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6c/MHWA-Rathalos_Render_001.webp/160px-MHWA-Rathalos_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "リオレウス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1e/MHWI-Azure_Rathalos_Render.png/160px-MHWI-Azure_Rathalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Azure_Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "リオレウス希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c7/MHRS-Silver_Rathalos_Render.png/160px-MHRS-Silver_Rathalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Silver_Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "黒炎王リオレウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/38/MHGU-Dreadking_Rathalos_Render.png/160px-MHGU-Dreadking_Rathalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dreadking_Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・リオレウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b3/MHRS-Apex_Rathalos_Render.png/160px-MHRS-Apex_Rathalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "フルフル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/24/MHWA-Khezu_Render_001.webp/160px-MHWA-Khezu_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Khezu",
+   "取得日": "2026-12-03"
+  },
+  "フルフル亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e5/MH4U-Red_Khezu_Render.png/160px-MH4U-Red_Khezu_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Red_Khezu",
+   "取得日": "2026-12-03"
+  },
+  "バサルモス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ad/MHRS-Basarios_Render.png/160px-MHRS-Basarios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Basarios",
+   "取得日": "2026-12-03"
+  },
+  "バサルモス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b3/MH4U-Ruby_Basarios_Render.png/160px-MH4U-Ruby_Basarios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ruby_Basarios",
+   "取得日": "2026-12-03"
+  },
+  "グラビモス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/61/MHWA-Gravios_Render_001.webp/160px-MHWA-Gravios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gravios",
+   "取得日": "2026-12-03"
+  },
+  "グラビモス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6d/MH4U-Black_Gravios_Render.png/160px-MH4U-Black_Gravios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Black_Gravios",
+   "取得日": "2026-12-03"
+  },
+  "モノブロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b0/MH4U-Monoblos_Render.png/160px-MH4U-Monoblos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Monoblos",
+   "取得日": "2026-12-03"
+  },
+  "モノブロス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/db/MH4U-White_Monoblos_Render.png/160px-MH4U-White_Monoblos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/White_Monoblos",
+   "取得日": "2026-12-03"
+  },
+  "ディアブロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fb/MHRS-Diablos_Render.png/160px-MHRS-Diablos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Diablos",
+   "取得日": "2026-12-03"
+  },
+  "ディアブロス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b0/MHWI-Black_Diablos_Render.png/160px-MHWI-Black_Diablos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Black_Diablos",
+   "取得日": "2026-12-03"
+  },
+  "鏖魔ディアブロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c8/MHGU-Bloodbath_Diablos_Render.png/160px-MHGU-Bloodbath_Diablos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bloodbath_Diablos",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・ディアブロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/57/MHRS-Apex_Diablos_Render.png/160px-MHRS-Apex_Diablos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Diablos",
+   "取得日": "2026-12-03"
+  },
+  "イャンクック": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/38/MHWA-Yian_Kut-Ku_Render_001.webp/160px-MHWA-Yian_Kut-Ku_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Yian_Kut-Ku",
+   "取得日": "2026-12-03"
+  },
+  "イャンクック亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a0/MH4U-Blue_Yian_Kut-Ku_Render.png/160px-MH4U-Blue_Yian_Kut-Ku_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Blue_Yian_Kut-Ku",
+   "取得日": "2026-12-03"
+  },
+  "ゲリョス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/8f/MHWA-Gypceros_Render_001.webp/160px-MHWA-Gypceros_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gypceros",
+   "取得日": "2026-12-03"
+  },
+  "ゲリョス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/37/MH4U-Purple_Gypceros_Render.png/160px-MH4U-Purple_Gypceros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Purple_Gypceros",
+   "取得日": "2026-12-03"
+  },
+  "ガノトトス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1b/MHGU-Plesioth_Render.png/160px-MHGU-Plesioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Plesioth",
+   "取得日": "2026-12-03"
+  },
+  "ガノトトス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b4/MH3U-Green_Plesioth_Render.png/160px-MH3U-Green_Plesioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Green_Plesioth",
+   "取得日": "2026-12-03"
+  },
+  "キリン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/aa/MHWI-Kirin_Render.png/160px-MHWI-Kirin_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kirin",
+   "取得日": "2026-12-03"
+  },
+  "キリン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9a/MH4U-Oroshi_Kirin_Render.png/160px-MH4U-Oroshi_Kirin_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Oroshi_Kirin",
+   "取得日": "2026-12-03"
+  },
+  "ラオシャンロン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ea/20th-Lao-Shan_Lung_Render.png/160px-20th-Lao-Shan_Lung_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lao-Shan_Lung",
+   "取得日": "2026-12-03"
+  },
+  "ラオシャンロン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/81/MHF1-Ashen_Lao-Shan_Lung_Render.png/160px-MHF1-Ashen_Lao-Shan_Lung_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ashen_Lao-Shan_Lung",
+   "取得日": "2026-12-03"
+  },
+  "黒龍ミラボレアス": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "紅龍ミラボレアス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6b/15th-Crimson_Fatalis_Render.png/160px-15th-Crimson_Fatalis_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Crimson_Fatalis",
+   "取得日": "2026-12-03"
+  },
+  "祖龍ミラボレアス": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "ドスランポス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f9/MH4U-Velocidrome_Render.png/160px-MH4U-Velocidrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Velocidrome",
+   "取得日": "2026-12-03"
+  },
+  "ドスゲネポス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d6/MH4U-Gendrome_Render.png/160px-MH4U-Gendrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gendrome",
+   "取得日": "2026-12-03"
+  },
+  "ドスイーオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/5d/MH4U-Iodrome_Render.png/160px-MH4U-Iodrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Iodrome",
+   "取得日": "2026-12-03"
+  },
+  "ドスガレオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9f/MH4U-Cephadrome_Render.png/160px-MH4U-Cephadrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Cephadrome",
+   "取得日": "2026-12-03"
+  },
+  "イャンガルルガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/dc/MHWI-Yian_Garuga_Render_001.webp/160px-MHWI-Yian_Garuga_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Yian_Garuga",
+   "取得日": "2026-12-03"
+  },
+  "隻眼イャンガルルガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d6/MHGU-Deadeye_Yian_Garuga_Render.png/160px-MHGU-Deadeye_Yian_Garuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Deadeye_Yian_Garuga",
+   "取得日": "2026-12-03"
+  },
+  "傷ついたイャンガルルガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fe/MHWI-Scarred_Yian_Garuga_Render.png/160px-MHWI-Scarred_Yian_Garuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Scarred_Yian_Garuga",
+   "取得日": "2026-12-03"
+  },
+  "ダイミョウザザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ed/MHRS-Daimyo_Hermitaur_Render.png/160px-MHRS-Daimyo_Hermitaur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Daimyo_Hermitaur",
+   "取得日": "2026-12-03"
+  },
+  "ダイミョウザザミ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/78/MH4U-Plum_Daimyo_Hermitaur_Render.png/160px-MH4U-Plum_Daimyo_Hermitaur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Plum_Daimyo_Hermitaur",
+   "取得日": "2026-12-03"
+  },
+  "矛砕ダイミョウザザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6e/MHGU-Stonefist_Hermitaur_Render.png/160px-MHGU-Stonefist_Hermitaur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Stonefist_Hermitaur",
+   "取得日": "2026-12-03"
+  },
+  "ショウグンギザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/60/MHRS-Shogun_Ceanataur_Render.png/160px-MHRS-Shogun_Ceanataur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shogun_Ceanataur",
+   "取得日": "2026-12-03"
+  },
+  "ショウグンギザミ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ad/MHFU-Terra_Shogun_Ceanataur_Render_001.webp/160px-MHFU-Terra_Shogun_Ceanataur_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Terra_Shogun_Ceanataur",
+   "取得日": "2026-12-03"
+  },
+  "鎧裂ショウグンギザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/aa/MHGU-Rustrazor_Ceanataur_Render.png/160px-MHGU-Rustrazor_Ceanataur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rustrazor_Ceanataur",
+   "取得日": "2026-12-03"
+  },
+  "ババコンガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fa/MHWA-Congalala_Render_001.webp/160px-MHWA-Congalala_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Congalala",
+   "取得日": "2026-12-03"
+  },
+  "ババコンガ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/68/MH4U-Emerald_Congalala_Render.png/160px-MH4U-Emerald_Congalala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Emerald_Congalala",
+   "取得日": "2026-12-03"
+  },
+  "ドドブランゴ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fa/MHWA-Blangonga_Render_001.webp/160px-MHWA-Blangonga_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Blangonga",
+   "取得日": "2026-12-03"
+  },
+  "ドドブランゴ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/99/MHFU-Copper_Blangonga_Render.png/160px-MHFU-Copper_Blangonga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Copper_Blangonga",
+   "取得日": "2026-12-03"
+  },
+  "ラージャン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4d/MHRS-Rajang_Render.png/160px-MHRS-Rajang_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rajang",
+   "取得日": "2026-12-03"
+  },
+  "激昂したラージャン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c1/MHRS-Furious_Rajang_Render.png/160px-MHRS-Furious_Rajang_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Furious_Rajang",
+   "取得日": "2026-12-03"
+  },
+  "クシャルダオラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ef/MHWA-Kushala_Daora_Render_001.webp/160px-MHWA-Kushala_Daora_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kushala_Daora",
+   "取得日": "2026-12-03"
+  },
+  "錆びたクシャルダオラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/86/MH4U-Rusted_Kushala_Daora_Render.png/160px-MH4U-Rusted_Kushala_Daora_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rusted_Kushala_Daora",
+   "取得日": "2026-12-03"
+  },
+  "傀異克服クシャルダオラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/64/MHRS-Risen_Kushala_Daora_Render.png/160px-MHRS-Risen_Kushala_Daora_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Risen_Kushala_Daora",
+   "取得日": "2026-12-03"
+  },
+  "オオナズチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a5/MHRS-Chameleos_Render.png/160px-MHRS-Chameleos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Chameleos",
+   "取得日": "2026-12-03"
+  },
+  "傀異克服オオナズチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/75/MHRS-Risen_Chameleos_Render.png/160px-MHRS-Risen_Chameleos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Risen_Chameleos",
+   "取得日": "2026-12-03"
+  },
+  "ナナ・テスカトリ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3c/MHWI-Lunastra_Render.png/160px-MHWI-Lunastra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lunastra",
+   "取得日": "2026-12-03"
+  },
+  "テオ・テスカトル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/dd/MHWA-Teostra_Render_001.webp/160px-MHWA-Teostra_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Teostra",
+   "取得日": "2026-12-03"
+  },
+  "傀異克服テオ・テスカトル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/16/MHRS-Risen_Teostra_Render.png/160px-MHRS-Risen_Teostra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Risen_Teostra",
+   "取得日": "2026-12-03"
+  },
+  "シェンガオレン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7d/MH2-Shen_Gaoren_Render.png/160px-MH2-Shen_Gaoren_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shen_Gaoren",
+   "取得日": "2026-12-03"
+  },
+  "ヤマツカミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4e/MH2-Yama_Tsukami_Render.png/160px-MH2-Yama_Tsukami_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Yama_Tsukami",
+   "取得日": "2026-12-03"
+  },
+  "ドスファンゴ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c7/MHGU-Bulldrome_Render.png/160px-MHGU-Bulldrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bulldrome",
+   "取得日": "2026-12-03"
+  },
+  "キングチャチャブー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/35/MH2-King_Shakalaka_Render.png/160px-MH2-King_Shakalaka_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/King_Shakalaka",
+   "取得日": "2026-12-03"
+  },
+  "ティガレックス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9b/MHRS-Tigrex_Render.png/160px-MHRS-Tigrex_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tigrex",
+   "取得日": "2026-12-03"
+  },
+  "ティガレックス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/34/MHWI-Brute_Tigrex_Render.png/160px-MHWI-Brute_Tigrex_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Brute_Tigrex",
+   "取得日": "2026-12-03"
+  },
+  "ティガレックス希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3e/MH4U-Molten_Tigrex_Render.png/160px-MH4U-Molten_Tigrex_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Molten_Tigrex",
+   "取得日": "2026-12-03"
+  },
+  "荒鉤爪ティガレックス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2d/MHGU-Grimclaw_Tigrex_Render.png/160px-MHGU-Grimclaw_Tigrex_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Grimclaw_Tigrex",
+   "取得日": "2026-12-03"
+  },
+  "ドスギアノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e8/MHGU-Giadrome_Render.png/160px-MHGU-Giadrome_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Giadrome",
+   "取得日": "2026-12-03"
+  },
+  "ヒプノック": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/00/MHFU-Hypnocatrice_Render.png/160px-MHFU-Hypnocatrice_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hypnocatrice",
+   "取得日": "2026-12-03"
+  },
+  "ヴォルガノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e9/MHWI-Lavasioth_Render.png/160px-MHWI-Lavasioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lavasioth",
+   "取得日": "2026-12-03"
+  },
+  "ナルガクルガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fa/MHRS-Nargacuga_Render.png/160px-MHRS-Nargacuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nargacuga",
+   "取得日": "2026-12-03"
+  },
+  "ナルガクルガ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a3/MHP3-Green_Nargacuga_Render.png/160px-MHP3-Green_Nargacuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Green_Nargacuga",
+   "取得日": "2026-12-03"
+  },
+  "ナルガクルガ希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f6/MHRS-Lucent_Nargacuga_Render.png/160px-MHRS-Lucent_Nargacuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lucent_Nargacuga",
+   "取得日": "2026-12-03"
+  },
+  "白疾風ナルガクルガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/46/MHGU-Silverwind_Nargacuga_Render.png/160px-MHGU-Silverwind_Nargacuga_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Silverwind_Nargacuga",
+   "取得日": "2026-12-03"
+  },
+  "アカムトルム": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/41/MH4U-Akantor_Render_001.webp/160px-MH4U-Akantor_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Akantor",
+   "取得日": "2026-12-03"
+  },
+  "ウカムルバス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/11/MH4U-Ukanlos_Render.png/160px-MH4U-Ukanlos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ukanlos",
+   "取得日": "2026-12-03"
+  },
+  "クイーンランゴスタ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ae/MHFU-Vespoid_Queen_Render.png/160px-MHFU-Vespoid_Queen_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Vespoid_Queen",
+   "取得日": "2026-12-03"
+  },
+  "クルペッコ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/27/MH3U-Qurupeco_Render.png/160px-MH3U-Qurupeco_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Qurupeco",
+   "取得日": "2026-12-03"
+  },
+  "クルペッコ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ae/MHP3-Crimson_Qurupeco_Render.png/160px-MHP3-Crimson_Qurupeco_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Crimson_Qurupeco",
+   "取得日": "2026-12-03"
+  },
+  "ギギネブラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ef/MH3U-Gigginox_Render.png/110px-MH3U-Gigginox_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gigginox",
+   "取得日": "2026-12-03"
+  },
+  "ギギネブラ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/11/MHP3-Baleful_Gigginox_Render.png/160px-MHP3-Baleful_Gigginox_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Baleful_Gigginox",
+   "取得日": "2026-12-03"
+  },
+  "ベリオロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f0/MHRS-Barioth_Render.png/160px-MHRS-Barioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Barioth",
+   "取得日": "2026-12-03"
+  },
+  "ベリオロス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/bc/MHP3-Sand_Barioth_Render.png/160px-MHP3-Sand_Barioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Sand_Barioth",
+   "取得日": "2026-12-03"
+  },
+  "氷刃佩くベリオロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ab/MHWI-Frostfang_Barioth_Render.png/160px-MHWI-Frostfang_Barioth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Frostfang_Barioth",
+   "取得日": "2026-12-03"
+  },
+  "イビルジョー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b9/MHWI-Deviljho_Render.png/160px-MHWI-Deviljho_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Deviljho",
+   "取得日": "2026-12-03"
+  },
+  "怒り喰らうイビルジョー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3c/MHWI-Savage_Deviljho_Render.png/160px-MHWI-Savage_Deviljho_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Savage_Deviljho",
+   "取得日": "2026-12-03"
+  },
+  "ボルボロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1f/MHRS-Barroth_Render.png/160px-MHRS-Barroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Barroth",
+   "取得日": "2026-12-03"
+  },
+  "ボルボロス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3e/MHP3-Jade_Barroth_Render.png/160px-MHP3-Jade_Barroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jade_Barroth",
+   "取得日": "2026-12-03"
+  },
+  "ウラガンキン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/90/MHWI-Uragaan_Render.png/160px-MHWI-Uragaan_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Uragaan",
+   "取得日": "2026-12-03"
+  },
+  "ウラガンキン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4a/MHP3-Steel_Uragaan_Render.png/160px-MHP3-Steel_Uragaan_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Steel_Uragaan",
+   "取得日": "2026-12-03"
+  },
+  "宝纏ウラガンキン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f4/MHGU-Crystalbeard_Uragaan_Render.png/160px-MHGU-Crystalbeard_Uragaan_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Crystalbeard_Uragaan",
+   "取得日": "2026-12-03"
+  },
+  "ラギアクルス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f9/MHWA-Lagiacrus_Render_001.webp/160px-MHWA-Lagiacrus_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lagiacrus",
+   "取得日": "2026-12-03"
+  },
+  "ラギアクルス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a3/MH3U-Ivory_Lagiacrus_Render.png/160px-MH3U-Ivory_Lagiacrus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ivory_Lagiacrus",
+   "取得日": "2026-12-03"
+  },
+  "ラギアクルス希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b0/MH3U-Abyssal_Lagiacrus_Render.png/160px-MH3U-Abyssal_Lagiacrus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Abyssal_Lagiacrus",
+   "取得日": "2026-12-03"
+  },
+  "ロアルドロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/ff/MHRS-Royal_Ludroth_Render.png/160px-MHRS-Royal_Ludroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Royal_Ludroth",
+   "取得日": "2026-12-03"
+  },
+  "ロアルドロス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/90/MHP3-Purple_Ludroth_Render.png/160px-MHP3-Purple_Ludroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Purple_Ludroth",
+   "取得日": "2026-12-03"
+  },
+  "チャナガブル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9e/MH3U-Gobul_Render.png/160px-MH3U-Gobul_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gobul",
+   "取得日": "2026-12-03"
+  },
+  "アグナコトル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/76/MHGU-Agnaktor_Render.png/160px-MHGU-Agnaktor_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Agnaktor",
+   "取得日": "2026-12-03"
+  },
+  "アグナコトル亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4b/MHP3-Glacial_Agnaktor_Render.png/160px-MHP3-Glacial_Agnaktor_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Glacial_Agnaktor",
+   "取得日": "2026-12-03"
+  },
+  "アルバトリオン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d1/MHWI-Alatreon_Render_001.png/160px-MHWI-Alatreon_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Alatreon",
+   "取得日": "2026-12-03"
+  },
+  "ジエン・モーラン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/57/MH3U-Jhen_Mohran_Render.png/160px-MH3U-Jhen_Mohran_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jhen_Mohran",
+   "取得日": "2026-12-03"
+  },
+  "ジエン・モーラン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e1/MH3U-Hallowed_Jhen_Mohran_Render.png/160px-MH3U-Hallowed_Jhen_Mohran_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hallowed_Jhen_Mohran",
+   "取得日": "2026-12-03"
+  },
+  "ナバルデウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b4/MH3U-Ceadeus_Render.png/160px-MH3U-Ceadeus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ceadeus",
+   "取得日": "2026-12-03"
+  },
+  "ナバルデウス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4a/MH3U-Goldbeard_Ceadeus_Render.png/160px-MH3U-Goldbeard_Ceadeus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Goldbeard_Ceadeus",
+   "取得日": "2026-12-03"
+  },
+  "ドスジャギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7b/MH4U-Great_Jaggi_Render.png/160px-MH4U-Great_Jaggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Jaggi",
+   "取得日": "2026-12-03"
+  },
+  "ドスバギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/5f/MHRS-Great_Baggi_Render.png/160px-MHRS-Great_Baggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Baggi",
+   "取得日": "2026-12-03"
+  },
+  "ドボルベルク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b7/MHGU-Duramboros_Render.png/160px-MHGU-Duramboros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Duramboros",
+   "取得日": "2026-12-03"
+  },
+  "ドボルベルク亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/59/MH3U-Rust_Duramboros_Render.png/160px-MH3U-Rust_Duramboros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rust_Duramboros",
+   "取得日": "2026-12-03"
+  },
+  "ハプルボッカ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/67/MHGU-Nibelsnarf_Render.png/160px-MHGU-Nibelsnarf_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nibelsnarf",
+   "取得日": "2026-12-03"
+  },
+  "ジンオウガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/20/MHRS-Zinogre_Render_001.webp/160px-MHRS-Zinogre_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Zinogre",
+   "取得日": "2026-12-03"
+  },
+  "ジンオウガ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/38/MHWI-Stygian_Zinogre_Render.png/160px-MHWI-Stygian_Zinogre_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Stygian_Zinogre",
+   "取得日": "2026-12-03"
+  },
+  "金雷公ジンオウガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cf/MHGU-Thunderlord_Zinogre_Render.png/160px-MHGU-Thunderlord_Zinogre_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Thunderlord_Zinogre",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・ジンオウガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a5/MHRS-Apex_Zinogre_Render.png/160px-MHRS-Apex_Zinogre_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Zinogre",
+   "取得日": "2026-12-03"
+  },
+  "アマツマガツチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b8/MHRS-Amatsu_Render.png/160px-MHRS-Amatsu_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Amatsu",
+   "取得日": "2026-12-03"
+  },
+  "ドスフロギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/02/MHRS-Great_Wroggi_Render.png/160px-MHRS-Great_Wroggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Wroggi",
+   "取得日": "2026-12-03"
+  },
+  "アオアシラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/75/MHRS-Arzuros_Render.png/160px-MHRS-Arzuros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Arzuros",
+   "取得日": "2026-12-03"
+  },
+  "紅兜アオアシラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/25/MHGU-Redhelm_Arzuros_Render.png/160px-MHGU-Redhelm_Arzuros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Redhelm_Arzuros",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・アオアシラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/10/MHRS-Apex_Arzuros_Render.png/160px-MHRS-Apex_Arzuros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Arzuros",
+   "取得日": "2026-12-03"
+  },
+  "ウルクスス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b4/MHRS-Lagombi_Render.png/160px-MHRS-Lagombi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lagombi",
+   "取得日": "2026-12-03"
+  },
+  "大雪主ウルクスス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3b/MHGU-Snowbaron_Lagombi_Render.png/160px-MHGU-Snowbaron_Lagombi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Snowbaron_Lagombi",
+   "取得日": "2026-12-03"
+  },
+  "ラングロトラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/05/MHRS-Volvidon_Render_001.webp/160px-MHRS-Volvidon_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Volvidon",
+   "取得日": "2026-12-03"
+  },
+  "ブラキディオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b3/MHWI-Brachydios_Render.png/160px-MHWI-Brachydios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Brachydios",
+   "取得日": "2026-12-03"
+  },
+  "猛り爆ぜるブラキディオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a6/MHWI-Raging_Brachydios_Render.png/160px-MHWI-Raging_Brachydios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Raging_Brachydios",
+   "取得日": "2026-12-03"
+  },
+  "グラン・ミラオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ab/MH3U-Dire_Miralis_Render.png/160px-MH3U-Dire_Miralis_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dire_Miralis",
+   "取得日": "2026-12-03"
+  },
+  "ケチャワチャ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4d/MH4U-Kecha_Wacha_Render.png/160px-MH4U-Kecha_Wacha_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kecha_Wacha",
+   "取得日": "2026-12-03"
+  },
+  "ケチャワチャ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/35/MH4U-Ash_Kecha_Wacha_Render.png/160px-MH4U-Ash_Kecha_Wacha_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ash_Kecha_Wacha",
+   "取得日": "2026-12-03"
+  },
+  "テツカブラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/34/MH4U-Tetsucabra_Render_001.webp/160px-MH4U-Tetsucabra_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tetsucabra",
+   "取得日": "2026-12-03"
+  },
+  "テツカブラ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/01/MH4U-Berserk_Tetsucabra_Render.png/160px-MH4U-Berserk_Tetsucabra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Berserk_Tetsucabra",
+   "取得日": "2026-12-03"
+  },
+  "岩穿テツカブラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0b/MHGU-Drilltusk_Tetsucabra_Render.png/160px-MHGU-Drilltusk_Tetsucabra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Drilltusk_Tetsucabra",
+   "取得日": "2026-12-03"
+  },
+  "ザボアザギル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/42/MH4U-Zamtrios_Render_001.webp/160px-MH4U-Zamtrios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Zamtrios",
+   "取得日": "2026-12-03"
+  },
+  "ザボアザギル亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/58/MH4U-Tigerstripe_Zamtrios_Render.png/160px-MH4U-Tigerstripe_Zamtrios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tigerstripe_Zamtrios",
+   "取得日": "2026-12-03"
+  },
+  "ガララアジャラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f0/MH4U-Najarala_Render.png/160px-MH4U-Najarala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Najarala",
+   "取得日": "2026-12-03"
+  },
+  "ガララアジャラ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b9/MH4U-Tidal_Najarala_Render.png/160px-MH4U-Tidal_Najarala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tidal_Najarala",
+   "取得日": "2026-12-03"
+  },
+  "ゲネル・セルタス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cf/MH4U-Seltas_Queen_Render.png/160px-MH4U-Seltas_Queen_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Seltas_Queen",
+   "取得日": "2026-12-03"
+  },
+  "ゲネル・セルタス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f1/MH4U-Desert_Seltas_Queen_Render.png/160px-MH4U-Desert_Seltas_Queen_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Desert_Seltas_Queen",
+   "取得日": "2026-12-03"
+  },
+  "ネルスキュラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f6/MHWA-Nerscylla_Render_001.webp/160px-MHWA-Nerscylla_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nerscylla",
+   "取得日": "2026-12-03"
+  },
+  "ネルスキュラ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9a/MH4U-Shrouded_Nerscylla_Render.png/160px-MH4U-Shrouded_Nerscylla_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shrouded_Nerscylla",
+   "取得日": "2026-12-03"
+  },
+  "ゴア・マガラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1d/MHWA-Gore_Magala_Render_001.webp/160px-MHWA-Gore_Magala_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gore_Magala",
+   "取得日": "2026-12-03"
+  },
+  "渾沌に呻くゴア・マガラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d4/MHRS-Chaotic_Gore_Magala_Render.png/160px-MHRS-Chaotic_Gore_Magala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Chaotic_Gore_Magala",
+   "取得日": "2026-12-03"
+  },
+  "シャガルマガラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/96/MHRS-Shagaru_Magala_Render.png/160px-MHRS-Shagaru_Magala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shagaru_Magala",
+   "取得日": "2026-12-03"
+  },
+  "傀異克服シャガルマガラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/72/MHRS-Risen_Shagaru_Magala_Render.png/160px-MHRS-Risen_Shagaru_Magala_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Risen_Shagaru_Magala",
+   "取得日": "2026-12-03"
+  },
+  "ダレン・モーラン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/27/MH4U-Dah%27ren_Mohran_Render.png/160px-MH4U-Dah%27ren_Mohran_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dah%27ren_Mohran",
+   "取得日": "2026-12-03"
+  },
+  "ダラ・アマデュラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fb/MH4U-Dalamadur_Render_001.webp/160px-MH4U-Dalamadur_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dalamadur",
+   "取得日": "2026-12-03"
+  },
+  "ダラ・アマデュラ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/8e/MH4U-Shah_Dalamadur_Render.png/160px-MH4U-Shah_Dalamadur_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shah_Dalamadur",
+   "取得日": "2026-12-03"
+  },
+  "アルセルタス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/51/MH4U-Seltas_Render.png/160px-MH4U-Seltas_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Seltas",
+   "取得日": "2026-12-03"
+  },
+  "アルセルタス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/16/MH4U-Desert_Seltas_Render.png/160px-MH4U-Desert_Seltas_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Desert_Seltas",
+   "取得日": "2026-12-03"
+  },
+  "セルレギオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0f/MHWA-Seregios_Render_001.webp/160px-MHWA-Seregios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Seregios",
+   "取得日": "2026-12-03"
+  },
+  "ゴグマジオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/23/MHWA-Gogmazios_Render_001.webp/160px-MHWA-Gogmazios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gogmazios",
+   "取得日": "2026-12-03"
+  },
+  "ホロロホルル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cd/MHGU-Malfestio_Render.png/160px-MHGU-Malfestio_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Malfestio",
+   "取得日": "2026-12-03"
+  },
+  "朧隠ホロロホルル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6e/MHGU-Nightcloak_Malfestio_Render.png/160px-MHGU-Nightcloak_Malfestio_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nightcloak_Malfestio",
+   "取得日": "2026-12-03"
+  },
+  "ディノバルド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2d/MHWI-Glavenus_Render.png/160px-MHWI-Glavenus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Glavenus",
+   "取得日": "2026-12-03"
+  },
+  "ディノバルド亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3b/MHWI-Acidic_Glavenus_Render.png/160px-MHWI-Acidic_Glavenus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Acidic_Glavenus",
+   "取得日": "2026-12-03"
+  },
+  "燼滅刃ディノバルド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1c/MHGen-Hellblade_Glavenus_Render.png/160px-MHGen-Hellblade_Glavenus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hellblade_Glavenus",
+   "取得日": "2026-12-03"
+  },
+  "ライゼクス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/13/MHRS-Astalos_Render.png/160px-MHRS-Astalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Astalos",
+   "取得日": "2026-12-03"
+  },
+  "青電主ライゼクス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/54/MHGU-Boltreaver_Astalos_Render.png/160px-MHGU-Boltreaver_Astalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Boltreaver_Astalos",
+   "取得日": "2026-12-03"
+  },
+  "タマミツネ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0e/MHWA-Mizutsune_Render_001.webp/160px-MHWA-Mizutsune_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Mizutsune",
+   "取得日": "2026-12-03"
+  },
+  "タマミツネ希少種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e8/MHRS-Violet_Mizutsune_Render_001.webp/160px-MHRS-Violet_Mizutsune_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Violet_Mizutsune",
+   "取得日": "2026-12-03"
+  },
+  "天眼タマミツネ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1f/MHGU-Soulseer_Mizutsune_Render_002.png/160px-MHGU-Soulseer_Mizutsune_Render_002.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Soulseer_Mizutsune",
+   "取得日": "2026-12-03"
+  },
+  "ヌシ・タマミツネ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/23/MHRS-Apex_Mizutsune_Render.png/160px-MHRS-Apex_Mizutsune_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apex_Mizutsune",
+   "取得日": "2026-12-03"
+  },
+  "ガムート": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/50/MHGU-Gammoth_Render.png/160px-MHGU-Gammoth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gammoth",
+   "取得日": "2026-12-03"
+  },
+  "銀嶺ガムート": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/56/MHGU-Elderfrost_Gammoth_Render.png/160px-MHGU-Elderfrost_Gammoth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Elderfrost_Gammoth",
+   "取得日": "2026-12-03"
+  },
+  "オストガロア": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/25/MHGU-Nakarkos_Render_001.png/160px-MHGU-Nakarkos_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nakarkos",
+   "取得日": "2026-12-03"
+  },
+  "ドスマッカォ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/5a/MHGU-Great_Maccao_Render.png/160px-MHGU-Great_Maccao_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Maccao",
+   "取得日": "2026-12-03"
+  },
+  "バルファルク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f1/MHGU-Valstrax_Render_001.png/160px-MHGU-Valstrax_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Valstrax",
+   "取得日": "2026-12-03"
+  },
+  "奇しき赫耀のバルファルク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f5/MHRS-Crimson_Glow_Valstrax_Render.png/160px-MHRS-Crimson_Glow_Valstrax_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Crimson_Glow_Valstrax",
+   "取得日": "2026-12-03"
+  },
+  "傀異克服バルファルク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/24/MHRS-Risen_Crimson_Glow_Valstrax_Render.png/160px-MHRS-Risen_Crimson_Glow_Valstrax_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Risen_Crimson_Glow_Valstrax",
+   "取得日": "2026-12-03"
+  },
+  "アトラル・カ": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "マガイマガド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/26/MHRS-Magnamalo_Render.png/160px-MHRS-Magnamalo_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Magnamalo",
+   "取得日": "2026-12-03"
+  },
+  "怨嗟響めくマガイマガド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/89/MHRS-Scorned_Magnamalo_Render.png/160px-MHRS-Scorned_Magnamalo_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Scorned_Magnamalo",
+   "取得日": "2026-12-03"
+  },
+  "ビシュテンゴ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/33/MHRS-Bishaten_Render.png/160px-MHRS-Bishaten_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bishaten",
+   "取得日": "2026-12-03"
+  },
+  "ビシュテンゴ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/91/MHRS-Blood_Orange_Bishaten_Render.png/160px-MHRS-Blood_Orange_Bishaten_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Blood_Orange_Bishaten",
+   "取得日": "2026-12-03"
+  },
+  "アケノシルム": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/6a/MHRS-Aknosom_Render.png/160px-MHRS-Aknosom_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Aknosom",
+   "取得日": "2026-12-03"
+  },
+  "ヨツミワドウ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3b/MHRS-Tetranadon_Render.png/160px-MHRS-Tetranadon_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tetranadon",
+   "取得日": "2026-12-03"
+  },
+  "イソネミクニ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/bf/MHRS-Somnacanth_Render.png/160px-MHRS-Somnacanth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Somnacanth",
+   "取得日": "2026-12-03"
+  },
+  "イソネミクニ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/51/MHRS-Aurora_Somnacanth_Render.png/160px-MHRS-Aurora_Somnacanth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Aurora_Somnacanth",
+   "取得日": "2026-12-03"
+  },
+  "ヤツカダキ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/64/MHRS-Rakna-Kadaki_Render.png/160px-MHRS-Rakna-Kadaki_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rakna-Kadaki",
+   "取得日": "2026-12-03"
+  },
+  "ヤツカダキ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c1/MHRS-Pyre_Rakna-Kadaki_Render.png/160px-MHRS-Pyre_Rakna-Kadaki_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Pyre_Rakna-Kadaki",
+   "取得日": "2026-12-03"
+  },
+  "オロミドロ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/61/MHRS-Almudron_Render.png/160px-MHRS-Almudron_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Almudron",
+   "取得日": "2026-12-03"
+  },
+  "オロミドロ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4b/MHRS-Magma_Almudron_Render.png/160px-MHRS-Magma_Almudron_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Magma_Almudron",
+   "取得日": "2026-12-03"
+  },
+  "イブシマキヒコ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/5a/MHRS-Wind_Serpent_Ibushi_Render.png/160px-MHRS-Wind_Serpent_Ibushi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Wind_Serpent_Ibushi",
+   "取得日": "2026-12-03"
+  },
+  "ゴシャハギ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/db/MHRS-Goss_Harag_Render.png/160px-MHRS-Goss_Harag_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Goss_Harag",
+   "取得日": "2026-12-03"
+  },
+  "オサイズチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e4/MHRS-Great_Izuchi_Render.png/160px-MHRS-Great_Izuchi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Izuchi",
+   "取得日": "2026-12-03"
+  },
+  "ナルハタタヒメ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b5/MHRS-Thunder_Serpent_Narwa_Render.png/160px-MHRS-Thunder_Serpent_Narwa_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Thunder_Serpent_Narwa",
+   "取得日": "2026-12-03"
+  },
+  "百竜ノ淵源ナルハタタヒメ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2a/MHRS-Narwa_the_Allmother_Render.png/160px-MHRS-Narwa_the_Allmother_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Narwa_the_Allmother",
+   "取得日": "2026-12-03"
+  },
+  "アンジャナフ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/55/MHRS-Anjanath_Render_001.webp/160px-MHRS-Anjanath_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Anjanath",
+   "取得日": "2026-12-03"
+  },
+  "アンジャナフ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/be/MHWI-Fulgur_Anjanath_Render.png/160px-MHWI-Fulgur_Anjanath_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Fulgur_Anjanath",
+   "取得日": "2026-12-03"
+  },
+  "ドスジャグラス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e0/MHWI-Great_Jagras_Render.png/160px-MHWI-Great_Jagras_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Jagras",
+   "取得日": "2026-12-03"
+  },
+  "プケプケ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c5/MHRS-Pukei-Pukei_Render.png/160px-MHRS-Pukei-Pukei_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Pukei-Pukei",
+   "取得日": "2026-12-03"
+  },
+  "プケプケ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ac/MHWI-Coral_Pukei-Pukei_Render.png/160px-MHWI-Coral_Pukei-Pukei_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Coral_Pukei-Pukei",
+   "取得日": "2026-12-03"
+  },
+  "ネルギガンテ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/31/MHWI-Nergigante_Render.png/160px-MHWI-Nergigante_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nergigante",
+   "取得日": "2026-12-03"
+  },
+  "悉くを殲ぼすネルギガンテ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a9/MHWI-Ruiner_Nergigante_Render.png/160px-MHWI-Ruiner_Nergigante_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ruiner_Nergigante",
+   "取得日": "2026-12-03"
+  },
+  "ムフェト・ジーヴァ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a5/MHWI-Safi%27jiiva_Render.png/160px-MHWI-Safi%27jiiva_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Safi%27jiiva",
+   "取得日": "2026-12-03"
+  },
+  "ゼノ・ジーヴァ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a0/MHWI-Xeno%27jiiva_Render.png/160px-MHWI-Xeno%27jiiva_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Xeno%27jiiva",
+   "取得日": "2026-12-03"
+  },
+  "ゾラ・マグダラオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/15/MHWI-Zorah_Magdaros_Render.png/160px-MHWI-Zorah_Magdaros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Zorah_Magdaros",
+   "取得日": "2026-12-03"
+  },
+  "クルルヤック": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7d/MHRS-Kulu-Ya-Ku_Render.png/160px-MHRS-Kulu-Ya-Ku_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kulu-Ya-Ku",
+   "取得日": "2026-12-03"
+  },
+  "ジュラトドス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e2/MHRS-Jyuratodus_Render.png/137px-MHRS-Jyuratodus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jyuratodus",
+   "取得日": "2026-12-03"
+  },
+  "トビカガチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3c/MHRS-Tobi-Kadachi_Render.png/160px-MHRS-Tobi-Kadachi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tobi-Kadachi",
+   "取得日": "2026-12-03"
+  },
+  "トビカガチ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fa/MHWI-Viper_Tobi-Kadachi_Render_001.webp/160px-MHWI-Viper_Tobi-Kadachi_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Viper_Tobi-Kadachi",
+   "取得日": "2026-12-03"
+  },
+  "パオウルムー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/03/MHWI-Paolumu_Render.png/160px-MHWI-Paolumu_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Paolumu",
+   "取得日": "2026-12-03"
+  },
+  "パオウルムー亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/3d/MHWI-Nightshade_Paolumu_Render.png/160px-MHWI-Nightshade_Paolumu_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nightshade_Paolumu",
+   "取得日": "2026-12-03"
+  },
+  "レイギエナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/28/MHWI-Legiana_Render.png/160px-MHWI-Legiana_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Legiana",
+   "取得日": "2026-12-03"
+  },
+  "凍て刺すレイギエナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/79/MHWI-Shrieking_Legiana_Render.png/160px-MHWI-Shrieking_Legiana_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shrieking_Legiana",
+   "取得日": "2026-12-03"
+  },
+  "ドスギルオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/dc/MHWI-Great_Girros_Render.png/160px-MHWI-Great_Girros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Girros",
+   "取得日": "2026-12-03"
+  },
+  "オドガロン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c8/MHWI-Odogaron_Render.png/160px-MHWI-Odogaron_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Odogaron",
+   "取得日": "2026-12-03"
+  },
+  "オドガロン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/69/MHWI-Ebony_Odogaron_Render.png/160px-MHWI-Ebony_Odogaron_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ebony_Odogaron",
+   "取得日": "2026-12-03"
+  },
+  "ラドバルキン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/46/MHWI-Radobaan_Render.png/160px-MHWI-Radobaan_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Radobaan",
+   "取得日": "2026-12-03"
+  },
+  "ヴァルハザク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9d/MHWI-Vaal_Hazak_Render.png/160px-MHWI-Vaal_Hazak_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Vaal_Hazak",
+   "取得日": "2026-12-03"
+  },
+  "死を纏うヴァルハザク": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/03/MHWI-Blackveil_Vaal_Hazak_Render.png/160px-MHWI-Blackveil_Vaal_Hazak_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Blackveil_Vaal_Hazak",
+   "取得日": "2026-12-03"
+  },
+  "ドドガマル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f6/MHWI-Dodogama_Render.png/160px-MHWI-Dodogama_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dodogama",
+   "取得日": "2026-12-03"
+  },
+  "マム・タロト": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9f/MHWI-Kulve_Taroth_Render.png/160px-MHWI-Kulve_Taroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kulve_Taroth",
+   "取得日": "2026-12-03"
+  },
+  "バゼルギウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d9/MHRS-Bazelgeuse_Render.png/160px-MHRS-Bazelgeuse_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bazelgeuse",
+   "取得日": "2026-12-03"
+  },
+  "紅蓮滾るバゼルギウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a7/MHRS-Seething_Bazelgeuse_Render.png/160px-MHRS-Seething_Bazelgeuse_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Seething_Bazelgeuse",
+   "取得日": "2026-12-03"
+  },
+  "ツィツィヤック": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/de/MHWI-Tzitzi-Ya-Ku_Render.png/160px-MHWI-Tzitzi-Ya-Ku_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Tzitzi-Ya-Ku",
+   "取得日": "2026-12-03"
+  },
+  "ブラントドス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0f/MHWI-Beotodus_Render.png/160px-MHWI-Beotodus_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Beotodus",
+   "取得日": "2026-12-03"
+  },
+  "バフバロ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/17/MHWI-Banbaro_Render.png/160px-MHWI-Banbaro_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Banbaro",
+   "取得日": "2026-12-03"
+  },
+  "イヴェルカーナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c0/MHRS-Velkhana_Render.png/160px-MHRS-Velkhana_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Velkhana",
+   "取得日": "2026-12-03"
+  },
+  "ネロミェール": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b8/MHWI-Namielle_Render.webp/160px-MHWI-Namielle_Render.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Namielle",
+   "取得日": "2026-12-03"
+  },
+  "アン・イシュワルダ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0f/MHWI-Shara_Ishvalda_Render_002.png/160px-MHWI-Shara_Ishvalda_Render_002.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shara_Ishvalda",
+   "取得日": "2026-12-03"
+  },
+  "メル・ゼナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/44/MHRS-Malzeno_Render_003.webp/160px-MHRS-Malzeno_Render_003.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Malzeno",
+   "取得日": "2026-12-03"
+  },
+  "原初を刻むメル・ゼナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b9/MHRS-Primordial_Malzeno_Render.png/160px-MHRS-Primordial_Malzeno_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Primordial_Malzeno",
+   "取得日": "2026-12-03"
+  },
+  "ルナガロン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/62/MHRS-Lunagaron_Render.png/160px-MHRS-Lunagaron_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lunagaron",
+   "取得日": "2026-12-03"
+  },
+  "ガランゴルム": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/45/MHRS-Garangolm_Render.png/160px-MHRS-Garangolm_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Garangolm",
+   "取得日": "2026-12-03"
+  },
+  "ガイアデルム": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0d/MHRS-Gaismagorm_Render.png/160px-MHRS-Gaismagorm_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gaismagorm",
+   "取得日": "2026-12-03"
+  },
+  "エスピナス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/db/MHRS-Espinas_Render.png/160px-MHRS-Espinas_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Espinas",
+   "取得日": "2026-12-03"
+  },
+  "エスピナス亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f5/MHRS-Flaming_Espinas_Render.png/160px-MHRS-Flaming_Espinas_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Flaming_Espinas",
+   "取得日": "2026-12-03"
+  },
+  "チャタカブラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a0/MHWA-Chatacabra_Render_001.webp/160px-MHWA-Chatacabra_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Chatacabra",
+   "取得日": "2026-12-03"
+  },
+  "バーラハーラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/66/MHWA-Balahara_Render_001.webp/160px-MHWA-Balahara_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Balahara",
+   "取得日": "2026-12-03"
+  },
+  "ケマトリス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2b/MHWA-Quematrice_Render_001.webp/160px-MHWA-Quematrice_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Quematrice",
+   "取得日": "2026-12-03"
+  },
+  "ラバラ・バリナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/10/MHWA-Lala_Barina_Render_001.webp/160px-MHWA-Lala_Barina_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Lala_Barina",
+   "取得日": "2026-12-03"
+  },
+  "ドシャグマ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/dc/MHWA-Doshaguma_Render_001.webp/160px-MHWA-Doshaguma_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Doshaguma",
+   "取得日": "2026-12-03"
+  },
+  "ププロポル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2a/MHWA-Rompopolo_Render_001.webp/160px-MHWA-Rompopolo_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rompopolo",
+   "取得日": "2026-12-03"
+  },
+  "アジャラカン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/95/MHWA-Ajarakan_Render_001.webp/160px-MHWA-Ajarakan_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ajarakan",
+   "取得日": "2026-12-03"
+  },
+  "ヒラバミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/5d/MHWA-Hirabami_Render_001.webp/160px-MHWA-Hirabami_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hirabami",
+   "取得日": "2026-12-03"
+  },
+  "レ・ダウ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/73/MHWA-Rey_Dau_Render_001.webp/160px-MHWA-Rey_Dau_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rey_Dau",
+   "取得日": "2026-12-03"
+  },
+  "ウズ・トゥナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/51/MHWA-Uth_Duna_Render_001.webp/160px-MHWA-Uth_Duna_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Uth_Duna",
+   "取得日": "2026-12-03"
+  },
+  "ヌ・エグドラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/24/MHWA-Nu_Udra_Render_001.webp/160px-MHWA-Nu_Udra_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nu_Udra",
+   "取得日": "2026-12-03"
+  },
+  "ジン・ダハド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/50/MHWA-Jin_Dahaad_Render_001.webp/160px-MHWA-Jin_Dahaad_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jin_Dahaad",
+   "取得日": "2026-12-03"
+  },
+  "アルシュベルド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/93/MHWA-Arkveld_Render_001.webp/160px-MHWA-Arkveld_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Arkveld",
+   "取得日": "2026-12-03"
+  },
+  "シーウー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2b/MHWA-Xu_Wu_Render_001.webp/160px-MHWA-Xu_Wu_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Xu_Wu",
+   "取得日": "2026-12-03"
+  },
+  "護竜アルシュベルド": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2e/MHWA-Guardian_Arkveld_Render_001.webp/160px-MHWA-Guardian_Arkveld_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Arkveld",
+   "取得日": "2026-12-03"
+  },
+  "護竜ドシャグマ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7a/MHWA-Guardian_Doshaguma_Render_001.webp/160px-MHWA-Guardian_Doshaguma_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Doshaguma",
+   "取得日": "2026-12-03"
+  },
+  "護竜リオレウス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a8/MHWA-Guardian_Rathalos_Render_001.webp/160px-MHWA-Guardian_Rathalos_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Rathalos",
+   "取得日": "2026-12-03"
+  },
+  "護竜オドガロン亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a0/MHWA-Guardian_Ebony_Odogaron_Render_001.webp/160px-MHWA-Guardian_Ebony_Odogaron_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Ebony_Odogaron",
+   "取得日": "2026-12-03"
+  },
+  "護竜アンジャナフ亜種": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/99/MHWA-Guardian_Fulgur_Anjanath_Render_001.webp/160px-MHWA-Guardian_Fulgur_Anjanath_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Fulgur_Anjanath",
+   "取得日": "2026-12-03"
+  },
+  "ゾ・シア": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/50/MHWA-Zoh_Shia_Render_001.webp/160px-MHWA-Zoh_Shia_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Zoh_Shia",
+   "取得日": "2026-12-03"
+  },
+  "サメ": {
+   "img": "",
+   "page": "https://monsterhunterwiki.org/wiki/Fish",
+   "取得日": "2026-12-03",
+   "メモ": "Wiki で別ページ（Fish）に転送されたため使わない"
+  },
+  "マンボウ": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "ナマズ": {
+   "img": "",
+   "page": "https://monsterhunterwiki.org/wiki/Gajau",
+   "取得日": "2026-12-03",
+   "メモ": "Wiki で別ページ（Gajau）に転送されたため使わない"
+  },
+  "ガライーバ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/ca/MHRS-Gajau_Render.png/160px-MHRS-Gajau_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gajau",
+   "取得日": "2026-12-03"
+  },
+  "アプトノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a1/MHWI-Aptonoth_Render.png/160px-MHWI-Aptonoth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Aptonoth",
+   "取得日": "2026-12-03"
+  },
+  "ケルビ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/19/MHRS-Kelbi_Render.png/160px-MHRS-Kelbi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kelbi",
+   "取得日": "2026-12-03"
+  },
+  "モス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/25/MHWI-Mosswine_Render.webp/160px-MHWI-Mosswine_Render.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Mosswine",
+   "取得日": "2026-12-03"
+  },
+  "アプケロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/a1/MHWorld-Apceros_Render.png/160px-MHWorld-Apceros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Apceros",
+   "取得日": "2026-12-03"
+  },
+  "ガウシカ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/63/MHRS-Anteka_Render.png/160px-MHRS-Anteka_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Anteka",
+   "取得日": "2026-12-03"
+  },
+  "ポポ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/95/MHRS-Popo_Render.png/160px-MHRS-Popo_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Popo",
+   "取得日": "2026-12-03"
+  },
+  "エピオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cd/MH3U-Epioth_Render_001.webp/160px-MH3U-Epioth_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Epioth",
+   "取得日": "2026-12-03"
+  },
+  "リノプロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b3/MHRS-Rhenoplos_Render.png/160px-MHRS-Rhenoplos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rhenoplos",
+   "取得日": "2026-12-03"
+  },
+  "ズワロポス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ab/MHRS-Slagtoth_Render.png/160px-MHRS-Slagtoth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Slagtoth",
+   "取得日": "2026-12-03"
+  },
+  "ムーファ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/de/MHGU-Moofah_Render.png/160px-MHGU-Moofah_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Moofah",
+   "取得日": "2026-12-03"
+  },
+  "リモセトス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cc/MHGU-Larinoth_Render.png/160px-MHGU-Larinoth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Larinoth",
+   "取得日": "2026-12-03"
+  },
+  "ケストドン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/98/MHRS-Kestodon_Render.png/160px-MHRS-Kestodon_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kestodon",
+   "取得日": "2026-12-03"
+  },
+  "ガストドン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7e/MHWI-Gastodon_Render.png/160px-MHWI-Gastodon_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gastodon",
+   "取得日": "2026-12-03"
+  },
+  "メルクー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e4/MHRS-Gowngoat_Render_001.webp/160px-MHRS-Gowngoat_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gowngoat",
+   "取得日": "2026-12-03"
+  },
+  "ケラトノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/24/MHWA-Ceratonoth_Render_001.webp/160px-MHWA-Ceratonoth_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ceratonoth",
+   "取得日": "2026-12-03"
+  },
+  "ダルトドン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/57/MHWA-Dalthydon_Render_001.webp/160px-MHWA-Dalthydon_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Dalthydon",
+   "取得日": "2026-12-03"
+  },
+  "ラフマー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/35/MHWA-Rafma_Render_001.webp/160px-MHWA-Rafma_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rafma",
+   "取得日": "2026-12-03"
+  },
+  "アイルー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/10/MHRS-Felyne_Render.png/160px-MHRS-Felyne_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Felyne",
+   "取得日": "2026-12-03"
+  },
+  "メラルー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b1/MHRS-Melynx_Render.png/160px-MHRS-Melynx_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Melynx",
+   "取得日": "2026-12-03"
+  },
+  "チャチャブー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/2c/MH2-Shakalaka_Render_001.png/160px-MH2-Shakalaka_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shakalaka",
+   "取得日": "2026-12-03"
+  },
+  "テトルー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/51/MHWI-Grimalkyne_Render.png/160px-MHWI-Grimalkyne_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Grimalkyne",
+   "取得日": "2026-12-03"
+  },
+  "ガジャブー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ef/MHWI-Gajalaka_Render.png/160px-MHWI-Gajalaka_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gajalaka",
+   "取得日": "2026-12-03"
+  },
+  "キングガジャブー": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "ボワボワ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/46/MHWI-Boaboa_Render.png/160px-MHWI-Boaboa_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Boaboa",
+   "取得日": "2026-12-03"
+  },
+  "モリバー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/06/MHWA-Wudwud_Render_001.webp/160px-MHWA-Wudwud_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Wudwud",
+   "取得日": "2026-12-03"
+  },
+  "ランゴスタ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d2/MHWA-Vespoid_Render_001.webp/160px-MHWA-Vespoid_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Vespoid",
+   "取得日": "2026-12-03"
+  },
+  "カンタロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d6/MHWI-Hornetaur_Render_001.png/160px-MHWI-Hornetaur_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hornetaur",
+   "取得日": "2026-12-03"
+  },
+  "大雷光虫": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/04/MHWilds-Great_Thunderbug_Render_001.webp/160px-MHWilds-Great_Thunderbug_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Great_Thunderbug",
+   "取得日": "2026-12-03"
+  },
+  "オルタロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/0b/MHRS-Altaroth_Render.png/160px-MHRS-Altaroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Altaroth",
+   "取得日": "2026-12-03"
+  },
+  "ブナハブラ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/b2/MHRS-Bnahabra_Render.png/160px-MHRS-Bnahabra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bnahabra",
+   "取得日": "2026-12-03"
+  },
+  "クンチュウ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4e/MH4U-Konchu_Render.png/160px-MH4U-Konchu_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Konchu",
+   "取得日": "2026-12-03"
+  },
+  "ブブラチカ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/97/MHWA-Bulaqchi_Render_001.webp/160px-MHWA-Bulaqchi_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bulaqchi",
+   "取得日": "2026-12-03"
+  },
+  "ネマラチカ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/44/MHWA-Comaqchi_Render_001.webp/160px-MHWA-Comaqchi_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Comaqchi",
+   "取得日": "2026-12-03"
+  },
+  "ヤオザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/76/MHRS-Hermitaur_Render_001.webp/160px-MHRS-Hermitaur_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Hermitaur",
+   "取得日": "2026-12-03"
+  },
+  "ガミザミ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/b/ba/MHRS-Ceanataur_Render_001.webp/160px-MHRS-Ceanataur_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ceanataur",
+   "取得日": "2026-12-03"
+  },
+  "ブルファンゴ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/a/ae/MHRS-Bullfango_Render.png/160px-MHRS-Bullfango_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bullfango",
+   "取得日": "2026-12-03"
+  },
+  "コンガ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/ea/MHWA-Conga_Render_001.webp/160px-MHWA-Conga_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Conga",
+   "取得日": "2026-12-03"
+  },
+  "ブランゴ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/de/MHWA-Blango_Render_001.webp/160px-MHWA-Blango_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Blango",
+   "取得日": "2026-12-03"
+  },
+  "ガルク": {
+   "img": "",
+   "page": "",
+   "取得日": "2026-12-03",
+   "メモ": "ページなし"
+  },
+  "ブンブジナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/76/MHRS-Bombadgy_Render.png/160px-MHRS-Bombadgy_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Bombadgy",
+   "取得日": "2026-12-03"
+  },
+  "ランポス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/1e/Exoprimal_Velociprey_Render_001.png/160px-Exoprimal_Velociprey_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Velociprey",
+   "取得日": "2026-12-03"
+  },
+  "ゲネポス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/58/MH4U-Genprey_Render.png/160px-MH4U-Genprey_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Genprey",
+   "取得日": "2026-12-03"
+  },
+  "イーオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d3/MH4U-Ioprey_Render.png/160px-MH4U-Ioprey_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ioprey",
+   "取得日": "2026-12-03"
+  },
+  "ギアノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/70/2ndGen-Giaprey_Render.png/160px-2ndGen-Giaprey_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Giaprey",
+   "取得日": "2026-12-03"
+  },
+  "ジャギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/04/MHRS-Jaggi_Render.png/160px-MHRS-Jaggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jaggi",
+   "取得日": "2026-12-03"
+  },
+  "ジャギィノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/54/MHRS-Jaggia_Render.png/160px-MHRS-Jaggia_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jaggia",
+   "取得日": "2026-12-03"
+  },
+  "バギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/56/MHRS-Baggi_Render.png/160px-MHRS-Baggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Baggi",
+   "取得日": "2026-12-03"
+  },
+  "ガーグァ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/67/MHRS-Gargwa_Render.png/160px-MHRS-Gargwa_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gargwa",
+   "取得日": "2026-12-03"
+  },
+  "フロギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cf/MHRS-Wroggi_Render.png/160px-MHRS-Wroggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Wroggi",
+   "取得日": "2026-12-03"
+  },
+  "マッカォ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/58/MHGU-Maccao_Render.png/160px-MHGU-Maccao_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Maccao",
+   "取得日": "2026-12-03"
+  },
+  "イズチ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7d/MHRS-Izuchi_Render.png/160px-MHRS-Izuchi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Izuchi",
+   "取得日": "2026-12-03"
+  },
+  "オルギィ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/26/MHRS-Boggi_Render_001.webp/160px-MHRS-Boggi_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Boggi",
+   "取得日": "2026-12-03"
+  },
+  "タリオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f4/MHWA-Talioth_Render_001.webp/160px-MHWA-Talioth_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Talioth",
+   "取得日": "2026-12-03"
+  },
+  "クラノダス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/20/MHWA-Kranodath_Render_001.webp/160px-MHWA-Kranodath_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Kranodath",
+   "取得日": "2026-12-03"
+  },
+  "ポルケピナ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/2/21/MHWA-Porkeplume_Render_001.webp/160px-MHWA-Porkeplume_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Porkeplume",
+   "取得日": "2026-12-03"
+  },
+  "ガレオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f1/2ndGen-Cephalos_Render.png/160px-2ndGen-Cephalos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Cephalos",
+   "取得日": "2026-12-03"
+  },
+  "デルクス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/f0/MHRS-Delex_Render.png/160px-MHRS-Delex_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Delex",
+   "取得日": "2026-12-03"
+  },
+  "ギィギ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e7/MH3U-Giggi_Render.png/160px-MH3U-Giggi_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Giggi",
+   "取得日": "2026-12-03"
+  },
+  "ルドロス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/45/MHRS-Ludroth_Render.png/160px-MHRS-Ludroth_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ludroth",
+   "取得日": "2026-12-03"
+  },
+  "ウロコトル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/37/MHRS-Uroktor_Render_001.webp/160px-MHRS-Uroktor_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Uroktor",
+   "取得日": "2026-12-03"
+  },
+  "ガジオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/07/MHWA-Gajios_Render_001.webp/160px-MHWA-Gajios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gajios",
+   "取得日": "2026-12-03"
+  },
+  "ピラギル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/3/30/MHWA-Piragill_Render_001.webp/160px-MHWA-Piragill_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Piragill",
+   "取得日": "2026-12-03"
+  },
+  "ジャグラス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fc/MHRS-Jagras_Render.png/160px-MHRS-Jagras_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Jagras",
+   "取得日": "2026-12-03"
+  },
+  "シャムオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4a/MHWI-Shamos_Render.png/160px-MHWI-Shamos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Shamos",
+   "取得日": "2026-12-03"
+  },
+  "ギルオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cb/MHWI-Girros_Render.png/160px-MHWI-Girros_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Girros",
+   "取得日": "2026-12-03"
+  },
+  "ウルグ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/c2/MHWI-Wulg_Render.png/160px-MHWI-Wulg_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Wulg",
+   "取得日": "2026-12-03"
+  },
+  "スクアギル": {
+   "img": "https://monsterhunterwiki.org/images/thumb/9/9b/MHRS-Zamite_Render.png/160px-MHRS-Zamite_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Zamite",
+   "取得日": "2026-12-03"
+  },
+  "ゼレドロン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/db/MHWA-Gelidron_Render_001.webp/160px-MHWA-Gelidron_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Gelidron",
+   "取得日": "2026-12-03"
+  },
+  "ガンロン": {
+   "img": "",
+   "page": "https://monsterhunterwiki.org/wiki/Gandron",
+   "取得日": "2026-12-03"
+  },
+  "ネルスキュラベビー": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/85/MHWA-Nerscylla_Hatchling_Render_001.webp/160px-MHWA-Nerscylla_Hatchling_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Nerscylla_Hatchling",
+   "取得日": "2026-12-03"
+  },
+  "ツケヒバキ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/84/MHRS-Rachnoid_Render.png/160px-MHRS-Rachnoid_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Rachnoid",
+   "取得日": "2026-12-03"
+  },
+  "ハゼヒバキ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/f/fd/MHRS-Pyrantula_Render_001.png/160px-MHRS-Pyrantula_Render_001.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Pyrantula",
+   "取得日": "2026-12-03"
+  },
+  "ガブラス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/e/e1/MHRS-Remobra_Render.png/160px-MHRS-Remobra_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Remobra",
+   "取得日": "2026-12-03"
+  },
+  "メルノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/70/MHWI-Mernos_Render.png/160px-MHWI-Mernos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Mernos",
+   "取得日": "2026-12-03"
+  },
+  "ノイオス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/1/11/MHWI-Noios_Render.png/160px-MHWI-Noios_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Noios",
+   "取得日": "2026-12-03"
+  },
+  "ラフィノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/4/4f/MHWI-Raphinos_Render.png/160px-MHWI-Raphinos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Raphinos",
+   "取得日": "2026-12-03"
+  },
+  "バルノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/00/MHWI-Barnos_Render.png/160px-MHWI-Barnos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Barnos",
+   "取得日": "2026-12-03"
+  },
+  "コルトス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/54/MHWI-Cortos_Render.png/160px-MHWI-Cortos_Render.png.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Cortos",
+   "取得日": "2026-12-03"
+  },
+  "バオノス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/6/60/MHWA-Baunos_Render_001.webp/160px-MHWA-Baunos_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Baunos",
+   "取得日": "2026-12-03"
+  },
+  "ハルプス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/0/09/MHWA-Harpios_Render_001.webp/160px-MHWA-Harpios_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Harpios",
+   "取得日": "2026-12-03"
+  },
+  "ミェンマオ": {
+   "img": "https://monsterhunterwiki.org/images/thumb/5/56/MHWA-Myenmao_Render_001.webp/160px-MHWA-Myenmao_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Myenmao",
+   "取得日": "2026-12-03"
+  },
+  "護竜セクレト": {
+   "img": "https://monsterhunterwiki.org/images/thumb/d/d7/MHWA-Guardian_Seikret_Render_001.webp/160px-MHWA-Guardian_Seikret_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Guardian_Seikret",
+   "取得日": "2026-12-03"
+  },
+  "ベヒーモス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/7d/MHWI-Behemoth_Render_001.webp/160px-MHWI-Behemoth_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Behemoth",
+   "取得日": "2026-12-03"
+  },
+  "レーシェン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/8/89/MHWI-Leshen_Render.webp/160px-MHWI-Leshen_Render.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Leshen",
+   "取得日": "2026-12-03"
+  },
+  "エンシェント・レーシェン": {
+   "img": "https://monsterhunterwiki.org/images/thumb/c/cb/MHWI-Ancient_Leshen_Render.webp/160px-MHWI-Ancient_Leshen_Render.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Ancient_Leshen",
+   "取得日": "2026-12-03"
+  },
+  "オメガ・プラネテス": {
+   "img": "https://monsterhunterwiki.org/images/thumb/7/79/MHWA-Omega_Planetes_Render_001.webp/160px-MHWA-Omega_Planetes_Render_001.webp",
+   "page": "https://monsterhunterwiki.org/wiki/Omega_Planetes",
+   "取得日": "2026-12-03"
+  }
+ }
+}

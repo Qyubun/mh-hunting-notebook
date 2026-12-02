@@ -154,6 +154,18 @@ def build_common(cfg):
                     res["monsters"].append({"n": name, "cat": cat, "no": r.get("No."), "sp": tx(r.get("種族")), "al": tx(r.get("別名")),
                                             "en": tx(r.get("英名")), "first": tx(r.get("初登場作品")), "ap": [], "weak": [], "atk": [],
                                             "note": tx(r.get("備考") or r.get("区分") or r.get("コラボ先"))})
+        # 図鑑の画像（URL だけ。モンスター画像_取得.py が集めたもの）
+        ip = os.path.join(HERE, "モンスター画像.json")
+        if os.path.exists(ip):
+            imgs = json.load(open(ip, encoding="utf-8")).get("画像", {})
+            n_img = 0
+            for m in res["monsters"]:
+                v = imgs.get(m["n"]) or {}
+                if v.get("img"):
+                    m["img"], m["imgPage"] = v["img"], v.get("page", "")
+                    n_img += 1
+            res["imageSource"] = "Monster Hunter Wiki（monsterhunterwiki.org・非公式のファンWiki）"
+            print(f"  画像: {n_img}体")
         for r in table(wb, "モンスター概要", "区分"):
             res["overview"].append({k: tx(v) for k, v in r.items()})
         for s in cfg["シリーズ"]:
@@ -170,6 +182,19 @@ def build_common(cfg):
         res["summary"] = [{k: tx(v) for k, v in r.items()} for r in table(wb, "タイトル別サマリー", "タイトル")]
         res["timeline"] = [{k: tx(v) for k, v in r.items()} for r in table(wb, "年表", "日付")]
         res["sources"] = [{k: tx(v) for k, v in r.items()} for r in table(wb, "出典", "キー")]
+        # 公式サイト（取り込み\公式サイト.json。確かめた URL だけを書く）
+        sp = os.path.join(HERE, "公式サイト.json")
+        if os.path.exists(sp):
+            sites = json.load(open(sp, encoding="utf-8")).get("サイト", {})
+            known = {t.get("タイトル") for t in res["titles"]}
+            for k in sites:
+                if k not in known:
+                    warn("公式サイト.json の作品名がタイトル一覧にない: " + k)
+            for t in res["titles"]:
+                v = sites.get(t.get("タイトル")) or {}
+                if v.get("url"):
+                    t["_site"] = {"url": v["url"], "checked": v.get("確認日", ""), "note": v.get("メモ", "")}
+            print(f"  公式サイト: {sum(1 for t in res['titles'] if t.get('_site'))}作品")
     write("common", res, "MHDATA.common")
     print(f"共通: モンスター {len(res['monsters'])} / 作品 {len(res['titles'])} / 年表 {len(res['timeline'])}")
 

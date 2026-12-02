@@ -37,7 +37,11 @@
   App.sheet = function (title, body, foot) {
     const root = document.getElementById("sheet-root");
     const back = h("div.sheet-back", { role: "dialog", "aria-modal": "true", "aria-label": title });
-    const close = () => { back.remove(); document.removeEventListener("keydown", esc); };
+    const close = () => {
+      back.remove(); document.removeEventListener("keydown", esc);
+      // 開いている間にほかの端末の変更が届いていたら、閉じたときに描き直す
+      if (App.pendingRender && !root.querySelector(".sheet-back")) { App.pendingRender = false; App.render(); }
+    };
     const esc = (e) => e.key === "Escape" && close();
     back.addEventListener("click", (e) => e.target === back && close());
     document.addEventListener("keydown", esc);
@@ -62,6 +66,7 @@
       h("button.btn.grow", { onclick: () => s.close() }, "やめる"),
       h("button.btn.primary.grow", { onclick: () => { s.close(); onOk(inp.value.trim()); } }, "OK"),
     ]);
+    inp.addEventListener("keydown", (e) => { if (e.key === "Enter" && !e.isComposing) { e.preventDefault(); s.close(); onOk(inp.value.trim()); } });
     setTimeout(() => inp.focus(), 50);
   };
 

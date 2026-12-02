@@ -124,6 +124,46 @@
     view.appendChild(h("div.notice", `${s.short}の${what}はまだありません。装備データ（装備_${s.short}.xlsx）を用意して「シリーズ設定.json」に登録し、取り込み.bat を実行すると使えるようになります。`));
   };
 
+  // ---------- 端末のあいだで共有（app/sync.js） ----------
+  function syncSection(getSheet) {
+    const box = h("div");
+    const S = App.sync;
+    function draw() {
+      box.textContent = "";
+      box.append(h("h3", "ほかの端末と共有"));
+      if (!S) return box.append(h("p.dim", "共有の部品が読み込めませんでした"));
+      if (S.on) {
+        const st = S.status;
+        box.append(
+          h("p.sub", "つながっています。メモ・お気に入り・チェック・装備構成・所持品を、同じトークンでつないだ端末どうしで自動でそろえます（開いたとき・変えて数秒後）。"),
+          h("p.dim", (st.last ? "最後に共有: " + st.last : "まだ共有していません") + (st.error ? "　⚠ " + st.error : "")),
+          h("div.row",
+            h("button.btn.primary.grow", { onclick: async (e) => { e.target.disabled = true; await S.now(); App.toast(S.status.error ? "共有できませんでした" : "共有しました"); draw(); } }, "今すぐ共有"),
+            h("button.btn.grow", { onclick: () => App.confirm("この端末の共有をやめますか？（この端末のデータも、共有先のデータも消えません）", "やめる", () => { S.disconnect(); draw(); }) }, "共有をやめる")),
+          h("p.dim", h("a", { href: S.gistUrl, target: "_blank", rel: "noopener" }, "共有データの置き場所（GitHub の非公開 Gist）")));
+      } else {
+        const tok = h("input", { type: "password", placeholder: "GitHub のトークン（github_pat_… / ghp_…）", autocomplete: "off", "aria-label": "GitHub のトークン" });
+        box.append(
+          h("p.sub", "自分の GitHub アカウントの非公開 Gist にデータを置いて、スマホ・PC などで同じ内容を使えます。各端末で同じトークンを入れてつなぎます。"),
+          h("details", h("summary", "トークンの作り方"), h("ol.sub",
+            h("li", "PC で GitHub にログインし、Settings → Developer settings → Personal access tokens を開く"),
+            h("li", "Fine-grained tokens なら「Account permissions → Gists」を Read and write に（Tokens (classic) なら gist にだけチェック）"),
+            h("li", "作ったトークンをコピーして、各端末のこの欄に貼る"),
+            h("li", "トークンはその端末のブラウザにだけ保存され、バックアップファイルにも入りません。人に見せないでください"))),
+          tok,
+          h("div", { style: { height: "8px" } }),
+          h("button.btn.primary.block", { onclick: async (e) => {
+            if (!tok.value.trim()) return App.toast("トークンを貼ってください");
+            e.target.disabled = true; e.target.textContent = "つないでいます…";
+            try { await S.connect(tok.value); App.toast("つなぎました"); draw(); }
+            catch (err) { App.toast(err.message); e.target.disabled = false; e.target.textContent = "つなぐ"; }
+          } }, "つなぐ"));
+      }
+    }
+    draw();
+    return box;
+  }
+
   // ---------- 設定・バックアップ ----------
   document.getElementById("btn-settings").addEventListener("click", () => {
     const st = Store.state;
@@ -142,6 +182,7 @@
     const warn = (D.seriesList && D.seriesList.warnings) || [];
     const counts = `お気に入り ${Object.keys(st.fav).length} / チェック ${Object.keys(st.hunted).length} / メモ ${st.memos.length} / 装備構成 ${st.builds.length} / 所持品 ${Object.values(st.owned).reduce((a, o) => a + o.charms.length + o.weapons.length, 0)}`;
     const s = App.sheet("設定・バックアップ", [
+      syncSection(() => s),
       h("h3", "バックアップ"),
       h("p.sub", "お気に入り・チェック・メモ・装備構成・所持品はこのブラウザに保存されています。Excel を取り込み直しても消えません。ブラウザのデータを消すと消えるので、ときどき書き出してください。"),
       h("p.dim", counts),

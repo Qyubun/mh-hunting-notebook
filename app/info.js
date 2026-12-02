@@ -34,10 +34,11 @@
         box.appendChild(h("h3", g + `（${ts.length}）`));
         for (const [t, idx] of ts) {
           box.appendChild(h("div.card.tap", { onclick: () => { location.hash = "series/" + idx; } },
-            h("div.row",
+            h("div.row.nowrap",
               h("div.grow",
                 h("div.card-title", t["タイトル"]),
                 h("div.meta", [t["機種"], t["日本の発売日・配信開始日"] || "発売日未確認"].filter(Boolean).join("・"))),
+              t._site ? h("a.btn.small", { href: t._site.url, target: "_blank", rel: "noopener", onclick: (e) => e.stopPropagation(), "aria-label": t["タイトル"] + " の公式サイトを開く" }, "公式") : null,
               h("span.dim", { "aria-hidden": "true" }, "›"))));
         }
       }
@@ -63,6 +64,9 @@
     view.append(
       h("button.btn.small", { onclick: () => { location.hash = "series"; } }, "‹ シリーズ一覧へ"),
       h("h2", name),
+      t._site ? h("div", { style: { margin: "0 0 10px" } },
+        h("a.btn.primary.block", { href: t._site.url, target: "_blank", rel: "noopener" }, "公式サイトを開く ↗"),
+        h("p.dim", { style: { marginTop: "4px" } }, t._site.url.replace(/^https?:\/\//, "") + (t._site.checked ? `（${t._site.checked} 確認）` : "") + (t._site.note ? "・" + t._site.note : ""))) : null,
       h("div.card", App.kv(
         "分類", t["分類"] || "-",
         "機種", t["機種"] || "-",

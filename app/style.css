@@ -95,7 +95,7 @@ h3 { font-family: var(--serif); font-size: 17px; margin: 18px 0 8px; color: var(
 .btn.small { min-height: 36px; padding: 4px 12px; font-size: 14px; }
 .btn.block { width: 100%; }
 .btn[disabled] { opacity: .45; cursor: default; }
-input[type=text], input[type=search], input[type=number], select, textarea {
+input[type=text], input[type=password], input[type=search], input[type=number], select, textarea {
   width: 100%; min-height: 44px; padding: 8px 12px; border-radius: 3px; border: 1px solid var(--line2); background: var(--paper-hi); color: var(--text);
   box-shadow: 0 1px 2px rgba(80,55,25,.15) inset;
 }
@@ -176,3 +176,16 @@ label.field > span { display: block; font-size: 13px; color: var(--sub); margin-
 .tl .date { color: var(--red); font-weight: 700; font-size: 13px; }
 details > summary { cursor: pointer; min-height: 40px; display: flex; align-items: center; color: var(--gold); }
 @media (min-width: 700px) { .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } }
+
+/* ---------- モンスターの画像 ---------- */
+.mon-thumb { width: 48px; height: 48px; flex: 0 0 48px; object-fit: contain; border-radius: 6px; background: rgba(120, 90, 50, .08); }
+.mon-ph { display: inline-flex; align-items: center; justify-content: center; color: var(--leather, #6b4a2b); font-weight: 700; font-size: 22px; border: 1px dashed rgba(120, 90, 50, .35); }
+.mon-figure { margin: 0 0 10px; text-align: center; }
+.mon-large { width: 100%; max-width: 240px; height: 200px; object-fit: contain; display: block; margin: 0 auto 4px; }
+span.mon-large { display: none; }
+.mon-figure figcaption { font-size: 12px; }
+.card > .row:has(> .mon-thumb) { flex-wrap: nowrap; align-items: flex-start; }
+.card > .row:has(> .mon-thumb) > .grow { min-width: 0; }
+.row.nowrap { flex-wrap: nowrap; }
+.row.nowrap > .grow { min-width: 0; }
+a.btn { text-decoration: none; white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }

@@ -68,6 +68,7 @@
       const chkB = h("button.check", { "aria-pressed": String(!!st.hunted[m.n]), "aria-label": "チェック", onclick: (e) => { e.stopPropagation(); toggle("hunted", m.n, chkB); } }, "✓");
       return h("div.card.tap", { onclick: () => detail(m) },
         h("div.row",
+          App.monImg(m, "mon-thumb"),
           h("div.grow",
             h("div.card-title", m.n, m.al ? h("span.sub", { style: { marginLeft: "8px", fontWeight: 400 } }, m.al) : null),
             h("div.meta", [m.sp, m.type, m.first ? "初登場 " + m.first : "", m.cat !== "大型" ? m.cat : ""].filter(Boolean).join("・")),
@@ -119,12 +120,23 @@
     drawList();
   };
 
+  // モンスターの画像（出典サイトから読む。読めないとき・無いときは頭文字の札）
+  App.monImg = function (m, cls) {
+    const ph = h("span.mon-ph." + cls, { "aria-hidden": "true" }, (m.n || "?").replace(/^(黒龍|祖龍|紅龍|煌黒龍)/, "").slice(0, 1));
+    if (!m.img) return ph;
+    const img = h("img." + cls, { src: m.img, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    img.addEventListener("error", () => img.replaceWith(ph));
+    return img;
+  };
+
   function detail(m) {
     const st = Store.state;
     const note = h("textarea", { placeholder: "このモンスターのメモ（立ち回り・素材など）", value: st.monsterNote[m.n] || "" });
     note.addEventListener("input", () => { if (note.value.trim()) st.monsterNote[m.n] = note.value; else delete st.monsterNote[m.n]; Store.save(); });
     const link = (u) => (u && /^https?:\/\//.test(u) ? h("a", { href: u, target: "_blank", rel: "noopener" }, u.replace(/^https?:\/\//, "").slice(0, 48)) : u || "未確認");
     App.sheet(m.n, [
+      m.img ? h("figure.mon-figure", App.monImg(m, "mon-large"),
+        h("figcaption.dim", "画像: ", h("a", { href: m.imgPage || "https://monsterhunterwiki.org/", target: "_blank", rel: "noopener" }, "Monster Hunter Wiki"), "（非公式・© CAPCOM）")) : null,
       App.kv(
         "別名", m.al || "未確認", "英名", m.en || "未確認", "種族", m.sp || "未確認", "種類", m.type || "-", "初登場", m.first || "未確認", "区分", m.cat,
         m.note ? "備考" : null, m.note || null),

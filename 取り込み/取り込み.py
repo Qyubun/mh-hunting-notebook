@@ -20,6 +20,21 @@ NOW = datetime.datetime.now().strftime("%Y-%m-%d %H:%M")
 WARN = []
 
 
+# 状態異常の英語名 → 日本語名（取り込み\状態異常の名前.json。Excel は書き換えない）
+try:
+    STATUS_JA = [(x["英語"], x["日本語"]) for x in json.load(open(os.path.join(HERE, "状態異常の名前.json"), encoding="utf-8"))["置き換え"]]
+except FileNotFoundError:
+    STATUS_JA = []
+
+
+def status_ja(s):
+    for en, ja in STATUS_JA:
+        s = s.replace(en + "（英語表記のまま）", ja).replace(en, ja)
+    if re.search(r"[A-Za-z]{4,}", re.sub(r"（[^）]*）|\([^)]*\)", "", s).replace("DOWN", "")):
+        warn("状態異常に英語のままの名前があります（状態異常の名前.json に足すと日本語になります）: " + s)
+    return s
+
+
 def warn(msg):
     WARN.append(msg)
     print("  [注意]", msg)
@@ -130,7 +145,7 @@ def build_common(cfg):
                 "weakDetail": tx(r.get("属性肉質（数値が大きいほど効く）")), "weakRef": tx(r.get("弱点の参照作品")),
                 "weakSrc": tx(r.get("弱点の出典")), "weakNote": tx(r.get("弱点の備考")),
                 "atk": els_in(r.get("攻撃属性")),
-                "atkRaw": tx(r.get("攻撃属性")), "status": tx(r.get("状態異常")), "atkSrc": tx(r.get("攻撃属性の出典")),
+                "atkRaw": tx(r.get("攻撃属性")), "status": status_ja(tx(r.get("状態異常"))), "atkSrc": tx(r.get("攻撃属性の出典")),
             })
         for sheet, cat in (("小型モンスター", "小型"), ("派生作品のモンスター", "派生作品"), ("コラボモンスター", "コラボ")):
             for r in table(wb, sheet, "モンスター"):

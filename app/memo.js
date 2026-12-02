@@ -34,7 +34,7 @@
 
     function edit(m) {
       const isNew = !m;
-      m = m || { id: Store.uid("m"), title: "", body: "", series: s ? s.id : "", updated: "" };
+      m = m || { id: Store.uid("m"), title: "", body: "", series: App.seriesList.some((x) => x.id === U().scope) ? U().scope : "", updated: "" }; // 絞り込み中のシリーズを初期値に
       const title = h("input", { type: "text", value: m.title, placeholder: "タイトル" });
       const body = h("textarea", { placeholder: "本文", style: { minHeight: "200px" } }, m.body);
       const ser = h("select", { "aria-label": "シリーズ" }, [h("option", { value: "" }, "共通（シリーズを付けない）"), ...App.seriesList.map((x) => h("option", { value: x.id, selected: x.id === m.series ? "" : null }, x.short))]);

@@ -154,18 +154,23 @@ def build_common(cfg):
                     res["monsters"].append({"n": name, "cat": cat, "no": r.get("No."), "sp": tx(r.get("種族")), "al": tx(r.get("別名")),
                                             "en": tx(r.get("英名")), "first": tx(r.get("初登場作品")), "ap": [], "weak": [], "atk": [],
                                             "note": tx(r.get("備考") or r.get("区分") or r.get("コラボ先"))})
-        # 図鑑の画像（URL だけ。モンスター画像_取得.py が集めたもの）
-        ip = os.path.join(HERE, "モンスター画像.json")
+        # 図鑑のアイコン（モンスターアイコン_変換.py が モンスターハンター\アイコン\ から作ったもの）
+        ip = os.path.join(HERE, "モンスターアイコン.json")
         if os.path.exists(ip):
-            imgs = json.load(open(ip, encoding="utf-8")).get("画像", {})
-            n_img = 0
+            icons = json.load(open(ip, encoding="utf-8")).get("アイコン", {})
+            n_icon = 0
             for m in res["monsters"]:
-                v = imgs.get(m["n"]) or {}
-                if v.get("img"):
-                    m["img"], m["imgPage"] = v["img"], v.get("page", "")
-                    n_img += 1
-            res["imageSource"] = "Monster Hunter Wiki（monsterhunterwiki.org・非公式のファンWiki）"
-            print(f"  画像: {n_img}体")
+                v = icons.get(m["cat"] + ":" + m["n"]) or {}
+                if v.get("file") and os.path.exists(os.path.join(TOOL, v["file"])):
+                    m["img"] = v["file"]
+                    m["imgSrc"] = v.get("出典", "")
+                    m["imgKind"] = v.get("種類", "")
+                    m["imgFrom"] = v.get("作品", "")
+                    n_icon += 1
+            res["imageSource"] = "Monster Hunter Wiki（monsterhunterwiki.org ほか・非公式のファンWiki）。モンスターハンター\アイコン\アイコン一覧.csv"
+            print(f"  アイコン: {n_icon}体")
+        else:
+            warn("モンスターアイコン.json が無い（モンスターアイコン_変換.py を先に実行）")
         for r in table(wb, "モンスター概要", "区分"):
             res["overview"].append({k: tx(v) for k, v in r.items()})
         for s in cfg["シリーズ"]:

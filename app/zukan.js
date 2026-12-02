@@ -120,11 +120,11 @@
     drawList();
   };
 
-  // モンスターの画像（出典サイトから読む。読めないとき・無いときは頭文字の札）
+  // モンスターのアイコン（icons/monsters/。無いとき・読めないときは頭文字の札）
   App.monImg = function (m, cls) {
     const ph = h("span.mon-ph." + cls, { "aria-hidden": "true" }, (m.n || "?").replace(/^(黒龍|祖龍|紅龍|煌黒龍)/, "").slice(0, 1));
     if (!m.img) return ph;
-    const img = h("img." + cls, { src: m.img, alt: "", loading: "lazy", decoding: "async", referrerpolicy: "no-referrer" });
+    const img = h("img." + cls, { src: m.img, alt: "", loading: "lazy", decoding: "async" });
     img.addEventListener("error", () => img.replaceWith(ph));
     return img;
   };
@@ -136,7 +136,9 @@
     const link = (u) => (u && /^https?:\/\//.test(u) ? h("a", { href: u, target: "_blank", rel: "noopener" }, u.replace(/^https?:\/\//, "").slice(0, 48)) : u || "未確認");
     App.sheet(m.n, [
       m.img ? h("figure.mon-figure", App.monImg(m, "mon-large"),
-        h("figcaption.dim", "画像: ", h("a", { href: m.imgPage || "https://monsterhunterwiki.org/", target: "_blank", rel: "noopener" }, "Monster Hunter Wiki"), "（非公式・© CAPCOM）")) : null,
+        h("figcaption.dim", [m.imgFrom, m.imgKind].filter(Boolean).join("の") + (m.imgFrom || m.imgKind ? "・" : ""), "出典: ",
+          /^https?:/.test(m.imgSrc || "") ? h("a", { href: m.imgSrc, target: "_blank", rel: "noopener" }, /fandom/.test(m.imgSrc) ? "Monster Hunter Wiki（Fandom）" : "Monster Hunter Wiki") : "Monster Hunter Wiki",
+          "（非公式・© CAPCOM）")) : null,
       App.kv(
         "別名", m.al || "未確認", "英名", m.en || "未確認", "種族", m.sp || "未確認", "種類", m.type || "-", "初登場", m.first || "未確認", "区分", m.cat,
         m.note ? "備考" : null, m.note || null),

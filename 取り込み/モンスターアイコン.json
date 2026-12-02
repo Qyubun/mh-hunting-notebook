@@ -1,0 +1,3241 @@
+{
+ "説明": "図鑑のアイコン。モンスターアイコン_変換.py が モンスターハンター\\アイコン\\ から作る。キーは「区分:モンスター名」",
+ "元の一覧": "出典: Monster Hunter Wiki（英語版・非公式） https://monsterhunterwiki.org/ / 取得日: 2026-12-03",
+ "アイコン": {
+  "大型:リオレイア": {
+   "file": "icons/monsters/L001.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Rathian_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\001_リオレイア.png"
+  },
+  "大型:リオレイア亜種": {
+   "file": "icons/monsters/L002.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Pink_Rathian_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\002_リオレイア亜種.png"
+  },
+  "大型:リオレイア希少種": {
+   "file": "icons/monsters/L003.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Gold_Rathian_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\003_リオレイア希少種.png"
+  },
+  "大型:紫毒姫リオレイア": {
+   "file": "icons/monsters/L004.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Dreadqueen_Rathian_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\004_紫毒姫リオレイア.png"
+  },
+  "大型:ヌシ・リオレイア": {
+   "file": "icons/monsters/L005.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Rathian_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\005_ヌシ・リオレイア.png"
+  },
+  "大型:リオレウス": {
+   "file": "icons/monsters/L006.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Rathalos_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\006_リオレウス.png"
+  },
+  "大型:リオレウス亜種": {
+   "file": "icons/monsters/L007.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Azure_Rathalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\007_リオレウス亜種.png"
+  },
+  "大型:リオレウス希少種": {
+   "file": "icons/monsters/L008.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Silver_Rathalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\008_リオレウス希少種.png"
+  },
+  "大型:黒炎王リオレウス": {
+   "file": "icons/monsters/L009.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Dreadking_Rathalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\009_黒炎王リオレウス.png"
+  },
+  "大型:ヌシ・リオレウス": {
+   "file": "icons/monsters/L010.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Rathalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\010_ヌシ・リオレウス.png"
+  },
+  "大型:フルフル": {
+   "file": "icons/monsters/L011.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Khezu_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\011_フルフル.png"
+  },
+  "大型:フルフル亜種": {
+   "file": "icons/monsters/L012.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Red_Khezu_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\012_フルフル亜種.png"
+  },
+  "大型:バサルモス": {
+   "file": "icons/monsters/L013.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Basarios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\013_バサルモス.png"
+  },
+  "大型:バサルモス亜種": {
+   "file": "icons/monsters/L014.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Ruby_Basarios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\014_バサルモス亜種.png"
+  },
+  "大型:グラビモス": {
+   "file": "icons/monsters/L015.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gravios_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\015_グラビモス.png"
+  },
+  "大型:グラビモス亜種": {
+   "file": "icons/monsters/L016.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Black_Gravios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\016_グラビモス亜種.png"
+  },
+  "大型:モノブロス": {
+   "file": "icons/monsters/L017.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Monoblos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\017_モノブロス.png"
+  },
+  "大型:モノブロス亜種": {
+   "file": "icons/monsters/L018.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-White_Monoblos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\018_モノブロス亜種.png"
+  },
+  "大型:ディアブロス": {
+   "file": "icons/monsters/L019.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Diablos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\019_ディアブロス.png"
+  },
+  "大型:ディアブロス亜種": {
+   "file": "icons/monsters/L020.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Black_Diablos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\020_ディアブロス亜種.png"
+  },
+  "大型:鏖魔ディアブロス": {
+   "file": "icons/monsters/L021.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Bloodbath_Diablos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\021_鏖魔ディアブロス.png"
+  },
+  "大型:ヌシ・ディアブロス": {
+   "file": "icons/monsters/L022.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Diablos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\022_ヌシ・ディアブロス.png"
+  },
+  "大型:イャンクック": {
+   "file": "icons/monsters/L023.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Yian_Kut-Ku_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\023_イャンクック.png"
+  },
+  "大型:イャンクック亜種": {
+   "file": "icons/monsters/L024.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Blue_Yian_Kut-Ku_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\024_イャンクック亜種.png"
+  },
+  "大型:ゲリョス": {
+   "file": "icons/monsters/L025.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gypceros_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\025_ゲリョス.png"
+  },
+  "大型:ゲリョス亜種": {
+   "file": "icons/monsters/L026.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Purple_Gypceros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\026_ゲリョス亜種.png"
+  },
+  "大型:ガノトトス": {
+   "file": "icons/monsters/L027.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Plesioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\027_ガノトトス.png"
+  },
+  "大型:ガノトトス亜種": {
+   "file": "icons/monsters/L028.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Green_Plesioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\028_ガノトトス亜種.png"
+  },
+  "大型:キリン": {
+   "file": "icons/monsters/L029.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Kirin_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\029_キリン.png"
+  },
+  "大型:キリン亜種": {
+   "file": "icons/monsters/L030.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Oroshi_Kirin_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\030_キリン亜種.png"
+  },
+  "大型:ラオシャンロン": {
+   "file": "icons/monsters/L031.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Lao-Shan_Lung_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\031_ラオシャンロン.png"
+  },
+  "大型:ラオシャンロン亜種": {
+   "file": "icons/monsters/L032.webp",
+   "種類": "アイコン",
+   "作品": "MHFUiOS（MHP2G iOS版）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFUiOS-Ashen_Lao-Shan_Lung_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\032_ラオシャンロン亜種.png"
+  },
+  "大型:黒龍ミラボレアス": {
+   "file": "icons/monsters/L033.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Fatalis_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\033_黒龍ミラボレアス.png"
+  },
+  "大型:紅龍ミラボレアス": {
+   "file": "icons/monsters/L034.webp",
+   "種類": "レンダー",
+   "作品": "MH15周年記念（アニバーサリー公式レンダー）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:15th-Crimson_Fatalis_Render.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\034_紅龍ミラボレアス.png"
+  },
+  "大型:祖龍ミラボレアス": {
+   "file": "icons/monsters/L035.webp",
+   "種類": "レンダー",
+   "作品": "MH15周年記念（アニバーサリー公式レンダー）",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MH15th-White_Fatalis_Render_001.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\035_祖龍ミラボレアス.png"
+  },
+  "大型:ドスランポス": {
+   "file": "icons/monsters/L036.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Velocidrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\036_ドスランポス.png"
+  },
+  "大型:ドスゲネポス": {
+   "file": "icons/monsters/L037.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Gendrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\037_ドスゲネポス.png"
+  },
+  "大型:ドスイーオス": {
+   "file": "icons/monsters/L038.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Iodrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\038_ドスイーオス.png"
+  },
+  "大型:ドスガレオス": {
+   "file": "icons/monsters/L039.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Cephadrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\039_ドスガレオス.png"
+  },
+  "大型:イャンガルルガ": {
+   "file": "icons/monsters/L040.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Yian_Garuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\040_イャンガルルガ.png"
+  },
+  "大型:隻眼イャンガルルガ": {
+   "file": "icons/monsters/L041.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Deadeye_Yian_Garuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\041_隻眼イャンガルルガ.png"
+  },
+  "大型:傷ついたイャンガルルガ": {
+   "file": "icons/monsters/L042.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Scarred_Yian_Garuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\042_傷ついたイャンガルルガ.png"
+  },
+  "大型:ダイミョウザザミ": {
+   "file": "icons/monsters/L043.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Daimyo_Hermitaur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\043_ダイミョウザザミ.png"
+  },
+  "大型:ダイミョウザザミ亜種": {
+   "file": "icons/monsters/L044.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Plum_Daimyo_Hermitaur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\044_ダイミョウザザミ亜種.png"
+  },
+  "大型:矛砕ダイミョウザザミ": {
+   "file": "icons/monsters/L045.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Stonefist_Hermitaur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\045_矛砕ダイミョウザザミ.png"
+  },
+  "大型:ショウグンギザミ": {
+   "file": "icons/monsters/L046.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Shogun_Ceanataur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\046_ショウグンギザミ.png"
+  },
+  "大型:ショウグンギザミ亜種": {
+   "file": "icons/monsters/L047.webp",
+   "種類": "アイコン",
+   "作品": "MHFUiOS（MHP2G iOS版）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFUiOS-Terra_Shogun_Ceanataur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\047_ショウグンギザミ亜種.png"
+  },
+  "大型:鎧裂ショウグンギザミ": {
+   "file": "icons/monsters/L048.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Rustrazor_Ceanataur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\048_鎧裂ショウグンギザミ.png"
+  },
+  "大型:ババコンガ": {
+   "file": "icons/monsters/L049.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Congalala_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\049_ババコンガ.png"
+  },
+  "大型:ババコンガ亜種": {
+   "file": "icons/monsters/L050.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Emerald_Congalala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\050_ババコンガ亜種.png"
+  },
+  "大型:ドドブランゴ": {
+   "file": "icons/monsters/L051.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Blangonga_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\051_ドドブランゴ.png"
+  },
+  "大型:ドドブランゴ亜種": {
+   "file": "icons/monsters/L052.webp",
+   "種類": "アイコン",
+   "作品": "MHFUiOS（MHP2G iOS版）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFUiOS-Copper_Blangonga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\052_ドドブランゴ亜種.png"
+  },
+  "大型:ラージャン": {
+   "file": "icons/monsters/L053.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Rajang_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\053_ラージャン.png"
+  },
+  "大型:激昂したラージャン": {
+   "file": "icons/monsters/L054.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Furious_Rajang_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\054_激昂したラージャン.png"
+  },
+  "大型:クシャルダオラ": {
+   "file": "icons/monsters/L055.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Kushala_Daora_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\055_クシャルダオラ.png"
+  },
+  "大型:錆びたクシャルダオラ": {
+   "file": "icons/monsters/L056.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Rusted_Kushala_Daora_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\056_錆びたクシャルダオラ.png"
+  },
+  "大型:傀異克服クシャルダオラ": {
+   "file": "icons/monsters/L057.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Risen_Kushala_Daora_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\057_傀異克服クシャルダオラ.png"
+  },
+  "大型:オオナズチ": {
+   "file": "icons/monsters/L058.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Chameleos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\058_オオナズチ.png"
+  },
+  "大型:傀異克服オオナズチ": {
+   "file": "icons/monsters/L059.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Risen_Chameleos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\059_傀異克服オオナズチ.png"
+  },
+  "大型:ナナ・テスカトリ": {
+   "file": "icons/monsters/L060.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Lunastra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\060_ナナ・テスカトリ.png"
+  },
+  "大型:テオ・テスカトル": {
+   "file": "icons/monsters/L061.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Teostra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\061_テオ・テスカトル.png"
+  },
+  "大型:傀異克服テオ・テスカトル": {
+   "file": "icons/monsters/L062.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Risen_Teostra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\062_傀異克服テオ・テスカトル.png"
+  },
+  "大型:シェンガオレン": {
+   "file": "icons/monsters/L063.webp",
+   "種類": "アイコン",
+   "作品": "MHFU（MHP2G（MHFU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFU-Shen_Gaoren_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\063_シェンガオレン.png"
+  },
+  "大型:ヤマツカミ": {
+   "file": "icons/monsters/L064.webp",
+   "種類": "アイコン",
+   "作品": "MHFU（MHP2G（MHFU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFU-Yama_Tsukami_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\064_ヤマツカミ.png"
+  },
+  "大型:ドスファンゴ": {
+   "file": "icons/monsters/L065.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Bulldrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\065_ドスファンゴ.png"
+  },
+  "大型:キングチャチャブー": {
+   "file": "icons/monsters/L066.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-King_Shakalaka_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\066_キングチャチャブー.png"
+  },
+  "大型:ティガレックス": {
+   "file": "icons/monsters/L067.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Grimclaw_Tigrex_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\067_ティガレックス.png"
+  },
+  "大型:ティガレックス亜種": {
+   "file": "icons/monsters/L068.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Brute_Tigrex_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\068_ティガレックス亜種.png"
+  },
+  "大型:ティガレックス希少種": {
+   "file": "icons/monsters/L069.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Molten_Tigrex_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\069_ティガレックス希少種.png"
+  },
+  "大型:荒鉤爪ティガレックス": {
+   "file": "icons/monsters/L070.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Grimclaw_Tigrex_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\070_荒鉤爪ティガレックス.png"
+  },
+  "大型:ドスギアノス": {
+   "file": "icons/monsters/L071.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Giadrome_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\071_ドスギアノス.png"
+  },
+  "大型:ヒプノック": {
+   "file": "icons/monsters/L072.webp",
+   "種類": "アイコン",
+   "作品": "MHFU（MHP2G（MHFU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFU-Hypnocatrice_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\072_ヒプノック.png"
+  },
+  "大型:ヴォルガノス": {
+   "file": "icons/monsters/L073.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Lavasioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\073_ヴォルガノス.png"
+  },
+  "大型:ナルガクルガ": {
+   "file": "icons/monsters/L074.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Nargacuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\074_ナルガクルガ.png"
+  },
+  "大型:ナルガクルガ亜種": {
+   "file": "icons/monsters/L075.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Green_Nargacuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\075_ナルガクルガ亜種.png"
+  },
+  "大型:ナルガクルガ希少種": {
+   "file": "icons/monsters/L076.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Lucent_Nargacuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\076_ナルガクルガ希少種.png"
+  },
+  "大型:白疾風ナルガクルガ": {
+   "file": "icons/monsters/L077.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Silverwind_Nargacuga_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\077_白疾風ナルガクルガ.png"
+  },
+  "大型:アカムトルム": {
+   "file": "icons/monsters/L078.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Akantor_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\078_アカムトルム.png"
+  },
+  "大型:ウカムルバス": {
+   "file": "icons/monsters/L079.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Ukanlos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\079_ウカムルバス.png"
+  },
+  "大型:クイーンランゴスタ": {
+   "file": "icons/monsters/L080.webp",
+   "種類": "アイコン",
+   "作品": "MHFU（iOS版）",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MHFUiOS-Vespoid_Queen_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\080_クイーンランゴスタ.png"
+  },
+  "大型:クルペッコ": {
+   "file": "icons/monsters/L081.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Qurupeco_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\081_クルペッコ.png"
+  },
+  "大型:クルペッコ亜種": {
+   "file": "icons/monsters/L082.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Crimson_Qurupeco_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\082_クルペッコ亜種.png"
+  },
+  "大型:ギギネブラ": {
+   "file": "icons/monsters/L083.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Gigginox_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\083_ギギネブラ.png"
+  },
+  "大型:ギギネブラ亜種": {
+   "file": "icons/monsters/L084.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Baleful_Gigginox_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\084_ギギネブラ亜種.png"
+  },
+  "大型:ベリオロス": {
+   "file": "icons/monsters/L085.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Barioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\085_ベリオロス.png"
+  },
+  "大型:ベリオロス亜種": {
+   "file": "icons/monsters/L086.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Sand_Barioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\086_ベリオロス亜種.png"
+  },
+  "大型:氷刃佩くベリオロス": {
+   "file": "icons/monsters/L087.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Frostfang_Barioth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\087_氷刃佩くベリオロス.png"
+  },
+  "大型:イビルジョー": {
+   "file": "icons/monsters/L088.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Deviljho_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\088_イビルジョー.png"
+  },
+  "大型:怒り喰らうイビルジョー": {
+   "file": "icons/monsters/L089.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Savage_Deviljho_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\089_怒り喰らうイビルジョー.png"
+  },
+  "大型:ボルボロス": {
+   "file": "icons/monsters/L090.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Barroth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\090_ボルボロス.png"
+  },
+  "大型:ボルボロス亜種": {
+   "file": "icons/monsters/L091.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Jade_Barroth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\091_ボルボロス亜種.png"
+  },
+  "大型:ウラガンキン": {
+   "file": "icons/monsters/L092.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Uragaan_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\092_ウラガンキン.png"
+  },
+  "大型:ウラガンキン亜種": {
+   "file": "icons/monsters/L093.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Steel_Uragaan_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\093_ウラガンキン亜種.png"
+  },
+  "大型:宝纏ウラガンキン": {
+   "file": "icons/monsters/L094.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Crystalbeard_Uragaan_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\094_宝纏ウラガンキン.png"
+  },
+  "大型:ラギアクルス": {
+   "file": "icons/monsters/L095.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Lagiacrus_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\095_ラギアクルス.png"
+  },
+  "大型:ラギアクルス亜種": {
+   "file": "icons/monsters/L096.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Ivory_Lagiacrus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\096_ラギアクルス亜種.png"
+  },
+  "大型:ラギアクルス希少種": {
+   "file": "icons/monsters/L097.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Abyssal_Lagiacrus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\097_ラギアクルス希少種.png"
+  },
+  "大型:ロアルドロス": {
+   "file": "icons/monsters/L098.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Royal_Ludroth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\098_ロアルドロス.png"
+  },
+  "大型:ロアルドロス亜種": {
+   "file": "icons/monsters/L099.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Purple_Ludroth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\099_ロアルドロス亜種.png"
+  },
+  "大型:チャナガブル": {
+   "file": "icons/monsters/L100.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Gobul_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\100_チャナガブル.png"
+  },
+  "大型:アグナコトル": {
+   "file": "icons/monsters/L101.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Agnaktor_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\101_アグナコトル.png"
+  },
+  "大型:アグナコトル亜種": {
+   "file": "icons/monsters/L102.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Glacial_Agnaktor_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\102_アグナコトル亜種.png"
+  },
+  "大型:アルバトリオン": {
+   "file": "icons/monsters/L103.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Alatreon_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\103_アルバトリオン.png"
+  },
+  "大型:ジエン・モーラン": {
+   "file": "icons/monsters/L104.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Jhen_Mohran_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\104_ジエン・モーラン.png"
+  },
+  "大型:ジエン・モーラン亜種": {
+   "file": "icons/monsters/L105.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Hallowed_Jhen_Mohran_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\105_ジエン・モーラン亜種.png"
+  },
+  "大型:ナバルデウス": {
+   "file": "icons/monsters/L106.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Ceadeus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\106_ナバルデウス.png"
+  },
+  "大型:ナバルデウス亜種": {
+   "file": "icons/monsters/L107.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Goldbeard_Ceadeus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\107_ナバルデウス亜種.png"
+  },
+  "大型:ドスジャギィ": {
+   "file": "icons/monsters/L108.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Great_Jaggi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\108_ドスジャギィ.png"
+  },
+  "大型:ドスバギィ": {
+   "file": "icons/monsters/L109.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Great_Baggi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\109_ドスバギィ.png"
+  },
+  "大型:ドボルベルク": {
+   "file": "icons/monsters/L110.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Duramboros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\110_ドボルベルク.png"
+  },
+  "大型:ドボルベルク亜種": {
+   "file": "icons/monsters/L111.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Rust_Duramboros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\111_ドボルベルク亜種.png"
+  },
+  "大型:ハプルボッカ": {
+   "file": "icons/monsters/L112.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Nibelsnarf_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\112_ハプルボッカ.png"
+  },
+  "大型:ジンオウガ": {
+   "file": "icons/monsters/L113.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Zinogre_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\113_ジンオウガ.png"
+  },
+  "大型:ジンオウガ亜種": {
+   "file": "icons/monsters/L114.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Stygian_Zinogre_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\114_ジンオウガ亜種.png"
+  },
+  "大型:金雷公ジンオウガ": {
+   "file": "icons/monsters/L115.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Thunderlord_Zinogre_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\115_金雷公ジンオウガ.png"
+  },
+  "大型:ヌシ・ジンオウガ": {
+   "file": "icons/monsters/L116.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Zinogre_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\116_ヌシ・ジンオウガ.png"
+  },
+  "大型:アマツマガツチ": {
+   "file": "icons/monsters/L117.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Amatsu_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\117_アマツマガツチ.png"
+  },
+  "大型:ドスフロギィ": {
+   "file": "icons/monsters/L118.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Great_Wroggi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\118_ドスフロギィ.png"
+  },
+  "大型:アオアシラ": {
+   "file": "icons/monsters/L119.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Arzuros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\119_アオアシラ.png"
+  },
+  "大型:紅兜アオアシラ": {
+   "file": "icons/monsters/L120.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Redhelm_Arzuros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\120_紅兜アオアシラ.png"
+  },
+  "大型:ヌシ・アオアシラ": {
+   "file": "icons/monsters/L121.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Arzuros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\121_ヌシ・アオアシラ.png"
+  },
+  "大型:ウルクスス": {
+   "file": "icons/monsters/L122.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Lagombi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\122_ウルクスス.png"
+  },
+  "大型:大雪主ウルクスス": {
+   "file": "icons/monsters/L123.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Snowbaron_Lagombi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\123_大雪主ウルクスス.png"
+  },
+  "大型:ラングロトラ": {
+   "file": "icons/monsters/L124.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Volvidon_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\124_ラングロトラ.png"
+  },
+  "大型:ブラキディオス": {
+   "file": "icons/monsters/L125.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Brachydios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\125_ブラキディオス.png"
+  },
+  "大型:猛り爆ぜるブラキディオス": {
+   "file": "icons/monsters/L126.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Raging_Brachydios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\126_猛り爆ぜるブラキディオス.png"
+  },
+  "大型:グラン・ミラオス": {
+   "file": "icons/monsters/L127.webp",
+   "種類": "レンダー",
+   "作品": "MH15周年記念（アニバーサリー公式レンダー）",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MH15th-Dire_Miralis_Render_001.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\127_グラン・ミラオス.png"
+  },
+  "大型:ケチャワチャ": {
+   "file": "icons/monsters/L128.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Kecha_Wacha_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\128_ケチャワチャ.png"
+  },
+  "大型:ケチャワチャ亜種": {
+   "file": "icons/monsters/L129.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Ash_Kecha_Wacha_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\129_ケチャワチャ亜種.png"
+  },
+  "大型:テツカブラ": {
+   "file": "icons/monsters/L130.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Tetsucabra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\130_テツカブラ.png"
+  },
+  "大型:テツカブラ亜種": {
+   "file": "icons/monsters/L131.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Berserk_Tetsucabra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\131_テツカブラ亜種.png"
+  },
+  "大型:岩穿テツカブラ": {
+   "file": "icons/monsters/L132.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Drilltusk_Tetsucabra_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\132_岩穿テツカブラ.png"
+  },
+  "大型:ザボアザギル": {
+   "file": "icons/monsters/L133.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Zamtrios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\133_ザボアザギル.png"
+  },
+  "大型:ザボアザギル亜種": {
+   "file": "icons/monsters/L134.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Tigerstripe_Zamtrios_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\134_ザボアザギル亜種.png"
+  },
+  "大型:ガララアジャラ": {
+   "file": "icons/monsters/L135.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Najarala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\135_ガララアジャラ.png"
+  },
+  "大型:ガララアジャラ亜種": {
+   "file": "icons/monsters/L136.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Tidal_Najarala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\136_ガララアジャラ亜種.png"
+  },
+  "大型:ゲネル・セルタス": {
+   "file": "icons/monsters/L137.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Seltas_Queen_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\137_ゲネル・セルタス.png"
+  },
+  "大型:ゲネル・セルタス亜種": {
+   "file": "icons/monsters/L138.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Desert_Seltas_Queen_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\138_ゲネル・セルタス亜種.png"
+  },
+  "大型:ネルスキュラ": {
+   "file": "icons/monsters/L139.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Nerscylla_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\139_ネルスキュラ.png"
+  },
+  "大型:ネルスキュラ亜種": {
+   "file": "icons/monsters/L140.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Shrouded_Nerscylla_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\140_ネルスキュラ亜種.png"
+  },
+  "大型:ゴア・マガラ": {
+   "file": "icons/monsters/L141.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gore_Magala_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\141_ゴア・マガラ.png"
+  },
+  "大型:渾沌に呻くゴア・マガラ": {
+   "file": "icons/monsters/L142.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Chaotic_Gore_Magala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\142_渾沌に呻くゴア・マガラ.png"
+  },
+  "大型:シャガルマガラ": {
+   "file": "icons/monsters/L143.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Shagaru_Magala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\143_シャガルマガラ.png"
+  },
+  "大型:傀異克服シャガルマガラ": {
+   "file": "icons/monsters/L144.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Risen_Shagaru_Magala_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\144_傀異克服シャガルマガラ.png"
+  },
+  "大型:ダレン・モーラン": {
+   "file": "icons/monsters/L145.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Dah%27ren_Mohran_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\145_ダレン・モーラン.png"
+  },
+  "大型:ダラ・アマデュラ": {
+   "file": "icons/monsters/L146.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Dalamadur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\146_ダラ・アマデュラ.png"
+  },
+  "大型:ダラ・アマデュラ亜種": {
+   "file": "icons/monsters/L147.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Shah_Dalamadur_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\147_ダラ・アマデュラ亜種.png"
+  },
+  "大型:アルセルタス": {
+   "file": "icons/monsters/L148.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Seltas_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\148_アルセルタス.png"
+  },
+  "大型:アルセルタス亜種": {
+   "file": "icons/monsters/L149.webp",
+   "種類": "アイコン",
+   "作品": "MH4U（4G（MH4U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH4U-Desert_Seltas_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\149_アルセルタス亜種.png"
+  },
+  "大型:セルレギオス": {
+   "file": "icons/monsters/L150.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Seregios_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\150_セルレギオス.png"
+  },
+  "大型:ゴグマジオス": {
+   "file": "icons/monsters/L151.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gogmazios_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\151_ゴグマジオス.png"
+  },
+  "大型:ホロロホルル": {
+   "file": "icons/monsters/L152.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Malfestio_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\152_ホロロホルル.png"
+  },
+  "大型:朧隠ホロロホルル": {
+   "file": "icons/monsters/L153.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Nightcloak_Malfestio_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\153_朧隠ホロロホルル.png"
+  },
+  "大型:ディノバルド": {
+   "file": "icons/monsters/L154.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Glavenus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\154_ディノバルド.png"
+  },
+  "大型:ディノバルド亜種": {
+   "file": "icons/monsters/L155.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Acidic_Glavenus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\155_ディノバルド亜種.png"
+  },
+  "大型:燼滅刃ディノバルド": {
+   "file": "icons/monsters/L156.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Hellblade_Glavenus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\156_燼滅刃ディノバルド.png"
+  },
+  "大型:ライゼクス": {
+   "file": "icons/monsters/L157.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Astalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\157_ライゼクス.png"
+  },
+  "大型:青電主ライゼクス": {
+   "file": "icons/monsters/L158.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Boltreaver_Astalos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\158_青電主ライゼクス.png"
+  },
+  "大型:タマミツネ": {
+   "file": "icons/monsters/L159.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Mizutsune_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\159_タマミツネ.png"
+  },
+  "大型:タマミツネ希少種": {
+   "file": "icons/monsters/L160.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Violet_Mizutsune_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\160_タマミツネ希少種.png"
+  },
+  "大型:天眼タマミツネ": {
+   "file": "icons/monsters/L161.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Soulseer_Mizutsune_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\161_天眼タマミツネ.png"
+  },
+  "大型:ヌシ・タマミツネ": {
+   "file": "icons/monsters/L162.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Apex_Mizutsune_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\162_ヌシ・タマミツネ.png"
+  },
+  "大型:ガムート": {
+   "file": "icons/monsters/L163.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Gammoth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\163_ガムート.png"
+  },
+  "大型:銀嶺ガムート": {
+   "file": "icons/monsters/L164.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Elderfrost_Gammoth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\164_銀嶺ガムート.png"
+  },
+  "大型:オストガロア": {
+   "file": "icons/monsters/L165.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Nakarkos_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\165_オストガロア.png"
+  },
+  "大型:ドスマッカォ": {
+   "file": "icons/monsters/L166.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Great_Maccao_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\166_ドスマッカォ.png"
+  },
+  "大型:バルファルク": {
+   "file": "icons/monsters/L167.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Valstrax_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\167_バルファルク.png"
+  },
+  "大型:奇しき赫耀のバルファルク": {
+   "file": "icons/monsters/L168.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Crimson_Glow_Valstrax_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\168_奇しき赫耀のバルファルク.png"
+  },
+  "大型:傀異克服バルファルク": {
+   "file": "icons/monsters/L169.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Risen_Crimson_Glow_Valstrax_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\169_傀異克服バルファルク.png"
+  },
+  "大型:アトラル・カ": {
+   "file": "icons/monsters/L170.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Ahtal-Ka_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\170_アトラル・カ.png"
+  },
+  "大型:マガイマガド": {
+   "file": "icons/monsters/L171.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Magnamalo_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\171_マガイマガド.png"
+  },
+  "大型:怨嗟響めくマガイマガド": {
+   "file": "icons/monsters/L172.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Scorned_Magnamalo_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\172_怨嗟響めくマガイマガド.png"
+  },
+  "大型:ビシュテンゴ": {
+   "file": "icons/monsters/L173.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Bishaten_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\173_ビシュテンゴ.png"
+  },
+  "大型:ビシュテンゴ亜種": {
+   "file": "icons/monsters/L174.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Blood_Orange_Bishaten_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\174_ビシュテンゴ亜種.png"
+  },
+  "大型:アケノシルム": {
+   "file": "icons/monsters/L175.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Aknosom_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\175_アケノシルム.png"
+  },
+  "大型:ヨツミワドウ": {
+   "file": "icons/monsters/L176.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Tetranadon_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\176_ヨツミワドウ.png"
+  },
+  "大型:イソネミクニ": {
+   "file": "icons/monsters/L177.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Somnacanth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\177_イソネミクニ.png"
+  },
+  "大型:イソネミクニ亜種": {
+   "file": "icons/monsters/L178.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Aurora_Somnacanth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\178_イソネミクニ亜種.png"
+  },
+  "大型:ヤツカダキ": {
+   "file": "icons/monsters/L179.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Rakna-Kadaki_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\179_ヤツカダキ.png"
+  },
+  "大型:ヤツカダキ亜種": {
+   "file": "icons/monsters/L180.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Pyre_Rakna-Kadaki_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\180_ヤツカダキ亜種.png"
+  },
+  "大型:オロミドロ": {
+   "file": "icons/monsters/L181.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Almudron_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\181_オロミドロ.png"
+  },
+  "大型:オロミドロ亜種": {
+   "file": "icons/monsters/L182.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Magma_Almudron_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\182_オロミドロ亜種.png"
+  },
+  "大型:イブシマキヒコ": {
+   "file": "icons/monsters/L183.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Wind_Serpent_Ibushi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\183_イブシマキヒコ.png"
+  },
+  "大型:ゴシャハギ": {
+   "file": "icons/monsters/L184.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Goss_Harag_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\184_ゴシャハギ.png"
+  },
+  "大型:オサイズチ": {
+   "file": "icons/monsters/L185.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Great_Izuchi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\185_オサイズチ.png"
+  },
+  "大型:ナルハタタヒメ": {
+   "file": "icons/monsters/L186.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Thunder_Serpent_Narwa_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\186_ナルハタタヒメ.png"
+  },
+  "大型:百竜ノ淵源ナルハタタヒメ": {
+   "file": "icons/monsters/L187.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Narwa_the_Allmother_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\187_百竜ノ淵源ナルハタタヒメ.png"
+  },
+  "大型:アンジャナフ": {
+   "file": "icons/monsters/L188.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Anjanath_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\188_アンジャナフ.png"
+  },
+  "大型:アンジャナフ亜種": {
+   "file": "icons/monsters/L189.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Fulgur_Anjanath_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\189_アンジャナフ亜種.png"
+  },
+  "大型:ドスジャグラス": {
+   "file": "icons/monsters/L190.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Great_Jagras_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\190_ドスジャグラス.png"
+  },
+  "大型:プケプケ": {
+   "file": "icons/monsters/L191.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Pukei-Pukei_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\191_プケプケ.png"
+  },
+  "大型:プケプケ亜種": {
+   "file": "icons/monsters/L192.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Coral_Pukei-Pukei_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\192_プケプケ亜種.png"
+  },
+  "大型:ネルギガンテ": {
+   "file": "icons/monsters/L193.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Nergigante_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\193_ネルギガンテ.png"
+  },
+  "大型:悉くを殲ぼすネルギガンテ": {
+   "file": "icons/monsters/L194.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Ruiner_Nergigante_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\194_悉くを殲ぼすネルギガンテ.png"
+  },
+  "大型:ムフェト・ジーヴァ": {
+   "file": "icons/monsters/L195.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Safi%27jiiva_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\195_ムフェト・ジーヴァ.png"
+  },
+  "大型:ゼノ・ジーヴァ": {
+   "file": "icons/monsters/L196.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Xeno%27jiiva_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\196_ゼノ・ジーヴァ.png"
+  },
+  "大型:ゾラ・マグダラオス": {
+   "file": "icons/monsters/L197.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Zorah_Magdaros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\197_ゾラ・マグダラオス.png"
+  },
+  "大型:クルルヤック": {
+   "file": "icons/monsters/L198.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Kulu-Ya-Ku_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\198_クルルヤック.png"
+  },
+  "大型:ジュラトドス": {
+   "file": "icons/monsters/L199.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Jyuratodus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\199_ジュラトドス.png"
+  },
+  "大型:トビカガチ": {
+   "file": "icons/monsters/L200.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Tobi-Kadachi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\200_トビカガチ.png"
+  },
+  "大型:トビカガチ亜種": {
+   "file": "icons/monsters/L201.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Viper_Tobi-Kadachi_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\201_トビカガチ亜種.png"
+  },
+  "大型:パオウルムー": {
+   "file": "icons/monsters/L202.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Paolumu_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\202_パオウルムー.png"
+  },
+  "大型:パオウルムー亜種": {
+   "file": "icons/monsters/L203.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Nightshade_Paolumu_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\203_パオウルムー亜種.png"
+  },
+  "大型:レイギエナ": {
+   "file": "icons/monsters/L204.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Legiana_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\204_レイギエナ.png"
+  },
+  "大型:凍て刺すレイギエナ": {
+   "file": "icons/monsters/L205.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Shrieking_Legiana_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\205_凍て刺すレイギエナ.png"
+  },
+  "大型:ドスギルオス": {
+   "file": "icons/monsters/L206.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Great_Girros_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\206_ドスギルオス.png"
+  },
+  "大型:オドガロン": {
+   "file": "icons/monsters/L207.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Odogaron_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\207_オドガロン.png"
+  },
+  "大型:オドガロン亜種": {
+   "file": "icons/monsters/L208.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Ebony_Odogaron_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\208_オドガロン亜種.png"
+  },
+  "大型:ラドバルキン": {
+   "file": "icons/monsters/L209.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Radobaan_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\209_ラドバルキン.png"
+  },
+  "大型:ヴァルハザク": {
+   "file": "icons/monsters/L210.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Vaal_Hazak_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\210_ヴァルハザク.png"
+  },
+  "大型:死を纏うヴァルハザク": {
+   "file": "icons/monsters/L211.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Blackveil_Vaal_Hazak_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\211_死を纏うヴァルハザク.png"
+  },
+  "大型:ドドガマル": {
+   "file": "icons/monsters/L212.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Dodogama_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\212_ドドガマル.png"
+  },
+  "大型:マム・タロト": {
+   "file": "icons/monsters/L213.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Kulve_Taroth_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\213_マム・タロト.png"
+  },
+  "大型:バゼルギウス": {
+   "file": "icons/monsters/L214.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Bazelgeuse_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\214_バゼルギウス.png"
+  },
+  "大型:紅蓮滾るバゼルギウス": {
+   "file": "icons/monsters/L215.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Seething_Bazelgeuse_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\215_紅蓮滾るバゼルギウス.png"
+  },
+  "大型:ツィツィヤック": {
+   "file": "icons/monsters/L216.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Tzitzi-Ya-Ku_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\216_ツィツィヤック.png"
+  },
+  "大型:ブラントドス": {
+   "file": "icons/monsters/L217.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Beotodus_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\217_ブラントドス.png"
+  },
+  "大型:バフバロ": {
+   "file": "icons/monsters/L218.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Banbaro_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\218_バフバロ.png"
+  },
+  "大型:イヴェルカーナ": {
+   "file": "icons/monsters/L219.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Velkhana_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\219_イヴェルカーナ.png"
+  },
+  "大型:ネロミェール": {
+   "file": "icons/monsters/L220.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Namielle_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\220_ネロミェール.png"
+  },
+  "大型:アン・イシュワルダ": {
+   "file": "icons/monsters/L221.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Shara_Ishvalda_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\221_アン・イシュワルダ.png"
+  },
+  "大型:メル・ゼナ": {
+   "file": "icons/monsters/L222.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Malzeno_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\222_メル・ゼナ.png"
+  },
+  "大型:原初を刻むメル・ゼナ": {
+   "file": "icons/monsters/L223.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Primordial_Malzeno_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\223_原初を刻むメル・ゼナ.png"
+  },
+  "大型:ルナガロン": {
+   "file": "icons/monsters/L224.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Lunagaron_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\224_ルナガロン.png"
+  },
+  "大型:ガランゴルム": {
+   "file": "icons/monsters/L225.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Garangolm_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\225_ガランゴルム.png"
+  },
+  "大型:ガイアデルム": {
+   "file": "icons/monsters/L226.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Gaismagorm_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\226_ガイアデルム.png"
+  },
+  "大型:エスピナス": {
+   "file": "icons/monsters/L227.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Espinas_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\227_エスピナス.png"
+  },
+  "大型:エスピナス亜種": {
+   "file": "icons/monsters/L228.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Flaming_Espinas_Icon.png",
+   "元ファイル": "アイコン\\大型モンスター一覧\\228_エスピナス亜種.png"
+  },
+  "大型:チャタカブラ": {
+   "file": "icons/monsters/L229.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Chatacabra_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\229_チャタカブラ.png"
+  },
+  "大型:バーラハーラ": {
+   "file": "icons/monsters/L230.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Balahara_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\230_バーラハーラ.png"
+  },
+  "大型:ケマトリス": {
+   "file": "icons/monsters/L231.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Quematrice_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\231_ケマトリス.png"
+  },
+  "大型:ラバラ・バリナ": {
+   "file": "icons/monsters/L232.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Lala_Barina_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\232_ラバラ・バリナ.png"
+  },
+  "大型:ドシャグマ": {
+   "file": "icons/monsters/L233.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Doshaguma_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\233_ドシャグマ.png"
+  },
+  "大型:ププロポル": {
+   "file": "icons/monsters/L234.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Rompopolo_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\234_ププロポル.png"
+  },
+  "大型:アジャラカン": {
+   "file": "icons/monsters/L235.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Ajarakan_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\235_アジャラカン.png"
+  },
+  "大型:ヒラバミ": {
+   "file": "icons/monsters/L236.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Hirabami_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\236_ヒラバミ.png"
+  },
+  "大型:レ・ダウ": {
+   "file": "icons/monsters/L237.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Rey_Dau_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\237_レ・ダウ.png"
+  },
+  "大型:ウズ・トゥナ": {
+   "file": "icons/monsters/L238.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Uth_Duna_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\238_ウズ・トゥナ.png"
+  },
+  "大型:ヌ・エグドラ": {
+   "file": "icons/monsters/L239.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Nu_Udra_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\239_ヌ・エグドラ.png"
+  },
+  "大型:ジン・ダハド": {
+   "file": "icons/monsters/L240.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Jin_Dahaad_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\240_ジン・ダハド.png"
+  },
+  "大型:アルシュベルド": {
+   "file": "icons/monsters/L241.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Arkveld_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\241_アルシュベルド.png"
+  },
+  "大型:シーウー": {
+   "file": "icons/monsters/L242.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Xu_Wu_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\242_シーウー.png"
+  },
+  "大型:護竜アルシュベルド": {
+   "file": "icons/monsters/L243.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Arkveld_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\243_護竜アルシュベルド.png"
+  },
+  "大型:護竜ドシャグマ": {
+   "file": "icons/monsters/L244.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Doshaguma_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\244_護竜ドシャグマ.png"
+  },
+  "大型:護竜リオレウス": {
+   "file": "icons/monsters/L245.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Rathalos_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\245_護竜リオレウス.png"
+  },
+  "大型:護竜オドガロン亜種": {
+   "file": "icons/monsters/L246.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Ebony_Odogaron_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\246_護竜オドガロン亜種.png"
+  },
+  "大型:護竜アンジャナフ亜種": {
+   "file": "icons/monsters/L247.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Fulgur_Anjanath_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\247_護竜アンジャナフ亜種.png"
+  },
+  "大型:ゾ・シア": {
+   "file": "icons/monsters/L248.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Zoh_Shia_Icon.webp",
+   "元ファイル": "アイコン\\大型モンスター一覧\\248_ゾ・シア.png"
+  },
+  "小型:アロワナ": {
+   "file": "icons/monsters/S001.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\001_アロワナ.png"
+  },
+  "小型:カツオ": {
+   "file": "icons/monsters/S002.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\002_カツオ.png"
+  },
+  "小型:クラゲ": {
+   "file": "icons/monsters/S003.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\003_クラゲ.png"
+  },
+  "小型:サメ": {
+   "file": "icons/monsters/S004.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\004_サメ.png"
+  },
+  "小型:マンボウ": {
+   "file": "icons/monsters/S005.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\005_マンボウ.png"
+  },
+  "小型:ナマズ": {
+   "file": "icons/monsters/S006.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Fish_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\006_ナマズ.png"
+  },
+  "小型:ガライーバ": {
+   "file": "icons/monsters/S007.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gajau_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\007_ガライーバ.png"
+  },
+  "小型:アプトノス": {
+   "file": "icons/monsters/S008.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Aptonoth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\008_アプトノス.png"
+  },
+  "小型:ケルビ": {
+   "file": "icons/monsters/S009.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Kelbi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\009_ケルビ.png"
+  },
+  "小型:モス": {
+   "file": "icons/monsters/S010.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Mosswine_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\010_モス.png"
+  },
+  "小型:アプケロス": {
+   "file": "icons/monsters/S011.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Apceros_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\011_アプケロス.png"
+  },
+  "小型:ガウシカ": {
+   "file": "icons/monsters/S012.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Anteka_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\012_ガウシカ.png"
+  },
+  "小型:ポポ": {
+   "file": "icons/monsters/S013.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Popo_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\013_ポポ.png"
+  },
+  "小型:エピオス": {
+   "file": "icons/monsters/S014.webp",
+   "種類": "アイコン",
+   "作品": "MH3U（3G（MH3U））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MH3U-Epioth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\014_エピオス.png"
+  },
+  "小型:リノプロス": {
+   "file": "icons/monsters/S015.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Rhenoplos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\015_リノプロス.png"
+  },
+  "小型:ズワロポス": {
+   "file": "icons/monsters/S016.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Slagtoth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\016_ズワロポス.png"
+  },
+  "小型:ムーファ": {
+   "file": "icons/monsters/S017.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Moofah_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\017_ムーファ.png"
+  },
+  "小型:リモセトス": {
+   "file": "icons/monsters/S018.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Larinoth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\018_リモセトス.png"
+  },
+  "小型:ケストドン": {
+   "file": "icons/monsters/S019.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Kestodon_Male_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\019_ケストドン.png"
+  },
+  "小型:ガストドン": {
+   "file": "icons/monsters/S020.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Gastodon_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\020_ガストドン.png"
+  },
+  "小型:メルクー": {
+   "file": "icons/monsters/S021.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Gowngoat_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\021_メルクー.png"
+  },
+  "小型:ケラトノス": {
+   "file": "icons/monsters/S022.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Ceratonoth_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\022_ケラトノス.png"
+  },
+  "小型:ダルトドン": {
+   "file": "icons/monsters/S023.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Dalthydon_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\023_ダルトドン.png"
+  },
+  "小型:ラフマー": {
+   "file": "icons/monsters/S024.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Rafma_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\024_ラフマー.png"
+  },
+  "小型:アイルー": {
+   "file": "icons/monsters/S025.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Felyne_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\025_アイルー.png"
+  },
+  "小型:メラルー": {
+   "file": "icons/monsters/S026.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Melynx_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\026_メラルー.png"
+  },
+  "小型:チャチャブー": {
+   "file": "icons/monsters/S027.webp",
+   "種類": "アイコン",
+   "作品": "MHFU（MHP2G（MHFU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFU-Shakalaka_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\027_チャチャブー.png"
+  },
+  "小型:テトルー": {
+   "file": "icons/monsters/S028.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Grimalkyne_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\028_テトルー.png"
+  },
+  "小型:ガジャブー": {
+   "file": "icons/monsters/S029.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Gajalaka_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\029_ガジャブー.png"
+  },
+  "小型:キングガジャブー": {
+   "file": "icons/monsters/S030.webp",
+   "種類": "レンダー",
+   "作品": "MHWorld: Iceborne",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MHWI-Gajalaka_Chief_Render_001.png",
+   "元ファイル": "アイコン\\小型モンスター\\030_キングガジャブー.png"
+  },
+  "小型:ボワボワ": {
+   "file": "icons/monsters/S031.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Boaboa_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\031_ボワボワ.png"
+  },
+  "小型:モリバー": {
+   "file": "icons/monsters/S032.webp",
+   "種類": "レンダー",
+   "作品": "MHWilds",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MHWilds-Wudwud_Render_001.png",
+   "元ファイル": "アイコン\\小型モンスター\\032_モリバー.png"
+  },
+  "小型:ランゴスタ": {
+   "file": "icons/monsters/S033.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Vespoid_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\033_ランゴスタ.png"
+  },
+  "小型:カンタロス": {
+   "file": "icons/monsters/S034.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Hornetaur_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\034_カンタロス.png"
+  },
+  "小型:大雷光虫": {
+   "file": "icons/monsters/S035.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Great_Thunderbug_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\035_大雷光虫.png"
+  },
+  "小型:オルタロス": {
+   "file": "icons/monsters/S036.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Altaroth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\036_オルタロス.png"
+  },
+  "小型:ブナハブラ": {
+   "file": "icons/monsters/S037.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Bnahabra_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\037_ブナハブラ.png"
+  },
+  "小型:クンチュウ": {
+   "file": "icons/monsters/S038.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Konchu_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\038_クンチュウ.png"
+  },
+  "小型:ブブラチカ": {
+   "file": "icons/monsters/S039.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Bulaqchi_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\039_ブブラチカ.png"
+  },
+  "小型:ネマラチカ": {
+   "file": "icons/monsters/S040.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Comaqchi_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\040_ネマラチカ.png"
+  },
+  "小型:ヤオザミ": {
+   "file": "icons/monsters/S041.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Hermitaur_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\041_ヤオザミ.png"
+  },
+  "小型:ガミザミ": {
+   "file": "icons/monsters/S042.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Ceanataur_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\042_ガミザミ.png"
+  },
+  "小型:ブルファンゴ": {
+   "file": "icons/monsters/S043.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Bullfango_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\043_ブルファンゴ.png"
+  },
+  "小型:コンガ": {
+   "file": "icons/monsters/S044.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Conga_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\044_コンガ.png"
+  },
+  "小型:ブランゴ": {
+   "file": "icons/monsters/S045.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Blango_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\045_ブランゴ.png"
+  },
+  "小型:ガルク": {
+   "file": "icons/monsters/S046.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Canyne_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\046_ガルク.png"
+  },
+  "小型:ブンブジナ": {
+   "file": "icons/monsters/S047.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Bombadgy_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\047_ブンブジナ.png"
+  },
+  "小型:ランポス": {
+   "file": "icons/monsters/S048.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Velociprey_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\048_ランポス.png"
+  },
+  "小型:ゲネポス": {
+   "file": "icons/monsters/S049.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Genprey_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\049_ゲネポス.png"
+  },
+  "小型:イーオス": {
+   "file": "icons/monsters/S050.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Ioprey_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\050_イーオス.png"
+  },
+  "小型:ギアノス": {
+   "file": "icons/monsters/S051.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Giaprey_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\051_ギアノス.png"
+  },
+  "小型:ジャギィ": {
+   "file": "icons/monsters/S052.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Jaggi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\052_ジャギィ.png"
+  },
+  "小型:ジャギィノス": {
+   "file": "icons/monsters/S053.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Jaggia_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\053_ジャギィノス.png"
+  },
+  "小型:バギィ": {
+   "file": "icons/monsters/S054.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Baggi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\054_バギィ.png"
+  },
+  "小型:ガーグァ": {
+   "file": "icons/monsters/S055.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Gargwa_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\055_ガーグァ.png"
+  },
+  "小型:フロギィ": {
+   "file": "icons/monsters/S056.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Wroggi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\056_フロギィ.png"
+  },
+  "小型:マッカォ": {
+   "file": "icons/monsters/S057.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Maccao_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\057_マッカォ.png"
+  },
+  "小型:イズチ": {
+   "file": "icons/monsters/S058.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Izuchi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\058_イズチ.png"
+  },
+  "小型:オルギィ": {
+   "file": "icons/monsters/S059.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Boggi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\059_オルギィ.png"
+  },
+  "小型:タリオス": {
+   "file": "icons/monsters/S060.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Talioth_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\060_タリオス.png"
+  },
+  "小型:クラノダス": {
+   "file": "icons/monsters/S061.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Kranodath_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\061_クラノダス.png"
+  },
+  "小型:ポルケピナ": {
+   "file": "icons/monsters/S062.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Porkeplume_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\062_ポルケピナ.png"
+  },
+  "小型:ガレオス": {
+   "file": "icons/monsters/S063.webp",
+   "種類": "アイコン",
+   "作品": "MHGU（ダブルクロス（MHGU））",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHGU-Cephalos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\063_ガレオス.png"
+  },
+  "小型:デルクス": {
+   "file": "icons/monsters/S064.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Delex_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\064_デルクス.png"
+  },
+  "小型:ギィギ": {
+   "file": "icons/monsters/S065.webp",
+   "種類": "アイコン",
+   "作品": "MHP3（MHP3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHP3-Giggi_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\065_ギィギ.png"
+  },
+  "小型:ルドロス": {
+   "file": "icons/monsters/S066.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Ludroth_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\066_ルドロス.png"
+  },
+  "小型:ウロコトル": {
+   "file": "icons/monsters/S067.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Uroktor_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\067_ウロコトル.png"
+  },
+  "小型:ガジオス": {
+   "file": "icons/monsters/S068.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gajios_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\068_ガジオス.png"
+  },
+  "小型:ピラギル": {
+   "file": "icons/monsters/S069.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Piragill_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\069_ピラギル.png"
+  },
+  "小型:ジャグラス": {
+   "file": "icons/monsters/S070.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Jagras_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\070_ジャグラス.png"
+  },
+  "小型:シャムオス": {
+   "file": "icons/monsters/S071.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Shamos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\071_シャムオス.png"
+  },
+  "小型:ギルオス": {
+   "file": "icons/monsters/S072.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Girros_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\072_ギルオス.png"
+  },
+  "小型:ウルグ": {
+   "file": "icons/monsters/S073.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Wulg_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\073_ウルグ.png"
+  },
+  "小型:スクアギル": {
+   "file": "icons/monsters/S074.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Zamite_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\074_スクアギル.png"
+  },
+  "小型:ゼレドロン": {
+   "file": "icons/monsters/S075.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Gelidron_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\075_ゼレドロン.png"
+  },
+  "小型:ガンロン": {
+   "file": "icons/monsters/S076.webp",
+   "種類": "アイコン",
+   "作品": "MHWilds: Ascendance（アセンダンス）",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MHWA-Gandron_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\076_ガンロン.png"
+  },
+  "小型:ネルスキュラベビー": {
+   "file": "icons/monsters/S077.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Nerscylla_Hatchling_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\077_ネルスキュラベビー.png"
+  },
+  "小型:ツケヒバキ": {
+   "file": "icons/monsters/S078.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Rachnoid_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\078_ツケヒバキ.png"
+  },
+  "小型:ハゼヒバキ": {
+   "file": "icons/monsters/S079.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Pyrantula_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\079_ハゼヒバキ.png"
+  },
+  "小型:ガブラス": {
+   "file": "icons/monsters/S080.webp",
+   "種類": "アイコン",
+   "作品": "MHRS（ライズ：サンブレイク）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHRS-Remobra_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\080_ガブラス.png"
+  },
+  "小型:メルノス": {
+   "file": "icons/monsters/S081.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Mernos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\081_メルノス.png"
+  },
+  "小型:ノイオス": {
+   "file": "icons/monsters/S082.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Noios_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\082_ノイオス.png"
+  },
+  "小型:ラフィノス": {
+   "file": "icons/monsters/S083.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Raphinos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\083_ラフィノス.png"
+  },
+  "小型:バルノス": {
+   "file": "icons/monsters/S084.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Barnos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\084_バルノス.png"
+  },
+  "小型:コルトス": {
+   "file": "icons/monsters/S085.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Cortos_Icon.png",
+   "元ファイル": "アイコン\\小型モンスター\\085_コルトス.png"
+  },
+  "小型:バオノス": {
+   "file": "icons/monsters/S086.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Baunos_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\086_バオノス.png"
+  },
+  "小型:ハルプス": {
+   "file": "icons/monsters/S087.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Harpios_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\087_ハルプス.png"
+  },
+  "小型:ミェンマオ": {
+   "file": "icons/monsters/S088.webp",
+   "種類": "レンダー",
+   "作品": "MHWilds: Ascendance（アセンダンス）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Myenmao_Render_001.webp",
+   "元ファイル": "アイコン\\小型モンスター\\088_ミェンマオ.png"
+  },
+  "小型:護竜セクレト": {
+   "file": "icons/monsters/S089.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Guardian_Seikret_Icon.webp",
+   "元ファイル": "アイコン\\小型モンスター\\089_護竜セクレト.png"
+  },
+  "派生作品:エルペ": {
+   "file": "icons/monsters/D001.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Alpelo_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\001_エルペ.png"
+  },
+  "派生作品:ブルック": {
+   "file": "icons/monsters/D002.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Bulluk_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\002_ブルック.png"
+  },
+  "派生作品:ウルキー": {
+   "file": "icons/monsters/D003.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Uruki_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\003_ウルキー.png"
+  },
+  "派生作品:紫光虫": {
+   "file": "icons/monsters/D004.webp",
+   "種類": "スクリーンショット",
+   "作品": "MHF-フォワード.2（フロンティア）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Minor_Monsters#Unnamed_Insect_Monster",
+   "元ファイル": "アイコン\\派生作品のモンスター\\004_紫光虫.png"
+  },
+  "派生作品:大蝕龍蟲": {
+   "file": "icons/monsters/D005.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Great_Dracophage_Bug_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\005_大蝕龍蟲.png"
+  },
+  "派生作品:アクラ・ヴァシム": {
+   "file": "icons/monsters/D006.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Akura_Vashimu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\006_アクラ・ヴァシム.png"
+  },
+  "派生作品:アクラ・ジェビア": {
+   "file": "icons/monsters/D007.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Akura_Jebia_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\007_アクラ・ジェビア.png"
+  },
+  "派生作品:タイクンザムザ": {
+   "file": "icons/monsters/D008.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Taikun_Zamuza_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\008_タイクンザムザ.png"
+  },
+  "派生作品:クスバミ": {
+   "file": "icons/monsters/D009.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Kusubami_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\009_クスバミ.png"
+  },
+  "派生作品:カム・オルガロン": {
+   "file": "icons/monsters/D010.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Kamu_Orgaron_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\010_カム・オルガロン.png"
+  },
+  "派生作品:ノノ・オルガロン": {
+   "file": "icons/monsters/D011.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Nono_Orgaron_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\011_ノノ・オルガロン.png"
+  },
+  "派生作品:ゴゴモア": {
+   "file": "icons/monsters/D012.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Gogomoa_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\012_ゴゴモア.png"
+  },
+  "派生作品:ココモア": {
+   "file": "icons/monsters/D013.webp",
+   "種類": "スクリーンショット",
+   "作品": "MHF-フォワード.2（フロンティア）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Minor_Monsters#Kokomoa_/_ココモア",
+   "元ファイル": "アイコン\\派生作品のモンスター\\013_ココモア.png"
+  },
+  "派生作品:ミドガロン": {
+   "file": "icons/monsters/D014.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Midogaron_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\014_ミドガロン.png"
+  },
+  "派生作品:ロロ・ゴウガルフ": {
+   "file": "icons/monsters/D015.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Lolo_Gougarf_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\015_ロロ・ゴウガルフ.png"
+  },
+  "派生作品:レイ・ゴウガルフ": {
+   "file": "icons/monsters/D016.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Ray_Gougarf_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\016_レイ・ゴウガルフ.png"
+  },
+  "派生作品:ヴォージャン": {
+   "file": "icons/monsters/D017.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Voljang_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\017_ヴォージャン.png"
+  },
+  "派生作品:侵獣アオアシラ": {
+   "file": "icons/monsters/D018.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Invasive_Arzuros_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\018_侵獣アオアシラ.png"
+  },
+  "派生作品:ヒプノック繁殖期": {
+   "file": "icons/monsters/D019.webp",
+   "種類": "アイコン",
+   "作品": "MHF（フロンティア）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Breeding_Season_Hypnocatrice",
+   "元ファイル": "アイコン\\派生作品のモンスター\\019_ヒプノック繁殖期.png"
+  },
+  "派生作品:ヒプノック希少種": {
+   "file": "icons/monsters/D020.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Pale_Hypnocatrice_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\020_ヒプノック希少種.png"
+  },
+  "派生作品:ファルノック": {
+   "file": "icons/monsters/D021.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Falnocatrice_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\021_ファルノック.png"
+  },
+  "派生作品:フォロクルル": {
+   "file": "icons/monsters/D022.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Foroclore_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\022_フォロクルル.png"
+  },
+  "派生作品:トリドクレス": {
+   "file": "icons/monsters/D023.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Toridcless_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\023_トリドクレス.png"
+  },
+  "派生作品:アピポス": {
+   "file": "icons/monsters/D024.webp",
+   "種類": "アイコン",
+   "作品": "MHExplore（エクスプロア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHExplore-Apypos_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\024_アピポス.png"
+  },
+  "派生作品:ドスアピポス": {
+   "file": "icons/monsters/D025.webp",
+   "種類": "アイコン",
+   "作品": "MHExplore（エクスプロア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHExplore-Great_Apypos_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\025_ドスアピポス.png"
+  },
+  "派生作品:侵獣イャンガルルガ": {
+   "file": "icons/monsters/D026.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Invasive_Yian_Garuga_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\026_侵獣イャンガルルガ.png"
+  },
+  "派生作品:ヴォルガノス亜種": {
+   "file": "icons/monsters/D027.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Crimson_Lavasioth_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\027_ヴォルガノス亜種.png"
+  },
+  "派生作品:アルガノス": {
+   "file": "icons/monsters/D028.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Argasioth_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\028_アルガノス.png"
+  },
+  "派生作品:ゴルガノス": {
+   "file": "icons/monsters/D029.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Aurisioth_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\029_ゴルガノス.png"
+  },
+  "派生作品:侵獣ガノトトス": {
+   "file": "icons/monsters/D030.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Invasive_Plesioth_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\030_侵獣ガノトトス.png"
+  },
+  "派生作品:エスピナス希少種": {
+   "file": "icons/monsters/D031.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-White_Espinas_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\031_エスピナス希少種.png"
+  },
+  "派生作品:ベルキュロス": {
+   "file": "icons/monsters/D032.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Berukyurosu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\032_ベルキュロス.png"
+  },
+  "派生作品:パリアプリア": {
+   "file": "icons/monsters/D033.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Pariapuria_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\033_パリアプリア.png"
+  },
+  "派生作品:デュラガウア": {
+   "file": "icons/monsters/D034.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Dyuragaua_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\034_デュラガウア.png"
+  },
+  "派生作品:ドラギュロス": {
+   "file": "icons/monsters/D035.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Doragyurosu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\035_ドラギュロス.png"
+  },
+  "派生作品:グレンゼブル": {
+   "file": "icons/monsters/D036.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Gurenzeburu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\036_グレンゼブル.png"
+  },
+  "派生作品:UNKNOWN/ラ・ロ": {
+   "file": "icons/monsters/D037.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Unknown_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\037_UNKNOWN_ラ・ロ.png"
+  },
+  "派生作品:オディバトラス": {
+   "file": "icons/monsters/D038.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Odibataurus_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\038_オディバトラス.png"
+  },
+  "派生作品:ヒュジキキ": {
+   "file": "icons/monsters/D039.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Hyujikiki_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\039_ヒュジキキ.png"
+  },
+  "派生作品:アノルパティス": {
+   "file": "icons/monsters/D040.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Anorpatis_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\040_アノルパティス.png"
+  },
+  "派生作品:ゼルレウス": {
+   "file": "icons/monsters/D041.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Zerulos_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\041_ゼルレウス.png"
+  },
+  "派生作品:メラギナス": {
+   "file": "icons/monsters/D042.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Melaginas_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\042_メラギナス.png"
+  },
+  "派生作品:ディオレックス": {
+   "file": "icons/monsters/D043.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Diorex_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\043_ディオレックス.png"
+  },
+  "派生作品:ポボルバルム": {
+   "file": "icons/monsters/D044.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Pobolbarm_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\044_ポボルバルム.png"
+  },
+  "派生作品:ヴァルサブロス": {
+   "file": "icons/monsters/D045.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Varsablos_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\045_ヴァルサブロス.png"
+  },
+  "派生作品:グレアドモス": {
+   "file": "icons/monsters/D046.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Greadios_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\046_グレアドモス.png"
+  },
+  "派生作品:エギュラス": {
+   "file": "icons/monsters/D047.webp",
+   "種類": "レンダー",
+   "作品": "MHF-G10（フロンティア）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Egyurasu",
+   "元ファイル": "アイコン\\派生作品のモンスター\\047_エギュラス.png"
+  },
+  "派生作品:ゼナセリス": {
+   "file": "icons/monsters/D048.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Zenaseris_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\048_ゼナセリス.png"
+  },
+  "派生作品:ボガバドルム": {
+   "file": "icons/monsters/D049.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Bogabadorumu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\049_ボガバドルム.png"
+  },
+  "派生作品:レウス/隻眼のリオレウス": {
+   "file": "icons/monsters/D050.webp",
+   "種類": "アイコン",
+   "作品": "MHST（ストーリーズ1）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Ratha_(MHST)",
+   "元ファイル": "アイコン\\派生作品のモンスター\\050_レウス_隻眼のリオレウス.png"
+  },
+  "派生作品:破滅レウス": {
+   "file": "icons/monsters/D051.webp",
+   "種類": "アイコン",
+   "作品": "MHST2（ストーリーズ2）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Razewing_Ratha",
+   "元ファイル": "アイコン\\派生作品のモンスター\\051_破滅レウス.png"
+  },
+  "派生作品:レウス/蒼鱗のリオレウス": {
+   "file": "icons/monsters/D052.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Skyscale_Ratha_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\052_レウス_蒼鱗のリオレウス.png"
+  },
+  "派生作品:レウスV": {
+   "file": "icons/monsters/D053.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Ratha_V_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\053_レウスV.png"
+  },
+  "派生作品:侵獣フルフル": {
+   "file": "icons/monsters/D054.webp",
+   "種類": "アイコン",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST3-Invasive_Khezu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\054_侵獣フルフル.png"
+  },
+  "派生作品:クアルセプス": {
+   "file": "icons/monsters/D055.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Kuarusepusu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\055_クアルセプス.png"
+  },
+  "派生作品:ポカラ": {
+   "file": "icons/monsters/D056.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Pokara_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\056_ポカラ.png"
+  },
+  "派生作品:ポカラドン": {
+   "file": "icons/monsters/D057.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Pokaradon_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\057_ポカラドン.png"
+  },
+  "派生作品:バルラガル": {
+   "file": "icons/monsters/D058.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Barlagual_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\058_バルラガル.png"
+  },
+  "派生作品:アビオルグ": {
+   "file": "icons/monsters/D059.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Abiorugu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\059_アビオルグ.png"
+  },
+  "派生作品:ギアオルグ": {
+   "file": "icons/monsters/D060.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Giaorugu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\060_ギアオルグ.png"
+  },
+  "派生作品:ガスラバズラ": {
+   "file": "icons/monsters/D061.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Gasrabazra_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\061_ガスラバズラ.png"
+  },
+  "派生作品:強化竜ディノバルド": {
+   "file": "icons/monsters/D062.webp",
+   "種類": "レンダー",
+   "作品": "MHST3（ストーリーズ3）",
+   "出典": "https://monsterhunter.fandom.com/wiki/File:MHST3-Honed_Glavenus_Render_001.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\062_強化竜ディノバルド.png"
+  },
+  "派生作品:ルコディオラ": {
+   "file": "icons/monsters/D063.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Rukodiora_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\063_ルコディオラ.png"
+  },
+  "派生作品:シャンティエン": {
+   "file": "icons/monsters/D064.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Shantien_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\064_シャンティエン.png"
+  },
+  "派生作品:レビディオラ": {
+   "file": "icons/monsters/D065.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Levidiora_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\065_レビディオラ.png"
+  },
+  "派生作品:ディスフィロア": {
+   "file": "icons/monsters/D066.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Vorsphyroa_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\066_ディスフィロア.png"
+  },
+  "派生作品:イナガミ": {
+   "file": "icons/monsters/D067.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Inagami_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\067_イナガミ.png"
+  },
+  "派生作品:ガルバダオラ": {
+   "file": "icons/monsters/D068.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Garbha_Daora_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\068_ガルバダオラ.png"
+  },
+  "派生作品:ドゥレムディラ/天廊の番人": {
+   "file": "icons/monsters/D069.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Dolemdira_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\069_ドゥレムディラ_天廊の番人.png"
+  },
+  "派生作品:ハルドメルグ": {
+   "file": "icons/monsters/D070.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Harudomerugu_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\070_ハルドメルグ.png"
+  },
+  "派生作品:ヤマクライ": {
+   "file": "icons/monsters/D071.webp",
+   "種類": "レンダー",
+   "作品": "MHF-G（フロンティア）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Yama_Kurai",
+   "元ファイル": "アイコン\\派生作品のモンスター\\071_ヤマクライ.png"
+  },
+  "派生作品:トア・テスカトラ": {
+   "file": "icons/monsters/D072.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Toastra_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\072_トア・テスカトラ.png"
+  },
+  "派生作品:グァンゾルム": {
+   "file": "icons/monsters/D073.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Guanzorm_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\073_グァンゾルム.png"
+  },
+  "派生作品:ケオアルボル": {
+   "file": "icons/monsters/D074.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Keo%27arbor_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\074_ケオアルボル.png"
+  },
+  "派生作品:エルゼリオン": {
+   "file": "icons/monsters/D075.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Elzelion_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\075_エルゼリオン.png"
+  },
+  "派生作品:ネフ・ガルムド": {
+   "file": "icons/monsters/D076.webp",
+   "種類": "アイコン",
+   "作品": "MHExplore（エクスプロア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHExplore-Nef-Garmat_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\076_ネフ・ガルムド.png"
+  },
+  "派生作品:モルドムント": {
+   "file": "icons/monsters/D077.webp",
+   "種類": "アイコン",
+   "作品": "MHExplore（エクスプロア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHExplore-Morudomunto_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\077_モルドムント.png"
+  },
+  "派生作品:エオ・ガルディア": {
+   "file": "icons/monsters/D078.webp",
+   "種類": "アイコン",
+   "作品": "MHExplore（エクスプロア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHExplore-Eo_Garudia_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\078_エオ・ガルディア.png"
+  },
+  "派生作品:ルガ・エアルダ": {
+   "file": "icons/monsters/D079.webp",
+   "種類": "アイコン",
+   "作品": "MHOutlanders（アウトランダーズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOutlanders-Ruger_Aidal_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\079_ルガ・エアルダ.png"
+  },
+  "派生作品:ラヴィエンテ": {
+   "file": "icons/monsters/D080.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Laviente_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\080_ラヴィエンテ.png"
+  },
+  "派生作品:ミ・ル/UNKNOWN2": {
+   "file": "icons/monsters/D081.webp",
+   "種類": "アイコン",
+   "作品": "MHFrontier（フロンティア）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHFrontier-Mi_Ru_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\081_ミ・ル_UNKNOWN2.png"
+  },
+  "派生作品:ギアレックス": {
+   "file": "icons/monsters/D082.webp",
+   "種類": "レンダー",
+   "作品": "メタルギアソリッド ピースウォーカー（モンハンコラボ）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Gear_REX",
+   "元ファイル": "アイコン\\派生作品のモンスター\\082_ギアレックス.png"
+  },
+  "派生作品:ミオガルナ": {
+   "file": "icons/monsters/D083.webp",
+   "種類": "アート",
+   "作品": "モンスターハンター オラージュ（単行本4巻表紙）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Myo_Galuna_Photo_Gallery",
+   "元ファイル": "アイコン\\派生作品のモンスター\\083_ミオガルナ.png"
+  },
+  "派生作品:ギルクゥザ": {
+   "file": "icons/monsters/D084.webp",
+   "種類": "アート",
+   "作品": "モンスターハンター オラージュ（単行本3巻表紙）",
+   "出典": "https://monsterhunter.fandom.com/wiki/Gilkuza_Photo_Gallery",
+   "元ファイル": "アイコン\\派生作品のモンスター\\084_ギルクゥザ.png"
+  },
+  "派生作品:デルマイオス": {
+   "file": "",
+   "メモ": "アイコンのファイルなし"
+  },
+  "派生作品:ナコ・アグール": {
+   "file": "",
+   "メモ": "アイコンのファイルなし"
+  },
+  "派生作品:電甲虫": {
+   "file": "icons/monsters/D087.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Lightenna_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\087_電甲虫.png"
+  },
+  "派生作品:緋甲虫": {
+   "file": "icons/monsters/D088.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Poikilos_Lightenna_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\088_緋甲虫.png"
+  },
+  "派生作品:鬼狩蛛": {
+   "file": "icons/monsters/D089.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Baelidae_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\089_鬼狩蛛.png"
+  },
+  "派生作品:骸狩蛛": {
+   "file": "icons/monsters/D090.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Dread_Baelidae_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\090_骸狩蛛.png"
+  },
+  "派生作品:葵盾蟹": {
+   "file": "icons/monsters/D091.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Gonngenn_Hermitaur_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\091_葵盾蟹.png"
+  },
+  "派生作品:剣豪鎌蟹": {
+   "file": "icons/monsters/D092.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Swordmaster_Shogun_Ceanataur_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\092_剣豪鎌蟹.png"
+  },
+  "派生作品:武鎌蟹": {
+   "file": "icons/monsters/D093.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Onimusha_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\093_武鎌蟹.png"
+  },
+  "派生作品:鎧岩砦蟹": {
+   "file": "icons/monsters/D094.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Teppeki_Shen_Gaoren_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\094_鎧岩砦蟹.png"
+  },
+  "派生作品:紅蓮砦蟹": {
+   "file": "icons/monsters/D095.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Guren_Shen_Gaoren_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\095_紅蓮砦蟹.png"
+  },
+  "派生作品:河狸獣 (ケセルベル)": {
+   "file": "icons/monsters/D096.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Caeserber_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\096_河狸獣 (ケセルベル).png"
+  },
+  "派生作品:戦鬼河狸獣": {
+   "file": "icons/monsters/D097.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Ghost_Caeserber_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\097_戦鬼河狸獣.png"
+  },
+  "派生作品:砂狸獣": {
+   "file": "icons/monsters/D098.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Yellow_Caeserber_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\098_砂狸獣.png"
+  },
+  "派生作品:剣極狼": {
+   "file": "icons/monsters/D099.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Slicemargl_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\099_剣極狼.png"
+  },
+  "派生作品:剣刹狼": {
+   "file": "icons/monsters/D100.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Purple_Slicemargl_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\100_剣刹狼.png"
+  },
+  "派生作品:金毛獣王": {
+   "file": "icons/monsters/D101.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Gold_Congalala_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\101_金毛獣王.png"
+  },
+  "派生作品:炎獅子": {
+   "file": "icons/monsters/D102.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Flame_Blangonga_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\102_炎獅子.png"
+  },
+  "派生作品:砂雷鳥": {
+   "file": "icons/monsters/D103.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Chramine_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\103_砂雷鳥.png"
+  },
+  "派生作品:氷雷鳥": {
+   "file": "icons/monsters/D104.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Ice_Chramine_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\104_氷雷鳥.png"
+  },
+  "派生作品:独耳黒狼鳥": {
+   "file": "icons/monsters/D105.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-One-Eared_Yian_Garuga_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\105_独耳黒狼鳥.png"
+  },
+  "派生作品:金眠鳥": {
+   "file": "icons/monsters/D106.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Gold_Hypnocatrice_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\106_金眠鳥.png"
+  },
+  "派生作品:烈焔女王": {
+   "file": "icons/monsters/D107.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Conflagration_Rathian_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\107_烈焔女王.png"
+  },
+  "派生作品:断刃一角竜": {
+   "file": "icons/monsters/D108.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Shattered_Monoblos_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\108_断刃一角竜.png"
+  },
+  "派生作品:晶岩竜": {
+   "file": "icons/monsters/D109.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Crystal_Basarios_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\109_晶岩竜.png"
+  },
+  "派生作品:砂岩竜": {
+   "file": "icons/monsters/D110.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Sandstone_Basarios_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\110_砂岩竜.png"
+  },
+  "派生作品:炎轟竜": {
+   "file": "icons/monsters/D111.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Flame_Tigrex_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\111_炎轟竜.png"
+  },
+  "派生作品:劫竜": {
+   "file": "icons/monsters/D112.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Jie_Lung_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\112_劫竜.png"
+  },
+  "派生作品:呑淵竜": {
+   "file": "icons/monsters/D113.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Tartaronis_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\113_呑淵竜.png"
+  },
+  "派生作品:燎淵竜": {
+   "file": "icons/monsters/D114.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Infernal_Tartaronis_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\114_燎淵竜.png"
+  },
+  "派生作品:荒厄竜": {
+   "file": "icons/monsters/D115.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Merphistophelin_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\115_荒厄竜.png"
+  },
+  "派生作品:御五相荒厄竜": {
+   "file": "icons/monsters/D116.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Elemental_Merphistophelin_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\116_御五相荒厄竜.png"
+  },
+  "派生作品:星竜": {
+   "file": "icons/monsters/D117.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Estrellian_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\117_星竜.png"
+  },
+  "派生作品:禍星竜": {
+   "file": "icons/monsters/D118.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Doom_Estrellian_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\118_禍星竜.png"
+  },
+  "派生作品:滅星竜": {
+   "file": "icons/monsters/D119.webp",
+   "種類": "アイコン",
+   "作品": "MHOnline（MHOnline）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHOnline-Arbiter_Estrellian_Icon.png",
+   "元ファイル": "アイコン\\派生作品のモンスター\\119_滅星竜.png"
+  },
+  "コラボ:ベヒーモス": {
+   "file": "icons/monsters/C001.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Behemoth_Icon.png",
+   "元ファイル": "アイコン\\コラボモンスター\\001_ベヒーモス.png"
+  },
+  "コラボ:レーシェン": {
+   "file": "icons/monsters/C002.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Leshen_Icon.png",
+   "元ファイル": "アイコン\\コラボモンスター\\002_レーシェン.png"
+  },
+  "コラボ:エンシェント・レーシェン": {
+   "file": "icons/monsters/C003.webp",
+   "種類": "アイコン",
+   "作品": "MHWI（ワールド：アイスボーン）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWI-Ancient_Leshen_Icon.png",
+   "元ファイル": "アイコン\\コラボモンスター\\003_エンシェント・レーシェン.png"
+  },
+  "コラボ:オメガ・プラネテス": {
+   "file": "icons/monsters/C004.webp",
+   "種類": "アイコン",
+   "作品": "MHWA（モンスターハンターワイルズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHWA-Omega_Planetes_Icon.webp",
+   "元ファイル": "アイコン\\コラボモンスター\\004_オメガ・プラネテス.png"
+  },
+  "コラボ:エポナ": {
+   "file": "icons/monsters/C005.webp",
+   "種類": "アイコン",
+   "作品": "MHST（ストーリーズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST-Epona_Icon.png",
+   "元ファイル": "アイコン\\コラボモンスター\\005_エポナ.png"
+  },
+  "コラボ:クレナイゴウカミ": {
+   "file": "icons/monsters/C006.webp",
+   "種類": "アイコン",
+   "作品": "MHST（ストーリーズ）",
+   "出典": "https://monsterhunterwiki.org/wiki/File:MHST-Kurenai_Goukami_Icon.png",
+   "元ファイル": "アイコン\\コラボモンスター\\006_クレナイゴウカミ.png"
+  },
+  "コラボ:魚人型邪鬼": {
+   "file": "icons/monsters/C007.webp",
+   "種類": "スクリーンショット",
+   "作品": "モンスターハンター フロンティアG × 彼岸島",
+   "出典": "https://monsterhunter.fandom.com/wiki/Fishman_Oni",
+   "元ファイル": "アイコン\\コラボモンスター\\007_魚人型邪鬼.png"
+  }
+ }
+}

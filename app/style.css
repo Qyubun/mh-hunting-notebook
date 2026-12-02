@@ -178,10 +178,10 @@ details > summary { cursor: pointer; min-height: 40px; display: flex; align-item
 @media (min-width: 700px) { .two { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; } }
 
 /* ---------- モンスターの画像 ---------- */
-.mon-thumb { width: 48px; height: 48px; flex: 0 0 48px; object-fit: contain; border-radius: 6px; background: rgba(120, 90, 50, .08); }
-.mon-ph { display: inline-flex; align-items: center; justify-content: center; color: var(--leather, #6b4a2b); font-weight: 700; font-size: 22px; border: 1px dashed rgba(120, 90, 50, .35); }
+.mon-thumb { width: 80px; height: 80px; flex: 0 0 80px; object-fit: contain; border-radius: 6px; background: rgba(120, 90, 50, .08); }
+.mon-ph { display: inline-flex; align-items: center; justify-content: center; color: var(--leather, #6b4a2b); font-weight: 700; font-size: 32px; border: 1px dashed rgba(120, 90, 50, .35); }
 .mon-figure { margin: 0 0 10px; text-align: center; }
-.mon-large { width: 100%; max-width: 240px; height: 200px; object-fit: contain; display: block; margin: 0 auto 4px; }
+.mon-large { width: 100%; max-width: 320px; height: 300px; object-fit: contain; display: block; margin: 0 auto 4px; }
 span.mon-large { display: none; }
 .mon-figure figcaption { font-size: 12px; }
 .card > .row:has(> .mon-thumb) { flex-wrap: nowrap; align-items: flex-start; }

@@ -4,10 +4,21 @@
   const App = window.App, h = App.h;
   const C = (window.MHDATA && window.MHDATA.common) || { monsters: [], appearCols: [] };
   const ELS = ["火", "水", "雷", "氷", "龍"];
-  const f = { q: "", cat: "", appear: "", sp: "", weak: new Set(), atk: "", fav: false, hunted: "", shown: 60 };
+  // 状態異常の文字列（例「火やられ（MH3以降）、毒」）→ ["火やられ", "毒"]。（）内の作品の注記は外す
+  function statusOf(m) {
+    if (m._st) return m._st;
+    let t = m.status || "";
+    for (let i = 0; i < 3; i++) t = t.replace(/（[^（）]*）|\([^()]*\)/g, "");
+    return (m._st = [...new Set(t.split(/[、,，]/).map((x) => x.trim()).filter((x) => x && x !== "なし" && !/[（）()]/.test(x)))]);
+  }
+  const NO_ATK = "なし";
 
   (App.pages = App.pages || {}).zukan = function (view) {
     const st = Store.state;
+    // 絞り込みは保存して、次に開いたときもそのまま（もっと見るの件数は戻す）
+    const f = App.uiState("zukan", { q: "", cat: "", appear: "", sp: "", weak: [], atk: "", stat: "", fav: false, hunted: "" });
+    f.shown = 60;
+    const keep = () => Store.save();
     // 種族: 「牙獣種?」のような未確定の印は外してまとめる
     const spOf = (m) => (m.sp || "").replace(/[?？]$/, "");
     const spCount = {};
@@ -17,7 +28,13 @@
     const apName = (c) => { const s = App.seriesList.find((x) => x.appearCol === c); return s ? `${c}（${s.short}）` : c; };
     const apCount = {};
     for (const m of C.monsters) for (const a of m.ap || []) apCount[a] = (apCount[a] || 0) + 1;
-    const atks = [...new Set(C.monsters.flatMap((m) => m.atk || []))].sort((a, b) => a.localeCompare(b, "ja"));
+    const atkCount = {};
+    for (const m of C.monsters) for (const a of m.atk || []) atkCount[a] = (atkCount[a] || 0) + 1;
+    const atks = ELS.filter((e) => atkCount[e]).concat(Object.keys(atkCount).filter((e) => !ELS.includes(e)));
+    const noAtk = C.monsters.filter((m) => !(m.atk || []).length && /^なし/.test(m.atkRaw || "")).length;
+    const stCount = {};
+    for (const m of C.monsters) for (const x of statusOf(m)) stCount[x] = (stCount[x] || 0) + 1;
+    const stats = Object.keys(stCount).sort((a, b) => stCount[b] - stCount[a] || a.localeCompare(b, "ja"));
 
     const list = h("div");
     const count = h("p.dim");
@@ -25,18 +42,20 @@
       if (f.cat && m.cat !== f.cat) return false;
       if (f.appear && !(m.ap || []).includes(f.appear)) return false; // 登場作品の記録は大型だけ
       if (f.sp && spOf(m) !== f.sp) return false;
-      if (f.weak.size && !(m.weak || []).some((w) => f.weak.has(w))) return false;
-      if (f.atk && !(m.atk || []).includes(f.atk)) return false;
+      if (f.weak.length && !(m.weak || []).some((w) => f.weak.includes(w))) return false;
+      if (f.atk === NO_ATK ? ((m.atk || []).length || !/^なし/.test(m.atkRaw || "")) : f.atk && !(m.atk || []).includes(f.atk)) return false;
+      if (f.stat && !statusOf(m).includes(f.stat)) return false;
       if (f.fav && !st.fav[m.n]) return false;
       if (f.hunted === "yes" && !st.hunted[m.n]) return false;
       if (f.hunted === "no" && st.hunted[m.n]) return false;
       if (f.q) {
-        const hay = [m.n, m.al, m.en, m.sp, m.type].join(" ").toLowerCase();
+        const hay = [m.n, m.al, m.en, m.sp, m.type, m.status].join(" ").toLowerCase();
         if (!f.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
       }
       return true;
     }
     function drawList() {
+      keep();
       const hit = C.monsters.filter(match);
       count.textContent = `${hit.length}体` + (f.appear ? `（${apName(f.appear)} に登場。登場作品の記録があるのは大型モンスターだけ）` : "");
       list.textContent = "";
@@ -52,7 +71,10 @@
           h("div.grow",
             h("div.card-title", m.n, m.al ? h("span.sub", { style: { marginLeft: "8px", fontWeight: 400 } }, m.al) : null),
             h("div.meta", [m.sp, m.type, m.first ? "初登場 " + m.first : "", m.cat !== "大型" ? m.cat : ""].filter(Boolean).join("・")),
-            (m.weak && m.weak.length) ? h("div", { style: { marginTop: "4px" } }, h("span.dim", "弱点 "), m.weak.map(App.elTag)) : null),
+            (m.weak && m.weak.length) ? h("div", { style: { marginTop: "4px" } }, h("span.dim", "弱点 "), m.weak.map(App.elTag)) : null,
+            m.atkRaw ? h("div", { style: { marginTop: "4px" } }, h("span.dim", "攻撃 "),
+              (m.atk || []).length ? m.atk.map(App.elTag) : h("span.dim", /^なし/.test(m.atkRaw) ? "無属性 " : m.atkRaw + " ")) : null,
+            statusOf(m).length ? h("div", { style: { marginTop: "2px" } }, h("span.dim", "状態 "), statusOf(m).map((x) => h("span.tag" + (f.stat === x ? ".gold" : ""), x))) : null),
           favB, chkB));
     }
     function toggle(key, name, btn) {
@@ -73,7 +95,7 @@
     const catSeg = h("div.seg", [["大型", "大型"], ["小型", "小型"], ["派生作品", "派生"], ["コラボ", "コラボ"], ["", "全部"]].map(([v, t]) =>
       h("button", { "aria-pressed": String(f.cat === v), onclick: (e) => { f.cat = v; catSeg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.target))); f.shown = 60; drawList(); } }, t)));
     const weakChips = h("div.chips", h("span.dim", { style: { alignSelf: "center" } }, "弱点"), ELS.map((e) => {
-      const b = h("button.chip", { "aria-pressed": String(f.weak.has(e)), onclick: () => { f.weak.has(e) ? f.weak.delete(e) : f.weak.add(e); b.setAttribute("aria-pressed", String(f.weak.has(e))); drawList(); } }, App.elTag(e));
+      const b = h("button.chip", { "aria-pressed": String(f.weak.includes(e)), onclick: () => { f.weak = f.weak.includes(e) ? f.weak.filter((x) => x !== e) : f.weak.concat(e); b.setAttribute("aria-pressed", String(f.weak.includes(e))); drawList(); } }, App.elTag(e));
       return b;
     }));
     const favChip = h("button.chip", { "aria-pressed": String(f.fav), onclick: () => { f.fav = !f.fav; favChip.setAttribute("aria-pressed", String(f.fav)); drawList(); } }, "★お気に入りのみ");
@@ -84,14 +106,16 @@
       h("div.two-sel",
         h("label.field", h("span", "種族"), sel([["", "すべて"], ...species.map((s) => [s, `${s}（${spCount[s]}）`])], f.sp, (v) => (f.sp = v), "種族")),
         h("label.field", h("span", "登場作品"), sel([["", "すべて"], ...C.appearCols.map((c) => [c, `${apName(c)}（${apCount[c] || 0}）`])], f.appear, (v) => (f.appear = v), "登場作品"))),
-      h("details", { open: f.atk || f.hunted ? "" : null }, h("summary", "その他の絞り込み"),
+      h("div.two-sel",
+        h("label.field", h("span", "攻撃属性"), sel([["", "すべて"], ...atks.map((s) => [s, `${s}（${atkCount[s]}）`]), [NO_ATK, `無属性（${noAtk}）`]], f.atk, (v) => (f.atk = v), "攻撃属性")),
+        h("label.field", h("span", "状態異常"), sel([["", "すべて"], ...stats.map((s) => [s, `${s}（${stCount[s]}）`])], f.stat, (v) => (f.stat = v), "状態異常"))),
+      h("details", { open: f.hunted ? "" : null }, h("summary", "その他の絞り込み"),
         h("div.stack",
-          sel([["", "攻撃属性: すべて"], ...atks.map((s) => [s, s])], f.atk, (v) => (f.atk = v), "攻撃属性"),
           sel([["", "チェック: すべて"], ["yes", "チェック済みのみ"], ["no", "未チェックのみ"]], f.hunted, (v) => (f.hunted = v), "チェック"))),
       h("div", { style: { height: "6px" } }), weakChips,
       h("div.chips", { style: { marginTop: "6px" } }, favChip),
       count, list,
-      h("p.dim", "出典: " + (C.monsterSource || "") + "（弱点・攻撃属性の出典は各モンスターの詳細に表示）"));
+      h("p.dim", "出典: " + (C.monsterSource || "") + "（弱点・攻撃属性・状態異常の出典は各モンスターの詳細に表示。攻撃属性・状態異常の記録は大型だけ）"));
     drawList();
   };
 

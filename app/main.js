@@ -16,6 +16,13 @@
   ];
 
   App.seriesList = seriesList;
+
+  // 画面ごとの状態（絞り込みなど）を保存しておき、次に開いたときに戻す
+  App.uiState = function (key, defaults) {
+    const ui = (Store.state.ui = Store.state.ui || {});
+    ui[key] = Object.assign({}, defaults, ui[key]);
+    return ui[key];
+  };
   // 装備メモで使うシリーズ（装備データのあるものだけ。前回選んだもの → 無ければ最初のもの）
   App.equipSeriesList = () => seriesList.filter((s) => s.hasEquip);
   App.equipSeries = () => { const l = App.equipSeriesList(); return l.find((s) => s.id === Store.state.series) || l[0] || null; };
@@ -86,11 +93,31 @@
     }
     const page = App.pages[route()] || App.pages.zukan;
     page(view, hashParts().slice(1).join("/"));
-    window.scrollTo(0, 0);
+    const ui = App.uiState("app", {});
+    ui.hash = location.hash || "#zukan";
+    Store.save();
+    // 前に見ていた位置へ（装備データなど後から読み込む画面もあるので少し待ってもう一度）
+    const y = (Store.state.ui.scroll || {})[ui.hash] || 0;
+    window.scrollTo(0, y);
+    if (y) setTimeout(() => window.scrollTo(0, y), 400);
   }
   App.render = render;
   App.pages = App.pages || {};
   window.addEventListener("hashchange", render);
+  // 検索欄・選択欄を変えたら、少し待って保存（絞り込みを次回に残すため）
+  let inputTimer = 0;
+  const saveSoon = () => { clearTimeout(inputTimer); inputTimer = setTimeout(() => Store.save(), 400); };
+  document.addEventListener("input", saveSoon, true);
+  document.addEventListener("change", saveSoon, true);
+  let scrollTimer = 0;
+  window.addEventListener("scroll", () => {
+    clearTimeout(scrollTimer);
+    scrollTimer = setTimeout(() => {
+      const sc = (Store.state.ui.scroll = Store.state.ui.scroll || {});
+      sc[location.hash || "#zukan"] = Math.round(window.scrollY);
+      Store.save();
+    }, 300);
+  }, { passive: true });
 
   // 装備データの無いシリーズで出す案内
   App.noEquip = function (view, s, what) {
@@ -137,5 +164,8 @@
     ]);
   });
 
+  // ホーム画面のアイコンなどから開いたとき（# なし）は、前回のタブへ
+  const last = (Store.state.ui && Store.state.ui.app && Store.state.ui.app.hash) || "";
+  if (!location.hash && last && last !== "#zukan") history.replaceState(null, "", last);
   render();
 })();

@@ -4,7 +4,8 @@
 (function () {
   "use strict";
   const App = window.App, h = App.h;
-  let tab = "charm", sortBy = "new", skillFilter = "";
+  // 前回の状態を保存して戻す
+  const U = () => App.uiState("owned", { tab: "charm", sortBy: "new", skillFilter: "" });
 
   (App.pages = App.pages || {}).owned = function (view, s) {
     if (!s.hasEquip) return App.noEquip(view, s, "所持品の登録");
@@ -15,11 +16,11 @@
       const tabs = [];
       if (R.customCharm.enabled) tabs.push(["charm", "鑑定護石"]);
       if (R.customWeapon.name) tabs.push(["weapon", R.customWeapon.name + "武器"]);
-      if (!tabs.some(([v]) => v === tab)) tab = tabs[0][0];
+      if (!tabs.some(([v]) => v === U().tab)) U().tab = tabs[0][0];
       view.append(
-        h("div.seg", tabs.map(([v, t]) => h("button", { "aria-pressed": String(tab === v), onclick: () => { tab = v; App.render(); } }, t))),
+        h("div.seg", tabs.map(([v, t]) => h("button", { "aria-pressed": String(U().tab === v), onclick: () => { U().tab = v; App.render(); } }, t))),
         h("p.dim", "ここで登録したものは、シミュレーターの検索で自動的に候補に入ります。Excel とは別に、このブラウザへ保存されます。"));
-      if (tab === "charm") charmPage(view, data); else weaponPage(view, data);
+      if (U().tab === "charm") charmPage(view, data); else weaponPage(view, data);
     });
   };
 
@@ -101,14 +102,14 @@
     function drawList() {
       listBox.textContent = "";
       const allSk = [...new Set(own.charms.flatMap((c) => c.sk.map((x) => x[0])))].sort((a, b) => a.localeCompare(b, "ja"));
-      const fsel = h("select", { "aria-label": "スキルで絞り込み" }, [h("option", { value: "" }, "スキル: すべて"), ...allSk.map((n) => h("option", { value: n, selected: n === skillFilter ? "" : null }, n))]);
-      fsel.addEventListener("change", () => { skillFilter = fsel.value; drawList(); });
-      const ssel = h("select", { "aria-label": "並び替え" }, [["new", "新しい順"], ["rare", "レア度順"], ["skill", "スキル名順"], ["slot", "スロットの多い順"]].map(([v, t]) => h("option", { value: v, selected: v === sortBy ? "" : null }, t)));
-      ssel.addEventListener("change", () => { sortBy = ssel.value; drawList(); });
-      let list = own.charms.filter((c) => !skillFilter || c.sk.some((x) => x[0] === skillFilter));
+      const fsel = h("select", { "aria-label": "スキルで絞り込み" }, [h("option", { value: "" }, "スキル: すべて"), ...allSk.map((n) => h("option", { value: n, selected: n === U().skillFilter ? "" : null }, n))]);
+      fsel.addEventListener("change", () => { U().skillFilter = fsel.value; drawList(); });
+      const ssel = h("select", { "aria-label": "並び替え" }, [["new", "新しい順"], ["rare", "レア度順"], ["skill", "スキル名順"], ["slot", "スロットの多い順"]].map(([v, t]) => h("option", { value: v, selected: v === U().sortBy ? "" : null }, t)));
+      ssel.addEventListener("change", () => { U().sortBy = ssel.value; drawList(); });
+      let list = own.charms.filter((c) => !U().skillFilter || c.sk.some((x) => x[0] === U().skillFilter));
       const sv = (c) => c.sl.reduce((a, x) => a + x.lv, 0);
-      list = list.slice().sort(sortBy === "rare" ? (a, b) => (b.r || 0) - (a.r || 0) : sortBy === "skill" ? (a, b) => ((a.sk[0] || [""])[0]).localeCompare((b.sk[0] || [""])[0], "ja") : sortBy === "slot" ? (a, b) => sv(b) - sv(a) : (a, b) => String(b.added || "").localeCompare(String(a.added || "")) || own.charms.indexOf(b) - own.charms.indexOf(a));
-      listBox.append(h("h3", `登録済み ${own.charms.length}個` + (skillFilter ? `（表示 ${list.length}）` : "")), h("div.two", fsel, ssel), h("div", { style: { height: "8px" } }));
+      list = list.slice().sort(U().sortBy === "rare" ? (a, b) => (b.r || 0) - (a.r || 0) : U().sortBy === "skill" ? (a, b) => ((a.sk[0] || [""])[0]).localeCompare((b.sk[0] || [""])[0], "ja") : U().sortBy === "slot" ? (a, b) => sv(b) - sv(a) : (a, b) => String(b.added || "").localeCompare(String(a.added || "")) || own.charms.indexOf(b) - own.charms.indexOf(a));
+      listBox.append(h("h3", `登録済み ${own.charms.length}個` + (U().skillFilter ? `（表示 ${list.length}）` : "")), h("div.two", fsel, ssel), h("div", { style: { height: "8px" } }));
       if (!list.length) listBox.appendChild(h("p.empty", "まだ登録はありません"));
       for (const c of list) {
         listBox.appendChild(h("div.card",

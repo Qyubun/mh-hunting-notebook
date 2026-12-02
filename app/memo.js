@@ -2,7 +2,8 @@
 (function () {
   "use strict";
   const App = window.App, h = App.h;
-  let q = "", scope = "";
+  // 前回の状態を保存して戻す
+  const U = () => App.uiState("memo", { q: "", scope: "" });
 
   (App.pages = App.pages || {}).memo = function (view) {
     const st = Store.state;
@@ -10,8 +11,8 @@
     function draw() {
       list.textContent = "";
       const items = st.memos
-        .filter((m) => !scope || (scope === "common" ? !m.series : m.series === scope))
-        .filter((m) => !q || (m.title + " " + m.body).toLowerCase().includes(q.toLowerCase()))
+        .filter((m) => !U().scope || (U().scope === "common" ? !m.series : m.series === U().scope))
+        .filter((m) => !U().q || (m.title + " " + m.body).toLowerCase().includes(U().q.toLowerCase()))
         .sort((a, b) => String(b.updated).localeCompare(String(a.updated)));
       if (!items.length) list.appendChild(h("p.empty", st.memos.length ? "見つかりません" : "メモはまだありません。「＋ 新しいメモ」から追加できます"));
       for (const m of items) {
@@ -22,10 +23,10 @@
           h("div.sub", { style: { whiteSpace: "pre-wrap", maxHeight: "4.6em", overflow: "hidden" } }, m.body)));
       }
     }
-    const search = h("input", { type: "search", placeholder: "メモを検索", value: q, "aria-label": "メモを検索" });
-    search.addEventListener("input", () => { q = search.value.trim(); draw(); });
+    const search = h("input", { type: "search", placeholder: "メモを検索", value: U().q, "aria-label": "メモを検索" });
+    search.addEventListener("input", () => { U().q = search.value.trim(); draw(); });
     const seg = h("div.seg", [["", "すべて"], ["common", "共通"], ...App.seriesList.map((x) => [x.id, x.short])].map(([v, t]) =>
-      h("button", { "aria-pressed": String(scope === v), onclick: () => { scope = v; App.render(); } }, t)));
+      h("button", { "aria-pressed": String(U().scope === v), onclick: () => { U().scope = v; App.render(); } }, t)));
     view.append(h("h2", "自分メモ"),
       h("button.btn.primary.block", { onclick: () => edit(null) }, "＋ 新しいメモ"),
       h("div", { style: { height: "10px" } }), search, h("div", { style: { height: "8px" } }), seg, h("div", { style: { height: "10px" } }), list);

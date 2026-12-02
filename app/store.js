@@ -15,6 +15,7 @@
     builds: [],       // [{ id, series, name, items:{weapon:id, charm:id, 頭:id…}, decos:[{owner,type,lv,deco}], target, note, updated }]
     owned: {},        // { シリーズID: { charms:[…], weapons:[…] } }
     simLast: {},      // { シリーズID: 前回の検索条件 }
+    ui: {},           // 前回開いていた画面・絞り込み・スクロール位置（{ hash, scroll:{}, zukan:{…}, … }）
   });
   let state = blank();
   let storageOK = true;

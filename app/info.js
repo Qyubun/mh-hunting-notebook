@@ -5,7 +5,8 @@
   "use strict";
   const App = window.App, h = App.h;
   const C = (window.MHDATA && window.MHDATA.common) || {};
-  let q = "";
+  // 前回の状態を保存して戻す
+  const U = () => App.uiState("series", { q: "" });
 
   (App.pages = App.pages || {}).series = function (view, sub) {
     const titles = C.titles || [];
@@ -14,13 +15,13 @@
 
     view.appendChild(h("h2", "シリーズ一覧"));
     const box = h("div");
-    const search = h("input", { type: "search", placeholder: "作品名・機種で検索", value: q, "aria-label": "作品を検索" });
-    search.addEventListener("input", () => { q = search.value.trim(); draw(); });
+    const search = h("input", { type: "search", placeholder: "作品名・機種で検索", value: U().q, "aria-label": "作品を検索" });
+    search.addEventListener("input", () => { U().q = search.value.trim(); draw(); });
     function draw() {
       box.textContent = "";
       const groups = {};
       titles.forEach((t, idx) => {
-        if (q && !(t["タイトル"] + " " + (t["機種"] || "")).toLowerCase().includes(q.toLowerCase())) return;
+        if (U().q && !(t["タイトル"] + " " + (t["機種"] || "")).toLowerCase().includes(U().q.toLowerCase())) return;
         const g = groupOf(t);
         (groups[g] = groups[g] || []).push([t, idx]);
       });

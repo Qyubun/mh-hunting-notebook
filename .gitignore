@@ -1,0 +1,3 @@
+# 確認用のJSON（data/*.js と同じ中身）は公開しない
+data/*.json
+__pycache__/

@@ -46,8 +46,6 @@
       if (f.atk === NO_ATK ? ((m.atk || []).length || !/^なし/.test(m.atkRaw || "")) : f.atk && !(m.atk || []).includes(f.atk)) return false;
       if (f.stat && !statusOf(m).includes(f.stat)) return false;
       if (f.fav && !st.fav[m.n]) return false;
-      if (f.hunted === "yes" && !st.hunted[m.n]) return false;
-      if (f.hunted === "no" && st.hunted[m.n]) return false;
       if (f.q) {
         const hay = [m.n, m.al, m.en, m.sp, m.type, m.status].join(" ").toLowerCase();
         if (!f.q.toLowerCase().split(/\s+/).every((w) => hay.includes(w))) return false;
@@ -65,13 +63,12 @@
     }
     function card(m) {
       const favB = h("button.star", { "aria-pressed": String(!!st.fav[m.n]), "aria-label": "お気に入り", onclick: (e) => { e.stopPropagation(); toggle("fav", m.n, favB); } }, "★");
-      const chkB = h("button.check", { "aria-pressed": String(!!st.hunted[m.n]), "aria-label": "チェック", onclick: (e) => { e.stopPropagation(); toggle("hunted", m.n, chkB); } }, "✓");
       // 左にアイコン、右に モンスター名 / 英語名 / 別名（線で区切る）。弱点などは詳細で見る
       const line = (cls, v) => h("div.mon-line." + cls, v || h("span.dim", "—"));
       return h("div.card.tap.mon-card", { onclick: () => detail(m) },
         App.monImg(m, "mon-thumb"),
         h("div.mon-names",
-          h("div.mon-line.mon-name", h("span.grow", m.n), h("span.mon-btns", favB, chkB)),
+          h("div.mon-line.mon-name" + (m.n.length >= 11 ? ".long" : ""), h("span.grow", m.n), favB),
           line("mon-en", m.en),
           line("mon-al", m.al)));
     }
@@ -79,7 +76,7 @@
       if (st[key][name]) delete st[key][name]; else st[key][name] = true;
       Store.save();
       btn.setAttribute("aria-pressed", String(!!st[key][name]));
-      if ((key === "fav" && f.fav) || (key === "hunted" && f.hunted)) drawList();
+      if (key === "fav" && f.fav) drawList();
     }
 
     // ---------- 絞り込み ----------
@@ -107,9 +104,6 @@
       h("div.two-sel",
         h("label.field", h("span", "攻撃属性"), sel([["", "すべて"], ...atks.map((s) => [s, `${s}（${atkCount[s]}）`]), [NO_ATK, `無属性（${noAtk}）`]], f.atk, (v) => (f.atk = v), "攻撃属性")),
         h("label.field", h("span", "状態異常"), sel([["", "すべて"], ...stats.map((s) => [s, `${s}（${stCount[s]}）`])], f.stat, (v) => (f.stat = v), "状態異常"))),
-      h("details", { open: f.hunted ? "" : null }, h("summary", "その他の絞り込み"),
-        h("div.stack",
-          sel([["", "チェック: すべて"], ["yes", "チェック済みのみ"], ["no", "未チェックのみ"]], f.hunted, (v) => (f.hunted = v), "チェック"))),
       h("div", { style: { height: "6px" } }), weakChips,
       h("div.chips", { style: { marginTop: "6px" } }, favChip),
       count, list,

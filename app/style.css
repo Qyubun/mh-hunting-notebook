@@ -184,8 +184,15 @@ details > summary { cursor: pointer; min-height: 40px; display: flex; align-item
 .mon-large { width: 100%; max-width: 320px; height: 300px; object-fit: contain; display: block; margin: 0 auto 4px; }
 span.mon-large { display: none; }
 .mon-figure figcaption { font-size: 12px; }
-.card > .row:has(> .mon-thumb) { flex-wrap: nowrap; align-items: flex-start; }
-.card > .row:has(> .mon-thumb) > .grow { min-width: 0; }
+/* 図鑑の一覧: 左にアイコン、右に 名前 / 英語名 / 別名 を線で区切って並べる */
+.mon-card { display: flex; align-items: center; gap: 16px; }
+.mon-card > .mon-thumb { width: 96px; height: 96px; flex: 0 0 96px; border: 1px solid rgba(120, 90, 50, .25); border-radius: 8px; background: #fff; }
+.mon-names { flex: 1; min-width: 0; }
+.mon-line { padding: 7px 0; border-bottom: 1px solid rgba(120, 90, 50, .18); overflow-wrap: anywhere; }
+.mon-line:last-child { border-bottom: 0; }
+.mon-name { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 17px; padding-top: 0; }
+.mon-en, .mon-al { font-size: 14px; }
+.mon-btns { display: flex; gap: 2px; flex: 0 0 auto; margin: -6px -6px -6px 0; }
 .row.nowrap { flex-wrap: nowrap; }
 .row.nowrap > .grow { min-width: 0; }
 a.btn { text-decoration: none; white-space: nowrap; flex-shrink: 0; display: inline-flex; align-items: center; justify-content: center; }

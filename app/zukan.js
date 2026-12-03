@@ -66,17 +66,14 @@
     function card(m) {
       const favB = h("button.star", { "aria-pressed": String(!!st.fav[m.n]), "aria-label": "お気に入り", onclick: (e) => { e.stopPropagation(); toggle("fav", m.n, favB); } }, "★");
       const chkB = h("button.check", { "aria-pressed": String(!!st.hunted[m.n]), "aria-label": "チェック", onclick: (e) => { e.stopPropagation(); toggle("hunted", m.n, chkB); } }, "✓");
-      return h("div.card.tap", { onclick: () => detail(m) },
-        h("div.row",
-          App.monImg(m, "mon-thumb"),
-          h("div.grow",
-            h("div.card-title", m.n, m.al ? h("span.sub", { style: { marginLeft: "8px", fontWeight: 400 } }, m.al) : null),
-            h("div.meta", [m.sp, m.type, m.first ? "初登場 " + m.first : "", m.cat !== "大型" ? m.cat : ""].filter(Boolean).join("・")),
-            (m.weak && m.weak.length) ? h("div", { style: { marginTop: "4px" } }, h("span.dim", "弱点 "), m.weak.map(App.elTag)) : null,
-            m.atkRaw ? h("div", { style: { marginTop: "4px" } }, h("span.dim", "攻撃 "),
-              (m.atk || []).length ? m.atk.map(App.elTag) : h("span.dim", /^なし/.test(m.atkRaw) ? "無属性 " : m.atkRaw + " ")) : null,
-            statusOf(m).length ? h("div", { style: { marginTop: "2px" } }, h("span.dim", "状態 "), statusOf(m).map((x) => h("span.tag" + (f.stat === x ? ".gold" : ""), x))) : null),
-          favB, chkB));
+      // 左にアイコン、右に モンスター名 / 英語名 / 別名（線で区切る）。弱点などは詳細で見る
+      const line = (cls, v) => h("div.mon-line." + cls, v || h("span.dim", "—"));
+      return h("div.card.tap.mon-card", { onclick: () => detail(m) },
+        App.monImg(m, "mon-thumb"),
+        h("div.mon-names",
+          h("div.mon-line.mon-name", h("span.grow", m.n), h("span.mon-btns", favB, chkB)),
+          line("mon-en", m.en),
+          line("mon-al", m.al)));
     }
     function toggle(key, name, btn) {
       if (st[key][name]) delete st[key][name]; else st[key][name] = true;

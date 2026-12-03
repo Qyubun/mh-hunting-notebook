@@ -3,7 +3,7 @@
 const CACHE = "mh-notebook";
 const FILES = [
   "./", "index.html", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png",
-  "app/style.css?v=4", "app/solver.js", "app/store.js", "app/ui.js", "app/sync.js", "app/zukan.js", "app/info.js", "app/memo.js",
+  "app/style.css?v=5", "app/solver.js", "app/store.js", "app/ui.js", "app/sync.js", "app/zukan.js", "app/info.js", "app/memo.js",
   "app/builds.js", "app/owned.js", "app/sim.js", "app/equip.js", "app/news.js", "app/main.js",
   "data/series-list.js", "data/common.js", "data/news-auto.js", "data/wilds.js",  // 装備データのシリーズを足したら data/<id>.js も足す
 ];

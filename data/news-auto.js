@@ -1,8 +1,18 @@
 /* 新作情報（自動収集分）。取り込み\新作情報_追加.py が書く。手で直すときは JSON の形を崩さない */
 window.MHDATA = window.MHDATA || {};
 window.MHDATA.newsAuto = {
- "checked": "2026-12-05 12:54",
+ "checked": "2026-12-05 18:12",
  "items": [
+  {
+   "d": "2026-12-17",
+   "title": "モンスターハンターNow",
+   "kind": "アップデート",
+   "t": "シーズン12「Waltz of Whitefire」を12月17日9:00（日本時間）に開始予定。タマミツネ亜種（Violet Mizutsune）、ダイミョウザザミ、ディノバルド亜種（Acidic Glavenus）が初登場し、Riftborne Espinas も追加予定。",
+   "src": "https://monsterhunternow.com/news/season12announce",
+   "srcName": "モンスターハンターNow 公式サイト",
+   "conf": "公式",
+   "found": "2026-12-05 18:12"
+  },
   {
    "d": "2026-09-09",
    "title": "モンスターハンターワイルズ",

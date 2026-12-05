@@ -365,9 +365,14 @@
       if (res.error) return resList.appendChild(h("div.notice.bad", res.error));
       (res.warnings || []).forEach((w) => resList.appendChild(h("div.notice", w)));
       if (res.stats && res.stats.truncated) resList.appendChild(h("div.notice", "時間内に探しきれなかったため、見つかった中での上位を表示しています。武器種・武器・部位を固定すると、より確実に探せます。"));
-      if (!res.results.length) return resList.appendChild(h("p.empty", "候補が見つかりませんでした（固定・除外・下限を見直してください）"));
-      if (!res.ok) resList.appendChild(nearNotice(res, req));
-      else resList.appendChild(h("p.dim", `${res.results.length}件（${res.stats.ms}ms・${res.stats.nodes}通りを確認）。他に完全に負けている装備は候補から外しています。`));
+      // 条件を満たさない構成（近い候補）は装備を表示しない
+      if (!res.ok || !res.results.length) {
+        resList.appendChild(h("p.empty", "該当する装備はありません"));
+        if (res.results.length) resList.appendChild(nearNotice(res, req));
+        else resList.appendChild(h("p.dim", { style: { textAlign: "center" } }, "固定・除外・下限を見直してください"));
+        return;
+      }
+      resList.appendChild(h("p.dim", `${res.results.length}件（${res.stats.ms}ms・${res.stats.nodes}通りを確認）。他に完全に負けている装備は候補から外しています。`));
       res.results.slice(0, showN).forEach((r, i) => resList.appendChild(resultCard(r, i, res.ok)));
       if (res.results.length > showN) resList.appendChild(h("button.btn.block", { onclick: () => { showN += 50; drawResults(); } }, `もっと見る（残り ${res.results.length - showN}件）`));
     }
@@ -387,15 +392,14 @@
         return [n, Math.min(lv, got)];
       }));
       return h("div.notice.bad",
-        h("div", { style: { fontWeight: 700 } }, "条件をすべて満たす組み合わせはありませんでした"),
+        h("div", { style: { fontWeight: 700 } }, "条件をすべて満たす組み合わせはありません"),
         h("div", "いちばん近い候補で足りないもの:"),
         h("ul", { style: { margin: "4px 0", paddingLeft: "20px" } }, b.unmet.map((u) => h("li", `${u.n}: あと ${u.need - Math.min(u.have, u.need)}（目標 ${lvLabel(u.n, u.need)}／最大で ${lvLabel(u.n, Math.min(u.have, u.need))}）`))),
         h("div.row", { style: { marginTop: "6px" } },
           h("button.btn.small", { onclick: () => {
             cond.skills = cond.skills.map((x) => ({ n: x.n, lv: lower[x.n] || 0 })).filter((x) => x.lv > 0); save(); drawSkills(); run();
           } }, "目標を下げて探し直す"),
-          h("button.btn.small", { onclick: openCharmReverse }, "護石を逆引きする")),
-        h("div.dim", "下は近い候補です。"));
+          h("button.btn.small", { onclick: openCharmReverse }, "護石を逆引きする")));
     }
 
     // 空きスロットを「武③×1」のようにまとめる

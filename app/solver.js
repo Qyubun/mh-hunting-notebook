@@ -311,8 +311,10 @@
       if (additiveSort && a.key !== b.key) return a.key > b.key;
       if (a.free !== b.free) return a.free > b.free;
       if (a.waste !== b.waste) return a.waste < b.waste;
-      return a.def > b.def;
+      if (a.def !== b.def) return a.def > b.def;
+      return isArtRes(a) && !isArtRes(b); // 同じ性能なら特殊武器（巨戟アーティアなど）の構成を先に出す
     }
+    const isArtRes = (r) => r.items.some((c) => c.item.virtual);
     const sigOf = (r) => r.items.map((c) => c.item.id).join("|");
     function push(r) {
       const sig = sigOf(r);

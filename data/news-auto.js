@@ -1,8 +1,18 @@
 /* 新作情報（自動収集分）。取り込み\新作情報_追加.py が書く。手で直すときは JSON の形を崩さない */
 window.MHDATA = window.MHDATA || {};
 window.MHDATA.newsAuto = {
- "checked": "2026-12-05 18:12",
+ "checked": "2026-12-06 06:12",
  "items": [
+  {
+   "d": "2026-12-23",
+   "title": "モンスターハンターNow",
+   "kind": "イベント",
+   "t": "年末年始イベント「A Happy Hunting New Year 2027」を2026年12月23日9:00〜2027年1月10日23:59（現地時間）に開催予定。前後半の2部構成。",
+   "src": "https://monsterhunternow.com/news/season12-1",
+   "srcName": "モンスターハンターNow 公式サイト",
+   "conf": "公式",
+   "found": "2026-12-06 06:12"
+  },
   {
    "d": "2026-12-17",
    "title": "モンスターハンターNow",

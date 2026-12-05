@@ -73,6 +73,7 @@
     const isNew = !src || opts.fromSim;
     const b = src ? JSON.parse(JSON.stringify(src)) : { id: Store.uid("b"), series: data.id, name: "", items: {}, decos: {}, target: "", note: "", updated: "" };
     if (opts.fromSim) b.id = Store.uid("b");
+    if (src && !opts.fromSim && App.addRecent) App.addRecent({ kind: "build", key: "build:" + b.id, id: b.id, series: b.series, label: b.name || "（名前なし）", hash: "#equip/builds" });
     const R = data.rules;
     const C = window.MHDATA.common;
     const seriesMeta = App.seriesList.find((x) => x.id === data.id) || {};
@@ -154,6 +155,7 @@
         b.name = name.value.trim() || "名前なしの構成"; b.target = target.value.trim(); b.note = note.value; b.updated = Store.today(); b.series = data.id;
         const i = st.builds.findIndex((x) => x.id === b.id);
         if (i >= 0) st.builds[i] = b; else st.builds.push(b);
+        if (App.addRecent) App.addRecent({ kind: "build", key: "build:" + b.id, id: b.id, series: b.series, label: b.name, hash: "#equip/builds" });
         Store.save(); sh.close(); App.toast("保存しました");
         if (opts.fromSim) location.hash = "equip/builds"; else App.render();
       } }, "保存"),

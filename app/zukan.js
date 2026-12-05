@@ -112,6 +112,9 @@
   };
 
   // モンスターのアイコン（icons/monsters/。無いとき・読めないときは頭文字の札）
+  // ホーム画面のお気に入り・最近使った機能から開く
+  App.monsterDetail = (name) => { const m = C.monsters.find((x) => x.n === name); if (m) detail(m); };
+
   App.monImg = function (m, cls) {
     const ph = h("span.mon-ph." + cls, { "aria-hidden": "true" }, (m.n || "?").replace(/^(黒龍|祖龍|紅龍|煌黒龍)/, "").slice(0, 1));
     if (!m.img) return ph;
@@ -122,6 +125,7 @@
 
   function detail(m) {
     const st = Store.state;
+    if (App.addRecent) App.addRecent({ kind: "mon", key: "mon:" + m.n, id: m.n, label: m.n, hash: "#zukan" });
     const note = h("textarea", { placeholder: "このモンスターのメモ（立ち回り・素材など）", value: st.monsterNote[m.n] || "" });
     note.addEventListener("input", () => { if (note.value.trim()) st.monsterNote[m.n] = note.value; else delete st.monsterNote[m.n]; Store.save(); });
     const link = (u) => (u && /^https?:\/\//.test(u) ? h("a", { href: u, target: "_blank", rel: "noopener" }, u.replace(/^https?:\/\//, "").slice(0, 48)) : u || "未確認");

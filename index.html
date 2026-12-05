@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#4a3220">
+<meta name="theme-color" content="#0b0e13">
 <title>狩猟手帳</title>
-<link rel="stylesheet" href="app/style.css?v=9">
+<link rel="stylesheet" href="app/style.css?v=10">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
@@ -15,7 +15,7 @@
 <body>
 <header class="top">
   <div class="top-row">
-    <h1 class="brand">狩猟手帳</h1>
+    <h1 class="brand"><a href="#home" aria-label="狩猟手帳（ホームへ）"><span id="brand-mark"></span>狩猟手帳</a></h1>
     <button class="icon-btn" id="btn-settings" aria-label="設定とバックアップ">⚙</button>
   </div>
 </header>
@@ -42,6 +42,7 @@
 <script src="app/dict.js"></script>
 <script src="app/equip.js"></script>
 <script src="app/news.js"></script>
+<script src="app/home.js"></script>
 <script src="app/main.js"></script>
 <script>
   // ネット上（GitHub Pages など）で開いたときだけ、オフライン用の仕組みを入れる。ファイルを直接開いたときは何もしない

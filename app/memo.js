@@ -113,8 +113,11 @@
     draw();
 
     // ---------- 追加・編集 ----------
+    App.memoEdit = (id) => { const m = st.memos.find((x) => x.id === id); if (m) edit(m); else App.toast("このメモは見つかりませんでした"); };
+    const recent = (m) => App.addRecent && App.addRecent({ kind: "memo", key: "memo:" + m.id, id: m.id, label: m.title || "（無題）", hash: "#memo" });
     function edit(m) {
       const isNew = !m;
+      if (!isNew) recent(m);
       m = m || { id: Store.uid("m"), title: "", body: "", series: oneSeries ? scopeSeries : "", tab: u.tab && u.tab !== NONE ? u.tab : "", updated: "" };
       const title = h("input", { type: "text", value: m.title, placeholder: "タイトル" });
       const body = h("textarea", { placeholder: "本文", style: { minHeight: "200px" } }, m.body);
@@ -149,6 +152,7 @@
           if (t) addTab(s.value, t);
           Object.assign(m, { title: title.value.trim(), body: body.value, series: s.value, tab: t, updated: Store.today() });
           if (isNew) st.memos.push(m);
+          recent(m);
           Store.save(); sh.close(); App.render(); App.toast("保存しました");
         } }, "保存"),
       ]);

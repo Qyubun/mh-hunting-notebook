@@ -6,19 +6,34 @@
  *   - スキル種別→入るスロット     rules.kindToSlot（無い種別＝装飾品では積めない。例: シリーズスキル）
  *
  * 探し方（総当たりにしない）
- *   1. 目標スキルへの寄与とスロットだけを見て、部位ごとに「他の装備に完全に負けている装備」を消す
- *   2. 武器→護石→防具の順に深さ優先で組み、各段階で「残りの部位と装飾品を最大限使っても届かない」なら打ち切る
- *   3. 組み上がったら、足りない分を装飾品で埋める（小さいスロットから使う。結果はメモ化して使い回す）
+ *   1. 目標スキルへの寄与・スロット・（並べ替えや下限に使うなら）防御/耐性だけを見て、
+ *      部位ごとに「他の装備に完全に負けている装備」を消す。除外スキルを持つ装備・装飾品は最初に外す
+ *   2. 武器→護石→防具の順に深さ優先で組み、各段階で
+ *        - 残りの部位と装飾品を最大限使っても目標に届かない
+ *        - 防御/耐性の下限に届かない
+ *        - 並べ替えの基準（防御など）が、集めた上位 limit 件の最下位を超えられない
+ *      なら打ち切る
+ *   3. 組み上がったら、空けておくスロットを先に確保し、足りない分を装飾品で埋める（小さいスロットから。メモ化）
  *   4. 1件も無ければ、「足りない量が最小」の組み合わせを探して近い候補として返す
+ *
+ * req: {
+ *   skills: {スキル名: Lv}, weaponType, fixed: {weapon|charm|頭…: id}, exclude: [id], excludeSkills: [スキル名],
+ *   ownedOnly, ownedCharms, ownedWeapons,
+ *   minDef, minRes: [火,水,雷,氷,龍]（null は指定なし）, freeSlots: [{type, lv, n}]（空けておくスロット）,
+ *   sort: "defense" | "res0"〜"res4" | "slots" | "extra"（既定 "slots"）, limit（既定 10）, timeLimitMs,
+ *   firstOnly（1件見つけたら終わる。「追加できるスキル」の判定用）, noNear（近い候補を探さない）
+ * }
  */
 (function (root) {
   "use strict";
+  const NONE = "__none__"; // fixed.charm にこれを入れると「護石なし」で探す（護石の逆引き用）
 
   function solve(data, req) {
     const t0 = Date.now();
     const R = data.rules;
     const limit = req.limit || 10;
     const timeLimit = req.timeLimitMs || 4000;
+    const sortKey = req.sort || "slots";
     const skillInfo = {};
     for (const s of data.skills) skillInfo[s.n] = s;
 
@@ -31,6 +46,7 @@
       return [n, lv];
     }).filter(([n]) => skillInfo[n]);
     if (!targets.length) return { ok: false, error: "スキルを1つ以上選んでください", results: [] };
+    const exSkills = new Set((req.excludeSkills || []).filter((n) => !targets.some(([t]) => t === n)));
     const K = targets.length;
     const tIndex = {};
     targets.forEach(([n], i) => (tIndex[n] = i));
@@ -49,9 +65,18 @@
     const clamp = (v) => v.map((x, i) => Math.min(x, need[i]));
     const slotVal = (sl) => sl.reduce((a, s) => a + s.lv, 0);
     const excluded = new Set(req.exclude || []);
+    const hasExSkill = (it) => exSkills.size && (it.sk || []).some(([n]) => exSkills.has(n));
+    const usable = (it) => !excluded.has(it.id) && !hasExSkill(it);
+
+    // 並べ替え・下限に使う数値（防御・耐性）。足し算で増えるもの
+    const minRes = (req.minRes || []).map((x) => (x === null || x === undefined || x === "" ? null : Number(x)));
+    const useDef = sortKey === "defense" || req.minDef > 0;
+    const resUsed = [0, 1, 2, 3, 4].filter((i) => sortKey === "res" + i || minRes[i] !== null && minRes[i] !== undefined);
+    const keyOf = (c) => (sortKey === "defense" ? c.def : sortKey.startsWith("res") ? c.res[+sortKey.slice(3)] : 0);
+    const additiveSort = sortKey === "defense" || sortKey.startsWith("res");
 
     // ---------- 候補 ----------
-    const mk = (kind, item, slots) => ({ kind, item, slots, vec: vecOf(item.sk), def: item.d || 0 });
+    const mk = (kind, item, slots) => ({ kind, item, slots, vec: vecOf(item.sk), def: item.d || 0, res: (item.res || [0, 0, 0, 0, 0]).map((x) => x || 0), sv: slotVal(slots) });
     const wSlots = (w) => (w.sl || []).map((lv) => (typeof lv === "object" ? lv : { type: R.weaponSlotType, lv }));
     const aSlots = (a) => (a.sl || []).map((lv) => ({ type: R.armorSlotType, lv }));
     const cSlots = (c) => (c.sl || []).map((s) => (typeof s === "object" ? s : { type: R.charmSlotType, lv: s }));
@@ -65,31 +90,33 @@
       weapons = [mk("weapon", w, wSlots(w))];
     } else {
       weapons = data.weapons
-        .filter((w) => (!req.weaponType || w.t === req.weaponType) && !excluded.has(w.id) && !(req.ownedOnly && w.art))
+        .filter((w) => (!req.weaponType || w.t === req.weaponType) && usable(w) && !(req.ownedOnly && w.art))
         .map((w) => mk("weapon", w, wSlots(w)))
-        .concat(ownedW.filter((w) => (!req.weaponType || w.item.t === req.weaponType) && !excluded.has(w.item.id)));
+        .concat(ownedW.filter((w) => (!req.weaponType || w.item.t === req.weaponType) && usable(w.item)));
     }
+    const noCharm = mk("charm", { id: null, n: "（なし）", sk: [] }, []);
     let charms;
-    if (fixed.charm) {
+    if (fixed.charm === NONE) charms = [noCharm];
+    else if (fixed.charm) {
       const c = data.charms.find((x) => x.id === fixed.charm) || (req.ownedCharms || []).find((x) => x.id === fixed.charm);
       if (!c) return { ok: false, error: "固定した護石が見つかりません", results: [] };
       charms = [mk("charm", c, cSlots(c))];
     } else {
-      charms = data.charms.concat(req.ownedCharms || []).filter((c) => !excluded.has(c.id)).map((c) => mk("charm", c, cSlots(c)));
-      charms.push(mk("charm", { id: null, n: "（なし）", sk: [] }, []));
+      charms = data.charms.concat(req.ownedCharms || []).filter(usable).map((c) => mk("charm", c, cSlots(c)));
+      charms.push(noCharm);
     }
     const partLists = R.parts.map((p) => {
       if (fixed[p]) {
         const a = data.armor.find((x) => x.id === fixed[p]);
         return a ? [mk("armor", a, aSlots(a))] : [];
       }
-      const l = data.armor.filter((a) => a.p === p && !excluded.has(a.id)).map((a) => mk("armor", a, aSlots(a)));
+      const l = data.armor.filter((a) => a.p === p && usable(a)).map((a) => mk("armor", a, aSlots(a)));
       l.push(mk("armor", { id: null, n: "（なし）", p, sk: [] }, []));
       return l;
     });
     const anyFixedPart = R.parts.some((p) => fixed[p]);
     const fullBody = R.fullBody && !anyFixedPart
-      ? data.armor.filter((a) => a.p === R.fullBody && !excluded.has(a.id)).map((a) => Object.assign(mk("armor", a, aSlots(a)), { full: true }))
+      ? data.armor.filter((a) => a.p === R.fullBody && usable(a)).map((a) => Object.assign(mk("armor", a, aSlots(a)), { full: true }))
       : [];
     if (!weapons.length) return { ok: false, error: "条件に合う武器がありません", results: [] };
 
@@ -104,6 +131,12 @@
       }
       return true;
     }
+    // 防御・耐性（使うときだけ）も比べる。全身防具は別の部位扱いなので比べる相手にしない
+    function statsGE(a, b) {
+      if (useDef && a.def < b.def) return false;
+      for (const i of resUsed) if (a.res[i] < b.res[i]) return false;
+      return true;
+    }
     function prune(list) {
       if (list.length <= 1) return list;
       const cv = list.map((c) => clamp(c.vec));
@@ -111,21 +144,23 @@
       for (let i = 0; i < list.length; i++) {
         let dom = false;
         for (let j = 0; j < list.length && !dom; j++) {
-          if (i === j) continue;
+          if (i === j || !!list[i].full !== !!list[j].full) continue;
           let ge = true, gt = false;
           for (let k = 0; k < K; k++) {
             if (cv[j][k] < cv[i][k]) { ge = false; break; }
             if (cv[j][k] > cv[i][k]) gt = true;
           }
-          if (!ge || !slotsDominate(list[j].slots, list[i].slots)) continue;
+          if (!ge || !slotsDominate(list[j].slots, list[i].slots) || !statsGE(list[j], list[i])) continue;
           const sameSlots = slotsDominate(list[i].slots, list[j].slots);
-          if (gt || !sameSlots) dom = true;
+          const sameStats = statsGE(list[i], list[j]);
+          if (gt || !sameSlots || !sameStats) dom = true;
           else if (list[j].def > list[i].def || (list[j].def === list[i].def && j < i)) dom = true; // 全く同じ性能なら防御が高い方・先の方を残す
         }
         if (!dom) keep.push(list[i]);
       }
-      // 寄与の大きい順・スロットの多い順（良い答えを早く見つけるため）
-      keep.sort((a, b) => b.vec.reduce((s, x, k) => s + Math.min(x, need[k]), 0) - a.vec.reduce((s, x, k) => s + Math.min(x, need[k]), 0) || slotVal(b.slots) - slotVal(a.slots) || b.def - a.def);
+      // 寄与の大きい順 → 並べ替えの基準の大きい順 → スロットの多い順（良い答えを早く見つけるため）
+      const contrib = (c) => c.vec.reduce((s, x, k) => s + Math.min(x, need[k]), 0);
+      keep.sort((a, b) => contrib(b) - contrib(a) || keyOf(b) - keyOf(a) || b.sv - a.sv || b.def - a.def);
       return keep;
     }
     const positions = [
@@ -139,7 +174,7 @@
     const decosBySkill = targets.map(() => []);
     const decoList = [];
     for (const d of data.decos) {
-      if (excluded.has(d.id)) continue;
+      if (!usable(d)) continue;
       const v = vecOf(d.sk);
       if (!v.some((x) => x > 0)) continue;
       const e = { deco: d, vec: v, type: d.type, lv: d.lv };
@@ -171,28 +206,52 @@
       for (const s of slots) if (o[s.type] !== undefined) o[s.type] += cap[s.type][Math.min(s.lv, R.slotMax)];
       return o;
     };
+    for (const pos of positions) for (const c of pos.list) c.cap = slotCap(c.slots);
 
     // ---------- 残りの部位で得られる最大値（打ち切り用） ----------
     const P = positions.length;
+    const maxOf = (i, f) => Math.max(...positions[i].list.map(f));
     const sufVec = Array.from({ length: P + 1 }, () => new Array(K).fill(0));
     const sufCap = Array.from({ length: P + 1 }, () => Object.fromEntries(types.map((t) => [t, 0])));
+    const sufDef = new Array(P + 1).fill(0), sufSv = new Array(P + 1).fill(0), sufKey = new Array(P + 1).fill(0);
+    const sufRes = Array.from({ length: P + 1 }, () => [0, 0, 0, 0, 0]);
     for (let i = P - 1; i >= 0; i--) {
-      for (let k = 0; k < K; k++) sufVec[i][k] = sufVec[i + 1][k] + Math.max(...positions[i].list.map((c) => c.vec[k]));
-      for (const t of types) sufCap[i][t] = sufCap[i + 1][t] + Math.max(...positions[i].list.map((c) => slotCap(c.slots)[t]));
+      for (let k = 0; k < K; k++) sufVec[i][k] = sufVec[i + 1][k] + maxOf(i, (c) => c.vec[k]);
+      for (const t of types) sufCap[i][t] = sufCap[i + 1][t] + maxOf(i, (c) => c.cap[t]);
+      sufDef[i] = sufDef[i + 1] + maxOf(i, (c) => c.def);
+      sufSv[i] = sufSv[i + 1] + maxOf(i, (c) => c.sv);
+      sufKey[i] = sufKey[i + 1] + maxOf(i, keyOf);
+      for (let r = 0; r < 5; r++) sufRes[i][r] = sufRes[i + 1][r] + maxOf(i, (c) => c.res[r]);
+    }
+    // 全身防具を選んだら残りの防具部位は空になる。上の上限は全身防具の値も含むので、打ち切りは安全側
+
+    // ---------- 空けておくスロット ----------
+    const reserveReq = (req.freeSlots || []).flatMap((x) => Array.from({ length: x.n || 1 }, () => ({ type: x.type, lv: x.lv }))).sort((a, b) => b.lv - a.lv);
+    function reserve(slots) {
+      // 指定されたスロットを、条件を満たす中で一番小さいスロットから確保する。確保できなければ null
+      if (!reserveReq.length) return { rest: slots, kept: [] };
+      const used = new Array(slots.length).fill(false);
+      const kept = [];
+      for (const rq of reserveReq) {
+        let bi = -1;
+        slots.forEach((s, i) => { if (!used[i] && s.type === rq.type && s.lv >= rq.lv && (bi < 0 || s.lv < slots[bi].lv)) bi = i; });
+        if (bi < 0) return null;
+        used[bi] = true; kept.push(slots[bi]);
+      }
+      return { rest: slots.filter((_, i) => !used[i]), kept };
     }
 
     // ---------- 装飾品の割り当て（メモ化つき） ----------
     const memo = new Map();
     function decoSolve(def, slots, relaxed) {
-      // slots: [{type, lv, owner}]。小さいスロットから使うのが最適なので、種類・Lvごとの個数で状態を表す
+      // slots: [{type, lv}]。小さいスロットから使うのが最適なので、種類・Lvごとの個数で状態を表す
       const cnt = {};
       for (const t of types) cnt[t] = new Array(R.slotMax + 1).fill(0);
       for (const s of slots) if (cnt[s.type]) cnt[s.type][Math.min(s.lv, R.slotMax)]++;
-      const res = rec(def.slice(), cnt, relaxed);
-      return res;
+      return rec(def.slice(), cnt, relaxed);
     }
     function rec(def, cnt, relaxed) {
-      let k = def.findIndex((x) => x > 0);
+      const k = def.findIndex((x) => x > 0);
       if (k < 0) return { unmet: 0, used: 0, picks: [] };
       const key = (relaxed ? "r" : "s") + def.join(",") + "|" + types.map((t) => cnt[t].join(".")).join("/");
       if (memo.has(key)) return memo.get(key);
@@ -225,30 +284,35 @@
     }
 
     // ---------- 探索 ----------
-    let nodes = 0, truncated = false;
+    let nodes = 0, truncated = false, done = false;
     const results = [];
     const seen = new Set();
     function worst() { return results.length < limit ? null : results[results.length - 1]; }
     function better(a, b) { // a が b より良いか
       if (a.unmet !== b.unmet) return a.unmet < b.unmet;
+      if (sortKey === "extra" && a.extra !== b.extra) return a.extra > b.extra;
+      if (additiveSort && a.key !== b.key) return a.key > b.key;
       if (a.free !== b.free) return a.free > b.free;
       if (a.waste !== b.waste) return a.waste < b.waste;
       return a.def > b.def;
     }
+    const sigOf = (r) => r.items.map((c) => c.item.id).join("|");
     function push(r) {
-      const sig = r.items.map((c) => c.item.id).join("|");
+      const sig = sigOf(r);
       if (seen.has(sig)) return;
       seen.add(sig);
       let i = results.length;
       results.push(r);
       while (i > 0 && better(results[i], results[i - 1])) { [results[i], results[i - 1]] = [results[i - 1], results[i]]; i--; }
-      if (results.length > limit) { const x = results.pop(); seen.delete(x.items.map((c) => c.item.id).join("|")); }
+      if (results.length > limit) seen.delete(sigOf(results.pop()));
+      if (req.firstOnly && !r.unmet) done = true;
     }
 
     function run(relaxed) {
       const chosen = [];
       const cur = new Array(K).fill(0);
       const curCap = Object.fromEntries(types.map((t) => [t, 0]));
+      const st = { def: 0, sv: 0, key: 0, res: [0, 0, 0, 0, 0] };
       function lowerUnmet(i) {
         // 残りを最大限使っても足りない量の下限
         let u = 0;
@@ -262,64 +326,96 @@
         for (const t in byType) u += Math.max(0, byType[t] - (curCap[t] + sufCap[i][t]));
         return u;
       }
+      function statsOK(i) {
+        if (req.minDef > 0 && st.def + sufDef[i] < req.minDef) return false;
+        for (const r of resUsed) if (minRes[r] !== null && minRes[r] !== undefined && st.res[r] + sufRes[i][r] < minRes[r]) return false;
+        return true;
+      }
       function dfs(i, skipArmor) {
-        if (truncated) return;
+        if (truncated || done) return;
         if ((++nodes & 1023) === 0 && Date.now() - t0 > timeLimit) { truncated = true; return; }
-        const lb = lowerUnmet(skipArmor ? P : i);
+        const j = skipArmor ? P : i;
+        if (!statsOK(j)) return;
+        const lb = lowerUnmet(j);
         if (!relaxed && lb > 0) return;
         const w = worst();
         if (relaxed && w && lb > w.unmet) return;
+        // 並べ替えの基準が、上位 limit 件の最下位を超えられないなら打ち切り（不足0の候補どうしのとき）
+        if (!relaxed && w && !w.unmet) {
+          if (additiveSort && st.key + sufKey[j] < w.key) return;
+          if (sortKey === "slots" && st.sv + sufSv[j] < w.free) return;
+        }
         if (i === P || skipArmor) return leaf(relaxed);
         for (const c of positions[i].list) {
           chosen.push(c);
           for (let k = 0; k < K; k++) cur[k] += c.vec[k];
-          const sc = slotCap(c.slots);
-          for (const t of types) curCap[t] += sc[t];
+          for (const t of types) curCap[t] += c.cap[t];
+          st.def += c.def; st.sv += c.sv; st.key += keyOf(c);
+          for (let r = 0; r < 5; r++) st.res[r] += c.res[r];
           dfs(i + 1, skipArmor || !!c.full);
-          for (const t of types) curCap[t] -= sc[t];
+          for (let r = 0; r < 5; r++) st.res[r] -= c.res[r];
+          st.def -= c.def; st.sv -= c.sv; st.key -= keyOf(c);
+          for (const t of types) curCap[t] -= c.cap[t];
           for (let k = 0; k < K; k++) cur[k] -= c.vec[k];
           chosen.pop();
-          if (truncated) return;
+          if (truncated || done) return;
         }
       }
       function leaf(relaxed) {
+        if (!statsOK(P)) return;
         const def = need.map((n, k) => Math.max(0, n - cur[k]));
         const slots = [];
         chosen.forEach((c) => c.slots.forEach((s) => slots.push(s)));
+        const rs = reserve(slots);
+        if (!rs) return;
         // 装飾品で埋められないスキル（シリーズ等）の不足
         let fixedUnmet = 0;
         const dd = def.map((x, k) => { if (x > 0 && !slotTypeOf[k]) { fixedUnmet += x; return 0; } return x; });
         if (!relaxed && fixedUnmet) return;
-        const r = decoSolve(dd, slots, relaxed);
+        const r = decoSolve(dd, rs.rest, relaxed);
         if (!r) return;
         const unmet = r.unmet + fixedUnmet;
         if (!relaxed && unmet) return;
         const total = slotVal(slots);
         const waste = cur.reduce((s, x, k) => s + Math.max(0, x - need[k]), 0);
-        const def2 = chosen.reduce((s, c) => s + (c.def || 0), 0);
-        const cand = { items: chosen.slice(), picks: r.picks, unmet, free: total - r.used, waste, def: def2 };
+        const cand = { items: chosen.slice(), picks: r.picks, unmet, free: total - r.used, waste, def: st.def, key: st.key, extra: 0 };
+        if (sortKey === "extra") cand.extra = extraCount(chosen, r.picks);
         const w = worst();
         if (!w || better(cand, w)) push(cand);
       }
       dfs(0, false);
     }
+    // 目標以外に発動するスキルの数（並べ替え「条件外スキル」用）
+    function extraCount(chosen, picks) {
+      const tot = {};
+      const add = (sk) => (sk || []).forEach(([n, lv]) => (tot[n] = (tot[n] || 0) + lv));
+      chosen.forEach((c) => add(c.item.sk));
+      picks.forEach(([d]) => add(d.sk));
+      let n = 0;
+      for (const [s, lv] of Object.entries(tot)) {
+        if (s in tIndex) continue;
+        const info = skillInfo[s] || {};
+        if (R.setKinds.includes(info.kind)) { if ((data.sets[s] || []).some((t) => t.need && lv >= t.need)) n++; }
+        else n++;
+      }
+      return n;
+    }
 
-    run(false);
     let mode = "ok";
-    if (!results.length && !truncated) { memo.clear(); run(true); mode = "near"; }
-    else if (!results.length && truncated) { memo.clear(); truncated = false; run(true); mode = "near"; }
+    if (!req.forceNear) run(false);
+    if (!results.length && !req.noNear) { memo.clear(); truncated = false; done = false; run(true); mode = "near"; }
 
     return {
       ok: mode === "ok" && results.length > 0,
       mode,
       warnings,
-      results: results.map((r) => describe(data, r, targets, skillInfo)),
+      results: results.map((r) => describe(data, r, targets)),
       stats: { nodes, ms: Date.now() - t0, truncated, candidates: Object.fromEntries(positions.map((p) => [p.label, p.list.length])) },
     };
   }
 
   // 結果を表示用にまとめる（全スキルの合計・超過・余りスロット・装飾品の配置）
-  function describe(data, r, targets, skillInfo) {
+  function describe(data, r, targets) {
     const R = data.rules;
     const items = {};
     const slots = [];
@@ -378,14 +474,47 @@
     const unmet = targetMap ? Object.entries(targetMap).filter(([n, lv]) => lv > 0 && (Math.min(total[n] || 0, (skillInfo[n] || {}).max || 99) < lv)).map(([n, lv]) => ({ n, need: lv, have: total[n] || 0, short: lv - (total[n] || 0) })) : [];
     const excess = skills.filter((s) => s.over > 0 || (s.target && s.lv > s.target)).map((s) => ({ n: s.n, lv: s.lv, target: s.target, max: s.max, overMax: s.over, overTarget: s.target ? Math.max(0, Math.min(s.lv, s.max || s.lv) - s.target) : 0 }));
     const defense = Object.keys(items).reduce((a, k) => a + ((items[k] && items[k].d) || 0), 0);
+    const res = [0, 1, 2, 3, 4].map((i) => Object.keys(items).reduce((a, k) => a + (((items[k] && items[k].res) || [])[i] || 0), 0));
+    // 目標以外に発動しているスキル（シリーズ・グループは段階に届いたものだけ）
+    const extra = skills.filter((s) => !s.target && (!isSet(s) || s.tiers.length));
     return {
-      items, slots, skills, unmet, excess, defense,
+      items, slots, skills, unmet, excess, defense, res, extra,
       freeSlots: slots.filter((s) => !s.deco),
       setSkills: skills.filter((s) => isSet(s)).map((s) => ({ n: s.n, count: s.lv, tiers: s.tiers, next: (data.sets[s.n] || []).find((t) => t.need > s.lv) || null })),
     };
   }
 
-  const api = { solve, evaluate };
+  // 1件でも条件を満たす構成があるか（「追加できるスキル」の判定用）。null は時間切れで不明
+  function feasible(data, req, ms) {
+    const r = solve(data, Object.assign({}, req, { firstOnly: true, noNear: true, limit: 1, sort: "slots", timeLimitMs: ms || 400 }));
+    if (r.error) return false;
+    if (r.ok) return true;
+    return r.stats && r.stats.truncated ? null : false;
+  }
+
+  /* 護石の逆引き: 護石なしで探し、目標に足りない分（＝護石に付いていれば成立するスキル）を集める
+   * 戻り値 { needs: [{ skills: [[名前, Lv]…], total, example }], error } 。maxSkills 個までのスキルで埋まるものだけ */
+  function charmSearch(data, req, maxSkills) {
+    const R = data.rules;
+    const kindOf = Object.fromEntries(data.skills.map((s) => [s.n, s.kind]));
+    const fixed = Object.assign({}, req.fixed || {}, { charm: NONE });
+    const r = solve(data, Object.assign({}, req, { fixed, limit: 150, sort: "slots", timeLimitMs: req.timeLimitMs || 5000 }));
+    if (r.error) return { needs: [], error: r.error };
+    if (r.ok) return { needs: [{ skills: [], total: 0, example: r.results[0] }], error: "" };
+    const seen = new Map();
+    for (const x of r.results) {
+      const lack = x.unmet.map((u) => [u.n, u.need - Math.min(u.have, (data.skills.find((s) => s.n === u.n) || {}).max || 99)]).filter(([, lv]) => lv > 0);
+      if (!lack.length || lack.length > maxSkills) continue;
+      if (lack.some(([n]) => R.setKinds.includes(kindOf[n]))) continue; // シリーズ・グループは護石に付かない
+      lack.sort((a, b) => a[0].localeCompare(b[0], "ja"));
+      const key = lack.map((p) => p.join(":")).join(",");
+      if (!seen.has(key)) seen.set(key, { skills: lack, total: lack.reduce((a, p) => a + p[1], 0), example: x });
+    }
+    const needs = [...seen.values()].sort((a, b) => a.total - b.total || a.skills.length - b.skills.length).slice(0, 30);
+    return { needs, error: "", truncated: r.stats.truncated };
+  }
+
+  const api = { solve, evaluate, feasible, charmSearch, NONE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.MHSolver = api;
 })(typeof window !== "undefined" ? window : globalThis);

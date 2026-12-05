@@ -101,6 +101,21 @@ section("手作りデータ");
   ok(r.results.every((x) => !(x.items["全身"] && (x.items["頭"] || x.items["胴"]))), "全身防具と他の防具を同時に使わない");
 }
 
+{
+  // 2026-12-05 追加: 除外スキル・空けておくスロット・防御の下限・並べ替え・逆引き
+  const r = S.solve(base, { skills: { 弱点特効: 1 }, weaponType: "大剣", excludeSkills: ["竜の力"] });
+  ok(r.ok && r.results.every((x) => !x.skills.some((s) => s.n === "竜の力")), "除外スキル（竜の力）を持つ装備は使わない");
+  const r2 = S.solve(base, { skills: { 攻撃: 1 }, weaponType: "大剣", freeSlots: [{ type: "防具", lv: 2, n: 2 }] });
+  ok(r2.ok && r2.results.every((x) => x.freeSlots.filter((s) => s.type === "防具" && s.lv >= 2).length >= 2), "防具②以上を2つ空けた候補だけ");
+  const r3 = S.solve(base, { skills: { 攻撃: 1 }, weaponType: "大剣", minDef: 50 });
+  ok(r3.ok && r3.results.every((x) => x.defense >= 50), "防御50以上の候補だけ（全身X）");
+  const r4 = S.solve(base, { skills: { 攻撃: 1 }, weaponType: "大剣", sort: "defense", limit: 200 });
+  ok(r4.ok && r4.results.every((x, i, a) => !i || a[i - 1].defense >= x.defense), "防御の高い順に並ぶ");
+  const r5 = S.charmSearch(base, { skills: { 攻撃: 5, 見切り: 3 }, weaponType: "大剣", fixed: { weapon: "w2" } }, 3);
+  ok(r5.needs.length && r5.needs[0].skills.some(([n]) => n === "見切り"), "逆引き: 見切りの付いた護石が要ると分かる");
+  ok(S.feasible(base, { skills: { 攻撃: 4 }, weaponType: "大剣" }) === true && S.feasible(base, { skills: { 弱点特効: 5 }, weaponType: "大剣" }) === false, "feasible で作れる/作れないを判定");
+}
+
 // ---------------------------------------------------------------- 2. 総当たりとの照合
 section("総当たりとの照合（ランダム200回）");
 function rnd(n) { return Math.floor(Math.random() * n); }
@@ -167,6 +182,32 @@ for (let i = 0; i < 200; i++) {
   else console.log("  不一致", JSON.stringify(target), "総当たり", exp, "探索", { ok: r.ok, unmet: gotUnmet, free: gotFree });
 }
 ok(agree === 200, `200件中 ${agree} 件一致`);
+
+// 防御の高い順: 1位の防御が、総当たりで条件を満たす構成の最大防御と一致するか
+function bruteDef(data, target) {
+  let best = -1;
+  const heads = data.armor.filter((a) => a.p === "頭").concat([{ id: null, sk: [], sl: [], d: 0 }]);
+  const bodies = data.armor.filter((a) => a.p === "胴").concat([{ id: null, sk: [], sl: [], d: 0 }]);
+  for (const w of data.weapons) for (const c of data.charms.concat([{ id: null, sk: [], sl: [] }])) for (const h of heads) for (const b of bodies) {
+    const def = (h.d || 0) + (b.d || 0);
+    if (def <= best) continue;
+    const sub = Object.assign({}, data, { weapons: [w], charms: c.id ? [c] : [], armor: [h, b].filter((x) => x.id) });
+    if (brute(sub, target).feasible) best = def;
+  }
+  return best;
+}
+let agreeDef = 0;
+for (let i = 0; i < 60; i++) {
+  const d = randData();
+  const target = {};
+  for (const s of d.skills) if (Math.random() < 0.4) target[s.n] = 1 + rnd(2);
+  if (!Object.keys(target).length) target.A = 1;
+  const exp = bruteDef(d, target);
+  const r = S.solve(d, { skills: target, weaponType: "大剣", sort: "defense", limit: 200 });
+  const got = r.ok ? r.results[0].defense : -1;
+  if (got === exp) agreeDef++; else console.log("  防御不一致", JSON.stringify(target), "総当たり", exp, "探索", got);
+}
+ok(agreeDef === 60, `防御順 60件中 ${agreeDef} 件一致`);
 
 // ---------------------------------------------------------------- 3. 実データ
 section("ワイルズ実データ");

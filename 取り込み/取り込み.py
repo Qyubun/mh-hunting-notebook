@@ -227,6 +227,26 @@ def split_list(s):
     return [x.strip() for x in re.split(r"[,、]", nf(s)) if x.strip()]
 
 
+# 読み（ひらがな）。pykakasi が入っていれば、スキル・装備の名前に読みを付けて「みきり」で「見切り」を引けるようにする
+try:
+    import pykakasi
+    _kks = pykakasi.kakasi()
+
+    def yomi(t):
+        return "".join(x["hira"] for x in _kks.convert(t)) if t else ""
+except ImportError:
+    yomi = None
+
+
+def add_yomi(lst):
+    if not yomi:
+        return
+    for x in lst:
+        y = yomi(x["n"])
+        if y and y != x["n"]:
+            x["y"] = y
+
+
 def build_series(s):
     path = os.path.normpath(os.path.join(HERE, s["装備"]))
     wb = load(path)
@@ -258,7 +278,10 @@ def build_series(s):
     for r in table(wb, "スキル", "スキル名"):
         n = nf(r.get("スキル名"))
         if n:
-            skills.append({"n": n, "kind": nf(r.get("種別")), "max": num(r.get("最大Lv")), "desc": tx(r.get("概要"))})
+            sk = {"n": n, "kind": nf(r.get("種別")), "max": num(r.get("最大Lv")), "desc": tx(r.get("概要"))}
+            if nf(r.get("分類")):  # 任意の列（攻撃・防御など）。あればシミュと辞典の絞り込みに出る。確認できないものは空欄のまま
+                sk["cat"] = nf(r.get("分類"))
+            skills.append(sk)
     names = {x["n"] for x in skills}
     sets = collections.defaultdict(list)
     for r in table(wb, "セット効果", "スキル名"):
@@ -314,6 +337,10 @@ def build_series(s):
             continue
         charms.append({"id": uid("c:", n, used), "n": n, "r": num(r.get("レア度")), "sk": check(parse_skills(r.get("スキル"), "護石 " + n), "護石 " + n),
                        "sl": [{"type": rules["charmSlotType"], "lv": x} for x in parse_slots(r.get("スロット"))]})
+    for lst in (skills, weapons, armor, decos, charms):
+        add_yomi(lst)
+    if not yomi:
+        print("（pykakasi が無いので読みは付けません。ひらがな検索を使うには pip install pykakasi）")
     data = {"id": s["id"], "name": s["名前"], "short": s["略称"], "generated": NOW, "source": os.path.basename(path),
             "rules": rules, "skills": skills, "sets": sets, "weapons": weapons, "armor": armor, "decos": decos, "charms": charms}
     write(s["id"], data, "MHDATA.series." + s["id"] if False else "(MHDATA.series=MHDATA.series||{})['" + s["id"] + "']")

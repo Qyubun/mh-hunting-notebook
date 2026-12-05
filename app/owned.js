@@ -43,12 +43,12 @@
     function blankForm(rare) {
       return { r: rare, sk: Array.from({ length: maxSk }, () => [null, 0]), sl: Array.from({ length: maxSl }, () => ({ type: null, lv: 0 })), memo: "" };
     }
-    const formBox = h("div.card");
+    const formBox = h("div");
     const listBox = h("div");
 
     function drawForm() {
       formBox.textContent = "";
-      formBox.appendChild(h("div.card-title", editing ? "護石を編集" : "鑑定護石を登録"));
+      if (!editing) formBox.appendChild(h("p.dim", "「登録して次へ」で続けて入力できます。登録した分は後ろの一覧にすぐ出ます。"));
       // レア度
       formBox.appendChild(h("div.group-label", "レア度"));
       formBox.appendChild(h("div.lv-btns", [5, 6, 7, 8].map((r) => h("button", { "aria-pressed": String(form.r === r), onclick: () => { form.r = form.r === r ? null : r; drawForm(); } }, r)).concat(
@@ -77,7 +77,7 @@
       formBox.appendChild(h("div", { style: { height: "6px" } }));
       formBox.appendChild(memo);
       formBox.appendChild(h("div.row", { style: { marginTop: "10px" } },
-        editing ? h("button.btn", { onclick: () => { editing = null; form = blankForm(form.r); drawForm(); } }, "やめる") : null,
+        h("button.btn", { onclick: () => sheet && sheet.close() }, editing ? "やめる" : "閉じる"),
         h("button.btn.primary.grow", { onclick: saveForm }, editing ? "変更を保存" : "登録して次へ")));
     }
     function saveForm() {
@@ -88,16 +88,25 @@
       if (new Set(names).size !== names.length) return App.toast("同じスキルが2つあります");
       if (editing) {
         Object.assign(editing, { r: form.r, sk, sl, memo: form.memo, updated: Store.today() });
-        editing = null;
         App.toast("変更しました");
       } else {
         own.charms.push({ id: Store.uid("o:c"), r: form.r, sk, sl, memo: form.memo, added: Store.today() });
         App.toast("登録しました（" + own.charms.length + "個目）");
       }
       Store.save();
+      const wasEdit = !!editing || (sheet && sheet.editMode);
       form = blankForm(form.r); // レア度は続けて入力しやすいよう残す
-      drawForm(); drawList();
-      formBox.scrollIntoView({ block: "start" });
+      drawList();
+      if (wasEdit) { editing = null; if (sheet) sheet.close(); }
+      else { drawForm(); if (sheet) sheet.el.querySelector(".sheet-body").scrollTop = 0; }
+    }
+    let sheet = null;
+    function openForm() {
+      formBox.textContent = "";
+      const isEdit = !!editing;
+      sheet = App.sheet(isEdit ? "護石を編集" : "鑑定護石を登録", formBox, null, { onClose: () => { editing = null; form = blankForm(form.r); sheet = null; } });
+      sheet.editMode = isEdit;
+      drawForm();
     }
     function drawList() {
       listBox.textContent = "";
@@ -117,12 +126,12 @@
             h("div.grow",
               h("div.card-title", (c.r ? "レア" + c.r + "　" : "") + (c.sk.map(([n, lv]) => n + " Lv" + lv).join(" / ") || "スキルなし")),
               h("div.meta", "スロット " + (App.slotText(c.sl)) + (c.memo ? "　" + c.memo : ""))),
-            h("button.btn.small", { onclick: () => { editing = c; form = { r: c.r || null, sk: Array.from({ length: maxSk }, (_, i) => c.sk[i] ? c.sk[i].slice() : [null, 0]), sl: Array.from({ length: maxSl }, (_, i) => c.sl[i] ? Object.assign({}, c.sl[i]) : { type: null, lv: 0 }), memo: c.memo || "" }; drawForm(); formBox.scrollIntoView({ block: "start" }); } }, "編集"),
+            h("button.btn.small", { onclick: () => { editing = c; form = { r: c.r || null, sk: Array.from({ length: maxSk }, (_, i) => c.sk[i] ? c.sk[i].slice() : [null, 0]), sl: Array.from({ length: maxSl }, (_, i) => c.sl[i] ? Object.assign({}, c.sl[i]) : { type: null, lv: 0 }), memo: c.memo || "" }; openForm(); } }, "編集"),
             h("button.btn.small.danger", { onclick: () => App.confirm("この護石を削除しますか？", "削除", () => { own.charms.splice(own.charms.indexOf(c), 1); Store.save(); drawList(); App.toast("削除しました"); }) }, "削除"))));
       }
     }
-    view.append(formBox, listBox);
-    drawForm(); drawList();
+    view.append(h("button.btn.primary.block", { onclick: () => { editing = null; openForm(); } }, "＋ 鑑定護石を登録"), listBox);
+    drawList();
   }
 
   // ======================================================= アーティアなど特殊武器

@@ -87,6 +87,7 @@
     renderTop();
     const view = document.getElementById("view");
     view.textContent = "";
+    view.classList.remove("wide"); // シミュレーターと辞典だけ横に広く使う
     if (!seriesList.length) {
       view.appendChild(h("div.notice.bad", "データがありません。「取り込み\\取り込み.bat」を実行してから開き直してください。"));
       return;

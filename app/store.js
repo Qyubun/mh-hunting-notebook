@@ -24,6 +24,7 @@
     builds: [],       // [{ id, series, name, items:{weapon:id, charm:id, 頭:id…}, decos:[{owner,type,lv,deco}], target, note, updated }]
     owned: {},        // { シリーズID: { charms:[…], weapons:[…] } }
     simLast: {},      // { シリーズID: 前回の検索条件 }
+    simSets: {},      // { id: { series, name, skills:[{n,lv}], updated } }  シミュのマイセット
     ui: {},           // 前回開いていた画面・絞り込み・スクロール位置（{ hash, scroll:{}, zukan:{…}, … }）  端末ごと
     updatedAt: 0,     // 最後に何か変えた時刻(ms)
     _stamp: {},
@@ -38,7 +39,7 @@
   function items(s) {
     const out = {};
     const put = (p, v) => { out[p] = v; };
-    for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs"]) for (const [n, v] of Object.entries(s[k] || {})) put(k + ":" + n, v);
+    for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs", "simSets"]) for (const [n, v] of Object.entries(s[k] || {})) put(k + ":" + n, v);
     for (const k of ["memos", "builds"]) for (const x of s[k] || []) put(k + ":" + x.id, x);
     for (const [ser, o] of Object.entries(s.owned || {})) for (const k of ["charms", "weapons"]) for (const x of (o && o[k]) || []) put(`owned:${ser}:${k}:${x.id}`, x);
     return out;
@@ -48,7 +49,7 @@
 
   // 項目の一覧から state の中身を作り直す（並びは order の順。無いものは後ろへ）
   function rebuild(target, map, order) {
-    for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs"]) target[k] = {};
+    for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs", "simSets"]) target[k] = {};
     const lists = { memos: [], builds: [] };
     const owned = {};
     const keys = [...new Set([...order.filter((p) => p in map), ...Object.keys(map)])];
@@ -169,7 +170,7 @@
       Object.assign(state, fresh); // 置き換えた分は save() で「今変えた」として記録され、共有先にも伝わる
     } else {
       // 追加: 同じIDは読み込んだ方で上書き
-      for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs"]) Object.assign(state[k], obj[k] || {});
+      for (const k of ["fav", "hunted", "monsterNote", "simLast", "memoTabs", "simSets"]) Object.assign(state[k], obj[k] || {});
       for (const k of ["memos", "builds"]) {
         const m = new Map(state[k].map((x) => [x.id, x]));
         for (const x of obj[k] || []) m.set(x.id, x);

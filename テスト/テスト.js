@@ -257,6 +257,8 @@ section("巨戟アーティア（特殊武器を自動で候補に入れる）")
   ok(r3.ok && r3.results.every((x) => x.items.weapon.id.startsWith("art:")), "アーティア固定なら武器は常にアーティア");
   const r4 = S.solve(base, { skills: { 竜の力: 3 }, weaponType: "大剣", artia: {}, exclude: ["art:"], noNear: true });
   ok(!r4.ok, "アーティアを除外すると使わない");
+  const r5 = S.solve(base, { skills: { 攻撃: 1 }, weaponType: "大剣", artia: {}, limit: 50, noNear: true });
+  ok(r5.ok && r5.results.some((x) => x.items.weapon.id === "art:") && r5.results.some((x) => x.items.weapon.id === "w3"), "欲しいスキルにシリーズが無くても、同性能の通常武器と並んでアーティアが出る");
   const a = S.artiaFromId(base, "art:竜の力");
   ok(a && a.sk.length === 1 && a.sk[0][0] === "竜の力" && a.sl.length === 3, "ID からアーティアを作り直せる");
   ok(S.artiaFromId(base, "w1") === null, "ほかの ID はアーティアにならない");

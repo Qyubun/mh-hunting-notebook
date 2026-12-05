@@ -170,6 +170,7 @@
           const sameSlots = slotsDominate(list[i].slots, list[j].slots);
           const sameStats = statsGE(list[i], list[j]);
           if (gt || !sameSlots || !sameStats) dom = true;
+          else if (!!list[i].item.virtual !== !!list[j].item.virtual) continue; // 特殊武器（巨戟アーティアなど）と同性能の通常武器は両方残す（どちらも結果に出す）
           else if (list[j].def > list[i].def || (list[j].def === list[i].def && j < i)) dom = true; // 全く同じ性能なら防御が高い方・先の方を残す
         }
         if (!dom) keep.push(list[i]);

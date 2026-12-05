@@ -270,7 +270,9 @@ def build_series(s):
         "setKinds": split_list(R.get("セット効果の種別")),
         "customCharm": {"enabled": nf(R.get("鑑定護石")) == "あり", "maxSkills": num(R.get("鑑定護石のスキル数上限")) or 3,
                         "maxSlots": num(R.get("鑑定護石のスロット数上限")) or 3},
-        "customWeapon": {"name": nf(R.get("特殊武器")), "skillKinds": split_list(R.get("特殊武器のスキル"))},
+        "customWeapon": {"name": nf(R.get("特殊武器")), "skillKinds": split_list(R.get("特殊武器のスキル")),
+                         "label": nf(R.get("特殊武器の表示名")) or nf(R.get("特殊武器")),
+                         "slots": [int(x) for x in split_list(R.get("特殊武器のスロット")) if str(x).strip().isdigit()]},
         "weaponTypes": split_list(R.get("武器種")),
         "elements": split_list(R.get("属性")),
     }

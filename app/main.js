@@ -54,18 +54,19 @@
   };
   App.findItem = function (data, id) {
     if (!id) return null;
+    if (id.startsWith("art:")) return MHSolver.artiaFromId(data, id); // 巨戟アーティア（スキル名入りのID）
     if (id.startsWith("o:")) {
       const o = Store.owned(data.id);
       return o.charms.find((x) => x.id === id) || o.weapons.find((x) => x.id === id) || null;
     }
     return App.index(data).item.get(id) || null;
   };
-  // 所持品を solver に渡す形へ
+  // 所持品を solver に渡す形へ。所持品は鑑定護石だけ（2026-12-05。アーティアは登録せず、シミュが巨戟アーティアとして自動で扱う）
   App.ownedForSolver = function (data) {
     const o = Store.owned(data.id);
     return {
       charms: o.charms.map((c) => ({ id: c.id, n: c.n || App.charmName(c), r: c.r, sk: c.sk, sl: c.sl, owned: true })),
-      weapons: o.weapons.map((w) => ({ id: w.id, t: w.t, n: w.n || (data.rules.customWeapon.name + "（" + w.t + "）"), el: w.el, sl: w.sl, sk: w.sk, owned: true, art: true })),
+      weapons: [],
     };
   };
   App.charmName = (c) => "鑑定護石" + (c.r ? " R" + c.r : "") + "（" + ((c.sk || []).map(([n, lv]) => n + lv).join("・") || "スキルなし") + "）";

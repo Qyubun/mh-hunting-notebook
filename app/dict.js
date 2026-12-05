@@ -62,9 +62,10 @@
 
   App.itemDetail = function (data, it, opts) {
     const R = data.rules;
-    const kind = it.id && it.id[0];
+    const kind = it.virtual ? "w" : it.id && it.id[0];
     const rows = [];
-    if (kind === "w") rows.push("武器種", it.t, "攻撃力", it.a || "未確認", "属性", it.el ? it.el + (it.ev ? " " + it.ev : "") : "なし", "会心率", it.cr || "0%", "レア度", it.r || "未確認", "アーティア", it.art ? "はい" : null);
+    if (it.virtual) rows.push("種類", "特殊武器（所持登録なし。シミュレーターが自動で候補に入れる）", "付くスキル", (R.customWeapon.skillKinds || []).join("・") + "スキルが1つずつ（1つで防具1部位ぶん）", "武器種", it.t || "どの武器種でも");
+    else if (kind === "w") rows.push("武器種", it.t, "攻撃力", it.a || "未確認", "属性", it.el ? it.el + (it.ev ? " " + it.ev : "") : "なし", "会心率", it.cr || "0%", "レア度", it.r || "未確認", "アーティア", it.art ? "はい" : null);
     if (kind === "a") rows.push("シリーズ", it.s, "部位", it.p, "防御", it.d, "耐性", RES.map((e, i) => e + " " + ((it.res || [])[i] || 0)).join("　"));
     if (kind === "d") rows.push("Lv", it.lv, "装着先", it.type + "スロット");
     if (kind === "c" || kind === "o") rows.push("レア度", it.r || "未確認");

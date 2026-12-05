@@ -19,6 +19,7 @@
  * req: {
  *   skills: {スキル名: Lv}, weaponType, fixed: {weapon|charm|頭…: id}, exclude: [id], excludeSkills: [スキル名],
  *   ownedOnly, ownedCharms, ownedWeapons,
+ *   artia: { 種別: ""|スキル名 } … あれば特殊武器（customWeapon）を候補に入れる。空欄の種別は欲しいスキルから自動で選ぶ。fixed.weapon が "art:" ならそれだけを使う
  *   minDef, minRes: [火,水,雷,氷,龍]（null は指定なし）, freeSlots: [{type, lv, n}]（空けておくスロット）,
  *   sort: "defense" | "res0"〜"res4" | "slots" | "extra"（既定 "slots"）, limit（既定 10）, timeLimitMs,
  *   firstOnly（1件見つけたら終わる。「追加できるスキル」の判定用）, noNear（近い候補を探さない）
@@ -84,7 +85,21 @@
     const fixed = req.fixed || {};
     let weapons;
     const ownedW = (req.ownedWeapons || []).map((w) => mk("weapon", w, wSlots(w)));
-    if (fixed.weapon) {
+    // 特殊武器（ワイルズは巨戟アーティア）: スロット固定・スキル種別ごとに1つ。「自動」なら目標スキルの中から選ぶ
+    const artiaList = () => {
+      const A = req.artia || {};
+      const kinds = R.customWeapon.skillKinds || [];
+      let combos = [[]];
+      for (const kind of kinds) {
+        const pick = A[kind];
+        const opts = pick ? [pick] : targets.map(([n]) => n).filter((n) => skillInfo[n].kind === kind).concat([null]);
+        combos = combos.flatMap((c) => opts.filter((o) => !o || !exSkills.has(o)).map((o) => c.concat([o])));
+      }
+      return combos.map((c) => artiaItem(data, c.filter(Boolean), req.weaponType)).map((w) => mk("weapon", w, wSlots(w)));
+    };
+    if (fixed.weapon && String(fixed.weapon).startsWith("art:")) {
+      weapons = artiaList();
+    } else if (fixed.weapon) {
       const w = data.weapons.find((x) => x.id === fixed.weapon) || (req.ownedWeapons || []).find((x) => x.id === fixed.weapon);
       if (!w) return { ok: false, error: "固定した武器が見つかりません", results: [] };
       weapons = [mk("weapon", w, wSlots(w))];
@@ -92,7 +107,8 @@
       weapons = data.weapons
         .filter((w) => (!req.weaponType || w.t === req.weaponType) && usable(w) && !(req.ownedOnly && w.art))
         .map((w) => mk("weapon", w, wSlots(w)))
-        .concat(ownedW.filter((w) => (!req.weaponType || w.item.t === req.weaponType) && usable(w.item)));
+        .concat(ownedW.filter((w) => (!req.weaponType || w.item.t === req.weaponType) && usable(w.item)))
+        .concat(req.artia && R.customWeapon.name && !excluded.has("art:") ? artiaList() : []);
     }
     const noCharm = mk("charm", { id: null, n: "（なし）", sk: [] }, []);
     let charms;
@@ -514,7 +530,21 @@
     return { needs, error: "", truncated: r.stats.truncated };
   }
 
-  const api = { solve, evaluate, feasible, charmSearch, NONE };
+  /* 特殊武器（巨戟アーティアなど）の中身を作る。ID は "art:スキル名|スキル名"（装備構成にもこの ID で保存する）
+   * スロットは rules.customWeapon.slots（無ければ 最大Lv×3）、スキルは1つにつき +1 */
+  function artiaItem(data, skills, type) {
+    const R = data.rules, cw = R.customWeapon || {};
+    const sl = (cw.slots && cw.slots.length ? cw.slots : [R.slotMax, R.slotMax, R.slotMax]).map((lv) => ({ type: R.weaponSlotType, lv }));
+    const label = cw.label || cw.name || "特殊武器";
+    return { id: "art:" + skills.join("|"), n: label + (skills.length ? "（" + skills.join("・") + "）" : ""), t: type || "", sl, sk: skills.map((n) => [n, 1]), art: true, virtual: true };
+  }
+  function artiaFromId(data, id, type) {
+    if (!id || !String(id).startsWith("art:")) return null;
+    const names = String(id).slice(4).split("|").filter(Boolean);
+    return artiaItem(data, names, type);
+  }
+
+  const api = { solve, evaluate, feasible, charmSearch, artiaItem, artiaFromId, NONE };
   if (typeof module !== "undefined" && module.exports) module.exports = api;
   else root.MHSolver = api;
 })(typeof window !== "undefined" ? window : globalThis);

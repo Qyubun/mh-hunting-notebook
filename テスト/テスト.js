@@ -243,5 +243,24 @@ if (D) {
   }
 }
 
+// ---------------------------------------------------------------- 巨戟アーティア（所持登録なし・スキルは自動/指定）
+section("巨戟アーティア（特殊武器を自動で候補に入れる）");
+{
+  const r0 = S.solve(base, { skills: { 竜の力: 3 }, weaponType: "大剣" });
+  ok(!r0.ok, "アーティアなしでは 竜の力3 は組めない");
+  const r1 = S.solve(base, { skills: { 竜の力: 3 }, weaponType: "大剣", artia: {} });
+  ok(r1.ok && r1.results.every((x) => x.items.weapon.id === "art:竜の力"), "武器が自動なら アーティア（竜の力）を自動で選ぶ");
+  ok(r1.ok && r1.results[0].items.weapon.t === "大剣", "アーティアの武器種は検索の武器種");
+  const r2 = S.solve(base, { skills: { 竜の力: 3 }, weaponType: "大剣", fixed: { weapon: "art:" }, artia: { シリーズ: "竜の力" } });
+  ok(r2.ok && r2.results[0].items.weapon.id === "art:竜の力", "アーティアを固定し シリーズスキルを指定");
+  const r3 = S.solve(base, { skills: { 攻撃: 1 }, weaponType: "大剣", fixed: { weapon: "art:" }, artia: {}, noNear: true });
+  ok(r3.ok && r3.results.every((x) => x.items.weapon.id.startsWith("art:")), "アーティア固定なら武器は常にアーティア");
+  const r4 = S.solve(base, { skills: { 竜の力: 3 }, weaponType: "大剣", artia: {}, exclude: ["art:"], noNear: true });
+  ok(!r4.ok, "アーティアを除外すると使わない");
+  const a = S.artiaFromId(base, "art:竜の力");
+  ok(a && a.sk.length === 1 && a.sk[0][0] === "竜の力" && a.sl.length === 3, "ID からアーティアを作り直せる");
+  ok(S.artiaFromId(base, "w1") === null, "ほかの ID はアーティアにならない");
+}
+
 console.log(`\n結果: 成功 ${pass} / 失敗 ${fail}`);
 process.exit(fail ? 1 : 0);

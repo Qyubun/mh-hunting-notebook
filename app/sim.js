@@ -20,8 +20,11 @@
   function condOf(id) {
     const st = Store.state;
     const c = (st.simLast[id] = st.simLast[id] || {});
-    const def = { skills: [], weaponType: "", fixed: {}, exclude: [], excludeSkills: [], freeSlots: [], minDef: 0, minRes: [null, null, null, null, null], ownedOnly: true, sort: "defense" };
+    const def = { skills: [], weaponType: "", fixed: {}, exclude: [], excludeSkills: [], freeSlots: [], minDef: 0, minRes: [null, null, null, null, null], artia: {}, sort: "defense" };
     for (const [k, v] of Object.entries(def)) if (c[k] === undefined) c[k] = JSON.parse(JSON.stringify(v));
+    // 2026-12-05: 所持アーティアの登録をやめた。前に所持アーティアを固定していたら自動に戻す
+    if (c.fixed && String(c.fixed.weapon || "").startsWith("o:")) delete c.fixed.weapon;
+    delete c.ownedOnly;
     return c;
   }
 
@@ -133,21 +136,38 @@
     wType.addEventListener("change", () => {
       cond.weaponType = wType.value;
       const w = App.findItem(data, cond.fixed.weapon);
-      if (w && cond.weaponType && w.t !== cond.weaponType) delete cond.fixed.weapon;
+      if (w && !w.virtual && cond.weaponType && w.t !== cond.weaponType) delete cond.fixed.weapon;
       changed(); drawWeapon();
     });
+    // 巨戟アーティア（特殊武器）: 所持登録はせず、シリーズ/グループスキルを「自動」か「指定」で選ぶ（参考: wilds.poison-sim.com の扱い）
+    const CW = R.customWeapon || {};
+    const artLabel = CW.label || CW.name || "";
+    const artKinds = CW.skillKinds || [];
+    const isArt = () => String(cond.fixed.weapon || "").startsWith("art:");
+    if (!cond.artia) cond.artia = {};
     const weaponBtn = h("button.cond-row");
+    const artBox = h("div");
     function drawWeapon() {
-      const w = App.findItem(data, cond.fixed.weapon);
+      const w = isArt() ? null : App.findItem(data, cond.fixed.weapon);
       weaponBtn.textContent = "";
-      weaponBtn.append(h("span.lab", "武器"), h("span.val", w ? w.n : `自動（${R.customWeapon.name ? R.customWeapon.name + "を含む" : ""}全武器）`), h("span.arrow", "›"));
+      weaponBtn.append(h("span.lab", "武器"), h("span.val", isArt() ? artLabel + " " + App.slotText(App.slotsOf(data, "weapon", MHSolver.artiaItem(data, []))) : w ? w.n : `自動（${artLabel ? artLabel + "を含む" : ""}全武器）`), h("span.arrow", "›"));
+      artBox.textContent = "";
+      if (!isArt()) return;
+      for (const kind of artKinds) {
+        const v = cond.artia[kind] || "";
+        artBox.appendChild(h("button.cond-row", { onclick: () => {
+          const items = data.skills.filter((x) => x.kind === kind).map((x) => ({ value: x.n, label: x.n, sub: (data.sets[x.n] || []).map((e) => e.need + ":" + e.name).join("　"), y: x.y }));
+          App.picker(kind + "スキル", items, (n) => { if (n) cond.artia[kind] = n; else delete cond.artia[kind]; changed(); drawWeapon(); },
+            { allowNone: true, noneLabel: "自動（欲しいスキルから選ぶ）", selected: v || null });
+        } }, h("span.lab", kind + "スキル"), h("span.val" + (v ? ".set" : ""), v || "自動"), h("span.arrow", "›")));
+      }
     }
     weaponBtn.addEventListener("click", () => {
-      const items = own.weapons.map((w) => ({ value: w.id, label: w.n, sub: [w.t, w.el, App.slotText(w.sl), App.skText(w.sk)].filter(Boolean).join("　"), group: "所持している" + (R.customWeapon.name || "特殊武器"), t: w.t }))
-        .concat(data.weapons.map((w) => ({ value: w.id, label: w.n, sub: [w.t, w.a ? "攻" + w.a : "", w.el ? w.el + (w.ev || "") : "", App.slotText(App.slotsOf(data, "weapon", w)), App.skText(w.sk)].filter(Boolean).join("　"), group: w.t, t: w.t, y: w.y })))
-        .filter((x) => !cond.weaponType || x.t === cond.weaponType);
+      const art = artLabel ? [{ value: "art:", label: artLabel + " " + App.slotText(App.slotsOf(data, "weapon", MHSolver.artiaItem(data, []))), sub: artKinds.join("・") + "スキルを指定、または自動で選んで検索", group: "特殊武器" }] : [];
+      const items = art.concat(data.weapons.map((w) => ({ value: w.id, label: w.n, sub: [w.t, w.a ? "攻" + w.a : "", w.el ? w.el + (w.ev || "") : "", App.slotText(App.slotsOf(data, "weapon", w)), App.skText(w.sk)].filter(Boolean).join("　"), group: w.t, t: w.t, y: w.y })))
+        .filter((x) => !x.t || !cond.weaponType || x.t === cond.weaponType);
       App.picker("武器", items, (v) => { if (v) cond.fixed.weapon = v; else delete cond.fixed.weapon; changed(); drawWeapon(); },
-        { allowNone: true, noneLabel: "自動（全武器から探す）", selected: cond.fixed.weapon });
+        { allowNone: true, noneLabel: `自動（${artLabel ? artLabel + "を含む" : ""}全武器から探す）`, selected: isArt() ? "art:" : cond.fixed.weapon });
     });
 
     // ======================================================= 絞り込み
@@ -162,7 +182,6 @@
         ["部位の固定", fixedN ? fixedN + "部位" : "", openFixed],
         ["空きスロット", fs, openFreeSlots],
         ["防御力・耐性", stat, openStats],
-        ["対象", cond.ownedOnly ? "所持品のみ" : "全装備", openTarget],
       ];
     }
     function drawFilters() {
@@ -181,6 +200,7 @@
       }
       const add = () => {
         const items = data.armor.map((a) => ({ value: a.id, label: a.n, sub: a.p + "　" + App.skText(a.sk), group: "防具" }))
+          .concat(artLabel ? [{ value: "art:", label: artLabel + "（すべて）", sub: "自動で候補に入れない", group: "武器" }] : [])
           .concat(data.weapons.map((w) => ({ value: w.id, label: w.n, sub: w.t, group: "武器" })))
           .concat(data.charms.map((c) => ({ value: c.id, label: c.n, sub: App.skText(c.sk), group: "護石" })))
           .concat(own.charms.map((c) => ({ value: c.id, label: c.n, sub: "所持", group: "鑑定護石" })))
@@ -238,11 +258,6 @@
         h("div.res-grid", RES.map((e, i) => h("label.field", h("span", App.elTag(e), e + "耐性"), num(cond.minRes[i], (v) => (cond.minRes[i] = v))))),
       ], null, { onClose: drawAll });
     }
-    function openTarget() {
-      const seg = h("div.seg", [[true, "所持品のみ"], [false, "全装備を対象"]].map(([v, t]) =>
-        h("button", { "aria-pressed": String(cond.ownedOnly === v), onclick: (e) => { cond.ownedOnly = v; changed(); seg.querySelectorAll("button").forEach((b) => b.setAttribute("aria-pressed", String(b === e.currentTarget))); } }, t)));
-      App.sheet("対象", [seg, h("p.dim", `所持品のみ: ${R.customWeapon.name || "特殊武器"}と鑑定護石は登録したもの（所持品）だけを使う。防具・通常の武器・固定の護石・装飾品は全部持っている扱い。全装備: データにある${R.customWeapon.name || ""}武器も候補に入れる。登録済み: 鑑定護石 ${own.charms.length}個 / ${R.customWeapon.name || "特殊武器"} ${own.weapons.length}本`)], null, { onClose: drawAll });
-    }
 
     // ======================================================= マイセット
     function openMySets() {
@@ -285,7 +300,7 @@
         h("button.btn.small.link", { onclick: openMySets }, "☆ マイセット")),
       skillBox,
       h("h3", "武器条件"),
-      h("div.card", h("label.cond-row.static", h("span.lab", "武器種"), wType), weaponBtn),
+      h("div.card", h("label.cond-row.static", h("span.lab", "武器種"), wType), weaponBtn, artBox),
       h("h3", "絞り込み"),
       h("div.card", filterBox),
       h("div.card.rev", revBtn, h("p.dim", "条件を満たす構成が無いときに、どんなスキルの護石があれば組めるかを探します。")),
@@ -303,8 +318,10 @@
       return Object.assign({
         skills: Object.fromEntries(cond.skills.map((x) => [x.n, x.lv])),
         weaponType: cond.weaponType, fixed: Object.assign({}, cond.fixed), exclude: cond.exclude.slice(), excludeSkills: cond.excludeSkills.slice(),
-        freeSlots: cond.freeSlots.slice(), minDef: cond.minDef || 0, minRes: cond.minRes.slice(), ownedOnly: cond.ownedOnly,
-        ownedCharms: own.charms, ownedWeapons: own.weapons, sort: cond.sort, limit: LIMIT, timeLimitMs: 6000,
+        freeSlots: cond.freeSlots.slice(), minDef: cond.minDef || 0, minRes: cond.minRes.slice(),
+        // 武器が自動なら巨戟アーティアも候補（スキルは自動）。巨戟アーティアを選んだら指定したスキルを使う
+        artia: artLabel ? (isArt() ? Object.assign({}, cond.artia) : {}) : null,
+        ownedCharms: own.charms, ownedWeapons: [], sort: cond.sort, limit: LIMIT, timeLimitMs: 6000,
       }, extra || {});
     }
     function run() {
@@ -357,7 +374,7 @@
     function guide() {
       const steps = [
         ["欲しいスキルを選ぶ", "種別ごとの「＋追加」から選びます。続けて何個でも選べ、Lv は −＋ で変えられます。よく使う組み合わせは「マイセット」に保存できます。"],
-        ["武器種を選ぶ", `武器は「自動」なら${R.customWeapon.name ? R.customWeapon.name + "を含む" : ""}全武器から合うものを探します。決まった武器があれば指定します。`],
+        ["武器種を選ぶ", `武器は「自動」なら${artLabel ? artLabel + "を含む" : ""}全武器から合うものを探します。` + (artLabel ? `${artLabel}を選ぶと、${artKinds.join("・")}スキルを「自動」（欲しいスキルから選ぶ）か「指定」で決められます。` : "") + "決まった武器があれば指定します。"],
         ["必要なら絞り込む", "使わない装備や付けたくないスキルの除外、部位の固定、空けておくスロット、防御力・耐性の下限を指定できます。"],
         ["検索する", `条件を満たす組み合わせを、選んだ順（既定は防御力の高い順）に最大${LIMIT}件表示します。鑑定護石は「所持品」で登録すると検索に使われます。`],
       ];

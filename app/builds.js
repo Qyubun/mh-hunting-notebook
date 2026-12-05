@@ -113,8 +113,8 @@
     function pickItem(k) {
       let items = [], filters = null;
       if (k === "weapon") {
-        const own = App.ownedForSolver(data).weapons;
-        items = own.map((w) => ({ value: w.id, label: w.n, sub: [w.t, w.el, App.slotText(w.sl), App.skText(w.sk)].filter(Boolean).join("　"), group: "所持している" + (R.customWeapon.name || "特殊武器"), search: w.t }))
+        // 巨戟アーティアはスキルなしで選べる（スキル付きはシミュの結果から保存する）
+        items = (R.customWeapon.name ? [MHSolver.artiaItem(data, [])].map((w) => ({ value: w.id, label: w.n, sub: App.slotText(App.slotsOf(data, "weapon", w)), group: "特殊武器" })) : [])
           .concat(data.weapons.map((w) => ({ value: w.id, label: w.n, sub: [w.t, w.a ? "攻" + w.a : "", w.el ? w.el + (w.ev || "") : "", App.slotText(w.sl), App.skText(w.sk)].filter(Boolean).join("　"), group: w.t, search: w.t })));
         filters = R.weaponTypes.map((t) => ({ label: t, test: (it) => it.search === t }));
       } else if (k === "charm") {

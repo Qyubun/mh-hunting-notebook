@@ -263,6 +263,9 @@
   });
 
   // 起動したとき（# なし）はホーム画面から。前回の画面へはホームの「最近使った機能」から戻る（2026-12-05 変更）
+  // URL に前回の画面（#zukan など）が残っていても、開いた最初は必ずホームにする（2026-12-05 ユーザー指定）
+  if (location.hash && location.hash !== "#home") history.replaceState(null, "", location.pathname + location.search);
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
   document.getElementById("brand-mark").replaceWith(App.emblem("brand-mark"));
   render();
 })();

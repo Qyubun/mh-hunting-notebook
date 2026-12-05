@@ -275,6 +275,7 @@ def build_series(s):
                          "slots": [int(x) for x in split_list(R.get("特殊武器のスロット")) if str(x).strip().isdigit()]},
         "weaponTypes": split_list(R.get("武器種")),
         "elements": split_list(R.get("属性")),
+        "lbMark": nf(R.get("限界突破の記号")),  # 限界突破後の防具を「防具名＋記号」の別装備として出す（無ければ作らない）
     }
     skills = []
     for r in table(wb, "スキル", "スキル名"):
@@ -323,6 +324,13 @@ def build_series(s):
         armor.append({"id": uid("a:", n, used), "s": tx(r.get("シリーズ")), "sx": nf(r.get("接尾辞")), "p": p, "n": n, "d": num(r.get("防御")),
                       "res": [num(r.get(k)) for k in ("火", "水", "雷", "氷", "龍")], "sl": parse_slots(r.get("スロット")),
                       "sk": check(parse_skills(r.get("スキル"), "防具 " + n), "防具 " + n)})
+        lbs = parse_slots(r.get("限界突破スロット"))
+        if lbs and rules["lbMark"]:
+            # 限界突破後（スロットだけ違う）。base は限界突破前の ID。シミュは前で足りるなら前を使う
+            b = armor[-1]
+            b["lbSl"] = lbs
+            armor.append(dict(b, id=b["id"] + rules["lbMark"], n=n + rules["lbMark"], sl=lbs, lb=True, base=b["id"]))
+            del armor[-1]["lbSl"]
     decos = []
     for r in table(wb, "装飾品", "装飾品名"):
         n = tx(r.get("装飾品名"))

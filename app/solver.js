@@ -16,6 +16,10 @@
  *   3. 組み上がったら、空けておくスロットを先に確保し、足りない分を装飾品で埋める（小さいスロットから。メモ化）
  *   4. 1件も無ければ、「足りない量が最小」の組み合わせを探して近い候補として返す
  *
+ * 限界突破後の防具（取り込みで「防具名＋」として作る。item.lb=true, item.base=前のID）
+ *   - 前で足りる組み合わせを優先する: 前の防具は＋の防具に負けても消さない。＋の防具を前に戻しても
+ *     成立する組み合わせは出さない（前の組み合わせとして出る）。並べ替えは「＋の数が少ない順」を先にする
+ *
  * req: {
  *   skills: {スキル名: Lv}, weaponType, fixed: {weapon|charm|頭…: id}, exclude: [id], excludeSkills: [スキル名],
  *   ownedOnly, ownedCharms, ownedWeapons,
@@ -67,7 +71,8 @@
     const slotVal = (sl) => sl.reduce((a, s) => a + s.lv, 0);
     const excluded = new Set(req.exclude || []);
     const hasExSkill = (it) => exSkills.size && (it.sk || []).some(([n]) => exSkills.has(n));
-    const usable = (it) => !excluded.has(it.id) && !hasExSkill(it);
+    const usable = (it) => !excluded.has(it.id) && !(it.base && excluded.has(it.base)) && !hasExSkill(it);
+    const armorById = new Map(data.armor.map((a) => [a.id, a]));
 
     // 並べ替え・下限に使う数値（防御・耐性）。足し算で増えるもの
     const minRes = (req.minRes || []).map((x) => (x === null || x === undefined || x === "" ? null : Number(x)));
@@ -161,6 +166,7 @@
         let dom = false;
         for (let j = 0; j < list.length && !dom; j++) {
           if (i === j || !!list[i].full !== !!list[j].full) continue;
+          if (!list[i].item.lb && list[j].item.lb) continue; // 限界突破前の防具は＋の防具では消さない（前で足りるなら前を出すため）
           let ge = true, gt = false;
           for (let k = 0; k < K; k++) {
             if (cv[j][k] < cv[i][k]) { ge = false; break; }
@@ -180,12 +186,12 @@
       keep.sort((a, b) => contrib(b) - contrib(a) || keyOf(b) - keyOf(a) || b.sv - a.sv || b.def - a.def);
       return keep;
     }
-    const positions = [
+    const positionsAll = [
       { key: "weapon", label: "武器", list: prune(weapons) },
       { key: "charm", label: "護石", list: prune(charms) },
       ...R.parts.map((p, i) => ({ key: p, label: p, list: prune(i === 0 ? partLists[i].concat(fullBody) : partLists[i]) })),
     ];
-    for (const pos of positions) if (!pos.list.length) return { ok: false, error: `${pos.label}の候補がありません（固定・除外を確認してください）`, results: [] };
+    for (const pos of positionsAll) if (!pos.list.length) return { ok: false, error: `${pos.label}の候補がありません（固定・除外を確認してください）`, results: [] };
 
     // ---------- 装飾品 ----------
     const decosBySkill = targets.map(() => []);
@@ -223,15 +229,21 @@
       for (const s of slots) if (o[s.type] !== undefined) o[s.type] += cap[s.type][Math.min(s.lv, R.slotMax)];
       return o;
     };
-    for (const pos of positions) for (const c of pos.list) c.cap = slotCap(c.slots);
+    for (const pos of positionsAll) for (const c of pos.list) c.cap = slotCap(c.slots);
+    // 限界突破前だけの候補（まずこれで探し、件数が足りないときだけ＋の防具も入れて探す）
+    const positionsBase = positionsAll.map((p) => Object.assign({}, p, { list: p.list.filter((c) => !c.item.lb) }));
+    const hasLb = positionsAll.some((p, i) => p.list.length !== positionsBase[i].list.length);
 
     // ---------- 残りの部位で得られる最大値（打ち切り用） ----------
-    const P = positions.length;
+    const P = positionsAll.length;
+    let positions, sufVec, sufCap, sufDef, sufSv, sufKey, sufRes;
+    function usePositions(pp) {
+    positions = pp;
     const maxOf = (i, f) => Math.max(...positions[i].list.map(f));
-    const sufVec = Array.from({ length: P + 1 }, () => new Array(K).fill(0));
-    const sufCap = Array.from({ length: P + 1 }, () => Object.fromEntries(types.map((t) => [t, 0])));
-    const sufDef = new Array(P + 1).fill(0), sufSv = new Array(P + 1).fill(0), sufKey = new Array(P + 1).fill(0);
-    const sufRes = Array.from({ length: P + 1 }, () => [0, 0, 0, 0, 0]);
+    sufVec = Array.from({ length: P + 1 }, () => new Array(K).fill(0));
+    sufCap = Array.from({ length: P + 1 }, () => Object.fromEntries(types.map((t) => [t, 0])));
+    sufDef = new Array(P + 1).fill(0); sufSv = new Array(P + 1).fill(0); sufKey = new Array(P + 1).fill(0);
+    sufRes = Array.from({ length: P + 1 }, () => [0, 0, 0, 0, 0]);
     for (let i = P - 1; i >= 0; i--) {
       for (let k = 0; k < K; k++) sufVec[i][k] = sufVec[i + 1][k] + maxOf(i, (c) => c.vec[k]);
       for (const t of types) sufCap[i][t] = sufCap[i + 1][t] + maxOf(i, (c) => c.cap[t]);
@@ -239,6 +251,7 @@
       sufSv[i] = sufSv[i + 1] + maxOf(i, (c) => c.sv);
       sufKey[i] = sufKey[i + 1] + maxOf(i, keyOf);
       for (let r = 0; r < 5; r++) sufRes[i][r] = sufRes[i + 1][r] + maxOf(i, (c) => c.res[r]);
+    }
     }
     // 全身防具を選んだら残りの防具部位は空になる。上の上限は全身防具の値も含むので、打ち切りは安全側
 
@@ -307,6 +320,7 @@
     function worst() { return results.length < limit ? null : results[results.length - 1]; }
     function better(a, b) { // a が b より良いか
       if (a.unmet !== b.unmet) return a.unmet < b.unmet;
+      if (a.lbN !== b.lbN) return a.lbN < b.lbN; // 限界突破前で足りる構成を先に
       if (sortKey === "extra" && a.extra !== b.extra) return a.extra > b.extra;
       if (additiveSort && a.key !== b.key) return a.key > b.key;
       if (a.free !== b.free) return a.free > b.free;
@@ -360,7 +374,7 @@
         const w = worst();
         if (relaxed && w && lb > w.unmet) return;
         // 並べ替えの基準が、上位 limit 件の最下位を超えられないなら打ち切り（不足0の候補どうしのとき）
-        if (!relaxed && w && !w.unmet) {
+        if (!relaxed && w && !w.unmet && !w.lbN) {
           if (additiveSort && st.key + sufKey[j] < w.key) return;
           if (sortKey === "slots" && st.sv + sufSv[j] < w.free) return;
         }
@@ -395,9 +409,24 @@
         if (!r) return;
         const unmet = r.unmet + fixedUnmet;
         if (!relaxed && unmet) return;
+        // 限界突破後の防具を前に戻しても同じだけ満たせるなら、この組み合わせは出さない（前の方で出る）
+        let lbN = 0;
+        for (let x = 0; x < chosen.length; x++) {
+          const c = chosen[x];
+          if (!c.item.lb) continue;
+          lbN++;
+          const b = armorById.get(c.item.base);
+          if (!b) continue;
+          const sl2 = [];
+          chosen.forEach((o, y) => (y === x ? aSlots(b) : o.slots).forEach((s) => sl2.push(s)));
+          const rs2 = reserve(sl2);
+          if (!rs2) continue;
+          const r2 = decoSolve(dd, rs2.rest, relaxed);
+          if (r2 && r2.unmet + fixedUnmet <= unmet) return;
+        }
         const total = slotVal(slots);
         const waste = cur.reduce((s, x, k) => s + Math.max(0, x - need[k]), 0);
-        const cand = { items: chosen.slice(), picks: r.picks, unmet, free: total - r.used, waste, def: st.def, key: st.key, extra: 0 };
+        const cand = { items: chosen.slice(), picks: r.picks, unmet, free: total - r.used, waste, def: st.def, key: st.key, extra: 0, lbN };
         if (sortKey === "extra") cand.extra = extraCount(chosen, r.picks);
         const w = worst();
         if (!w || better(cand, w)) push(cand);
@@ -421,15 +450,18 @@
     }
 
     let mode = "ok";
-    if (!req.forceNear) run(false);
-    if (!results.length && !req.noNear) { memo.clear(); truncated = false; done = false; run(true); mode = "near"; }
+    if (!req.forceNear) {
+      usePositions(positionsBase); run(false);
+      if (hasLb && results.length < limit && !done && !truncated) { usePositions(positionsAll); run(false); }
+    }
+    if (!results.length && !req.noNear) { memo.clear(); truncated = false; done = false; usePositions(positionsAll); run(true); mode = "near"; }
 
     return {
       ok: mode === "ok" && results.length > 0,
       mode,
       warnings,
       results: results.map((r) => describe(data, r, targets)),
-      stats: { nodes, ms: Date.now() - t0, truncated, candidates: Object.fromEntries(positions.map((p) => [p.label, p.list.length])) },
+      stats: { nodes, ms: Date.now() - t0, truncated, candidates: Object.fromEntries(positionsAll.map((p) => [p.label, p.list.length])) },
     };
   }
 

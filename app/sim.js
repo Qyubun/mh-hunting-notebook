@@ -199,7 +199,7 @@
         });
       }
       const add = () => {
-        const items = data.armor.map((a) => ({ value: a.id, label: a.n, sub: a.p + "　" + App.skText(a.sk), group: "防具" }))
+        const items = data.armor.filter((a) => !a.lb).map((a) => ({ value: a.id, label: a.n, sub: a.p + "　" + App.skText(a.sk) + (a.lbSl ? "　（限界突破後" + (R.lbMark || "") + "も除外）" : ""), group: "防具" }))
           .concat(artLabel ? [{ value: "art:", label: artLabel + "（すべて）", sub: "自動で候補に入れない", group: "武器" }] : [])
           .concat(data.weapons.map((w) => ({ value: w.id, label: w.n, sub: w.t, group: "武器" })))
           .concat(data.charms.map((c) => ({ value: c.id, label: c.n, sub: App.skText(c.sk), group: "護石" })))
@@ -373,6 +373,10 @@
         return;
       }
       resList.appendChild(h("p.dim", `${res.results.length}件（${res.stats.ms}ms・${res.stats.nodes}通りを確認）。他に完全に負けている装備は候補から外しています。`));
+      // 限界突破後の防具（名前の後ろに記号）は、限界突破前で足りないときだけ使う
+      const mark = R.lbMark;
+      if (mark && res.results.some((r) => Object.values(r.items).some((it) => it && it.lb)))
+        resList.appendChild(h("div.notice", `「${mark}」の付いた防具は限界突破後の装備です（限界突破前ではスロットが足りない構成だけに使っています。限界突破前で組める構成が先に並びます）`));
       res.results.slice(0, showN).forEach((r, i) => resList.appendChild(resultCard(r, i, res.ok)));
       if (res.results.length > showN) resList.appendChild(h("button.btn.block", { onclick: () => { showN += 50; drawResults(); } }, `もっと見る（残り ${res.results.length - showN}件）`));
     }

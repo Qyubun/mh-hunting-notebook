@@ -14,7 +14,7 @@
     if (byData[data.id]) return byData[data.id];
     const m = new Map();
     const add = (kind, it) => (it.sk || []).forEach(([n, lv]) => { if (!m.has(n)) m.set(n, []); m.get(n).push({ kind, it, lv }); });
-    data.armor.forEach((x) => add("armor", x));
+    data.armor.forEach((x) => !x.lb && add("armor", x)); // 限界突破後（＋）は前と同じスキルなので数えない
     data.weapons.forEach((x) => add("weapon", x));
     data.decos.forEach((x) => add("deco", x));
     data.charms.forEach((x) => add("charm", x));
@@ -67,12 +67,17 @@
     if (it.virtual) rows.push("種類", "特殊武器（所持登録なし。シミュレーターが自動で候補に入れる）", "付くスキル", (R.customWeapon.skillKinds || []).join("・") + "スキルが1つずつ（1つで防具1部位ぶん）", "武器種", it.t || "どの武器種でも");
     else if (kind === "w") rows.push("武器種", it.t, "攻撃力", it.a || "未確認", "属性", it.el ? it.el + (it.ev ? " " + it.ev : "") : "なし", "会心率", it.cr || "0%", "レア度", it.r || "未確認", "アーティア", it.art ? "はい" : null);
     if (kind === "a") rows.push("シリーズ", it.s, "部位", it.p, "防御", it.d, "耐性", RES.map((e, i) => e + " " + ((it.res || [])[i] || 0)).join("　"));
+    if (kind === "a" && it.lb) rows.push("限界突破", "限界突破後の装備（スロットだけ前と違う）");
+    // 限界突破でスロットが変わる防具は、前と後の両方を出す
+    const lbBase = kind === "a" && it.lb ? App.findItem(data, it.base) : null;
+    const lbSl = kind === "a" ? (it.lb ? (lbBase && lbBase.sl) : it.lbSl) : null;
     if (kind === "d") rows.push("Lv", it.lv, "装着先", it.type + "スロット");
     if (kind === "c" || kind === "o") rows.push("レア度", it.r || "未確認");
     const slots = kind === "d" ? [] : App.slotsOf(data, kind === "w" ? "weapon" : kind === "a" ? "頭" : "charm", it);
     App.sheet(it.n, [
       App.kv(rows),
-      slots.length ? [h("div.group-label", "スロット"), h("div.slot-line", slots.map((sl) => h("span.slot" + (sl.type === "武器" ? ".w" : sl.type === "防具" ? ".a" : ""), h("span.lv", "①②③④"[sl.lv - 1]))))] : null,
+      slots.length || lbSl ? [h("div.group-label", lbSl ? (it.lb ? "スロット（限界突破後）" : "スロット（限界突破前）") : "スロット"), slots.length ? h("div.slot-line", slots.map((sl) => h("span.slot" + (sl.type === "武器" ? ".w" : sl.type === "防具" ? ".a" : ""), h("span.lv", "①②③④"[sl.lv - 1])))) : h("p.dim", "なし")] : null,
+      lbSl ? [h("div.group-label", it.lb ? "スロット（限界突破前）" : "スロット（限界突破後" + (R.lbMark ? "＝" + it.n + R.lbMark : "") + "）"), lbSl.length ? h("div.slot-line", lbSl.map((lv) => h("span.slot.a", h("span.lv", "①②③④"[lv - 1])))) : h("p.dim", "なし")] : null,
       h("div.group-label", "スキル"),
       (it.sk || []).length ? h("div.chips", it.sk.map(([n, lv]) => h("button.chip", { onclick: () => App.skillDetail(data, n, opts) }, n + " Lv" + lv))) : h("p.dim", "なし"),
     ]);
@@ -122,8 +127,8 @@
         .map((x) => ({ it: x, title: x.n, tags: [x.kind + "スキル", x.cat, x.max ? "最大Lv" + x.max : ""], sub: x.desc || "", open: () => App.skillDetail(data, x.n) }));
       if (u.tab === "weapon") return data.weapons.filter((x) => (!u.wt || x.t === u.wt) && m(x.n + " " + (x.y || "") + " " + x.t + " " + skx(x)))
         .map((x) => ({ it: x, title: x.n, tags: [x.t, x.r ? "レア" + x.r : "", x.art ? R.customWeapon.name : ""], sub: [x.a ? "攻撃" + x.a : "", x.el ? x.el + (x.ev || "") : "", x.cr ? "会心" + x.cr : "", App.slotText(App.slotsOf(data, "weapon", x)), App.skText(x.sk)].filter(Boolean).join("　"), open: () => App.itemDetail(data, x) }));
-      if (u.tab === "armor") return data.armor.filter((x) => (!u.part || x.p === u.part) && m(x.n + " " + (x.y || "") + " " + x.s + " " + skx(x)))
-        .map((x) => ({ it: x, title: x.n, tags: [x.p, x.s], sub: ["防御" + x.d, RES.map((e, i) => e + ((x.res || [])[i] || 0)).join(" "), App.slotText(x.sl), App.skText(x.sk)].join("　"), open: () => App.itemDetail(data, x) }));
+      if (u.tab === "armor") return data.armor.filter((x) => !x.lb && (!u.part || x.p === u.part) && m(x.n + " " + (x.y || "") + " " + x.s + " " + skx(x)))
+        .map((x) => ({ it: x, title: x.n, tags: [x.p, x.s, x.lbSl ? "限界突破あり" : ""], sub: ["防御" + x.d, RES.map((e, i) => e + ((x.res || [])[i] || 0)).join(" "), (x.lbSl ? "前 " : "") + (App.slotText(x.sl) || "スロットなし"), x.lbSl ? "後" + (R.lbMark || "") + " " + App.slotText(x.lbSl) : "", App.skText(x.sk)].filter(Boolean).join("　"), open: () => App.itemDetail(data, x) }));
       if (u.tab === "deco") return data.decos.filter((x) => (!u.dtype || x.type === u.dtype) && (!u.dlv || x.lv === u.dlv) && m(x.n + " " + (x.y || "") + " " + skx(x)))
         .map((x) => ({ it: x, title: x.n, tags: [x.type + "用", "Lv" + x.lv], sub: App.skText(x.sk), open: () => App.itemDetail(data, x) }));
       return data.charms.filter((x) => m(x.n + " " + (x.y || "") + " " + skx(x)))

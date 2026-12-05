@@ -265,5 +265,25 @@ section("巨戟アーティア（特殊武器を自動で候補に入れる）")
   ok(S.artiaFromId(base, "w1") === null, "ほかの ID はアーティアにならない");
 }
 
+// ---------------------------------------------------------------- 限界突破後の防具（「防具名＋」。前で足りるなら前を出す）
+section("限界突破（＋の防具）");
+{
+  const lbData = Object.assign({}, base, { armor: base.armor.concat([{ id: "b2+", p: "胴", n: "胴B+", d: 9, sl: [3, 3], sk: [], lb: true, base: "b2" }]) });
+  const hasLb = (x) => Object.values(x.items).some((it) => it && it.lb);
+  const r1 = S.solve(base, { skills: { 弱点特効: 4 }, weaponType: "大剣", noNear: true });
+  ok(!r1.ok, "限界突破なしでは 弱点特効4 は組めない");
+  const r2 = S.solve(lbData, { skills: { 弱点特効: 4 }, weaponType: "大剣", noNear: true });
+  ok(r2.ok && r2.results.every((x) => x.items["胴"] && x.items["胴"].id === "b2+"), "限界突破が必要なときは 胴B+ を使う");
+  const r3 = S.solve(lbData, { skills: { 攻撃: 4 }, weaponType: "大剣", limit: 50, noNear: true });
+  ok(r3.ok && !r3.results.some(hasLb), "防具スロットが要らないときは＋を出さない");
+  const r4 = S.solve(lbData, { skills: { 体術: 3 }, weaponType: "大剣", limit: 50, noNear: true });
+  ok(r4.ok && !r4.results.some(hasLb), "限界突破前で足りるなら＋の構成は出さない（体術3）");
+  const r5 = S.solve(lbData, { skills: { 弱点特効: 3 }, weaponType: "大剣", limit: 50, noNear: true });
+  const firstLb = r5.results.findIndex(hasLb);
+  ok(r5.ok && r5.results.some(hasLb) && firstLb > 0 && r5.results.slice(firstLb).every(hasLb), "前だけの構成が先、＋が必要な構成は後に並ぶ");
+  const r6 = S.solve(lbData, { skills: { 弱点特効: 4 }, weaponType: "大剣", exclude: ["b2"], noNear: true });
+  ok(!r6.ok, "限界突破前の防具を除外すると＋の方も使わない");
+}
+
 console.log(`\n結果: 成功 ${pass} / 失敗 ${fail}`);
 process.exit(fail ? 1 : 0);

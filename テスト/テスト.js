@@ -285,5 +285,49 @@ section("限界突破（＋の防具）");
   ok(!r6.ok, "限界突破前の防具を除外すると＋の方も使わない");
 }
 
+// ---------------------------------------------------------------- 線形計画（LP）での枝刈り（2026-12-06 追加）
+section("LP での枝刈り（使っても使わなくても答えが同じか）");
+{
+  // lpMin 単体: min x+y, x+2y ≧ 4, 3x+y ≧ 6 → x=1.6, y=1.2, 2.8
+  const v = S._lpMin(2, [{ a: Float64Array.from([1, 2]), s: 1, b: 4 }, { a: Float64Array.from([3, 1]), s: 1, b: 6 }], Float64Array.from([1, 1]));
+  ok(Math.abs(v - 2.8) < 1e-6, "LP の最小値 2.8 を出す（実際 " + v + "）");
+  const inf = S._lpMin(1, [{ a: Float64Array.from([1]), s: -1, b: 1 }, { a: Float64Array.from([1]), s: 1, b: 2 }], Float64Array.from([0]));
+  ok(inf === Infinity, "実行不可能（x≦1 かつ x≧2）を見分ける");
+  const sig = (r) => r.results.map((x) => Object.values(x.items).map((it) => it.id).join("|") + "/" + x.freeSlots.length).join(",");
+  let same = 0, n = 0;
+  for (let i = 0; i < 150; i++) {
+    const d = randData();
+    d.armor.push({ id: "全身" + i, p: "全身", n: "全身", d: rnd(12), sl: [], sk: [["C", rnd(3)], ["A", rnd(2)]] });
+    const target = {};
+    for (const s of d.skills) if (Math.random() < 0.5) target[s.n] = 1 + rnd(s.max);
+    if (!Object.keys(target).length) target.C = 2;
+    const q = { skills: target, weaponType: "大剣", limit: 50, sort: ["slots", "defense"][i % 2] };
+    if (i % 3 === 0) q.freeSlots = [{ type: "防具", lv: 1 + rnd(2), n: 1 }];
+    if (i % 4 === 0) q.minDef = rnd(8);
+    const a = S.solve(d, Object.assign({ lp: false }, q)), b = S.solve(d, Object.assign({ lpDepth: 99 }, q));
+    n++;
+    const unA = a.results[0] ? a.results[0].unmetPoints : -1, unB = b.results[0] ? b.results[0].unmetPoints : -1;
+    if (a.ok === b.ok && (a.ok ? sig(a) === sig(b) : unA === unB)) same++;
+    else console.log("  LP 不一致", JSON.stringify(q), a.ok, b.ok, unA, unB);
+  }
+  ok(same === n, `全身防具・空けるスロット・防御下限つき ${n}件中 ${same} 件一致`);
+  if (D) {
+    for (const c of [{ skills: { 弱点特効: 5, 挑戦者: 5, 攻撃: 3 }, weaponType: "大剣", artia: {} }, { skills: { 体術: 5, 回避性能: 5, 回避距離UP: 3 }, weaponType: "双剣", sort: "defense" }, { skills: { 攻撃: 5, 見切り: 3 }, weaponType: "弓", freeSlots: [{ type: "防具", lv: 3, n: 2 }], minDef: 300 }]) {
+      const a = S.solve(D, Object.assign({ lp: false, limit: 50, timeLimitMs: 30000 }, c)), b = S.solve(D, Object.assign({ limit: 50 }, c));
+      ok(a.ok === b.ok && sig(a) === sig(b), `実データ ${JSON.stringify(c.skills)}: LP あり/なしで同じ50件（${a.stats.ms}ms → ${b.stats.ms}ms）`);
+    }
+    // 組めない条件: いちばん近い候補の「足りない量」が LP なしで時間をかけた場合と同じ
+    const c = { skills: { 弱点特効: 5, 見切り: 5, 超会心: 5, 攻撃: 5, 挑戦者: 5 }, weaponType: "太刀", artia: {} };
+    const a = S.solve(D, Object.assign({ lp: false, timeLimitMs: 60000 }, c)), b = S.solve(D, c);
+    ok(!b.ok && a.results[0].unmetPoints === b.results[0].unmetPoints, `組めない条件の近い候補: 足りない量 ${b.results[0].unmetPoints}（LP なし ${a.results[0].unmetPoints}）・${b.stats.ms}ms`);
+    ok(b.stats.ms < 1000, "組めない条件でも1秒以内に答える");
+    // 「追加できるスキル」の判定（同じデータで何度も呼ぶ）: 事前整理を使い回して速い
+    const t = Date.now();
+    for (const s of D.skills.slice(0, 50)) S.feasible(D, { skills: Object.assign({}, c.skills, { [s.n]: 1 }), weaponType: "太刀", artia: {} }, 500);
+    const ms = Date.now() - t;
+    ok(ms < 1500, `追加できるスキルの判定 50回で ${ms}ms`);
+  }
+}
+
 console.log(`\n結果: 成功 ${pass} / 失敗 ${fail}`);
 process.exit(fail ? 1 : 0);

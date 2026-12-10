@@ -1,7 +1,7 @@
 /* 新作情報（自動収集分）。取り込み\新作情報_追加.py が書く。手で直すときは JSON の形を崩さない */
 window.MHDATA = window.MHDATA || {};
 window.MHDATA.newsAuto = {
- "checked": "2026-12-10 17:42",
+ "checked": "2026-12-10 18:12",
  "items": [
   {
    "d": "2026-12-23",

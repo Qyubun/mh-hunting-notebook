@@ -1,7 +1,7 @@
 /* 新作情報（自動収集分）。取り込み\新作情報_追加.py が書く。手で直すときは JSON の形を崩さない */
 window.MHDATA = window.MHDATA || {};
 window.MHDATA.newsAuto = {
- "checked": "2026-12-23 18:12",
+ "checked": "2026-12-24 00:12",
  "items": [
   {
    "d": "2027-01-22",
@@ -14,6 +14,16 @@ window.MHDATA.newsAuto = {
    "found": "2026-12-23 18:12"
   },
   {
+   "d": "2026-12-29",
+   "title": "モンスターハンターライズ",
+   "kind": "その他",
+   "t": "Netflix版モバイル（iOS/Android）が2026年12月29日でNetflixゲームでの提供を終了する予定と報じられた。終了の理由は明らかになっていない。",
+   "src": "https://www.pocketgamer.com/monster-hunter-rise-netflix/leaving-netflix-games/",
+   "srcName": "Pocket Gamer",
+   "conf": "報道",
+   "found": "2026-12-24 00:12"
+  },
+  {
    "d": "2026-12-25",
    "title": "モンスターハンターアウトランダーズ",
    "kind": "アップデート",
@@ -22,6 +32,26 @@ window.MHDATA.newsAuto = {
    "srcName": "4Gamer.net",
    "conf": "報道",
    "found": "2026-12-19 07:08"
+  },
+  {
+   "d": "2026-12-24",
+   "title": "モンスターハンターワイルズ",
+   "kind": "配信番組",
+   "t": "「カプコンTV!!」年末拡大版を2026年12月24日19時からYouTubeで配信予定。ロックマン新作などが中心で、Nintendo Switch 2版『ワイルズ』での視聴者とのマルチプレイも実施予定。",
+   "src": "https://prtimes.com/main/html/rd/p/000006252.000013450.html",
+   "srcName": "カプコン プレスリリース（PR TIMES）",
+   "conf": "公式",
+   "found": "2026-12-24 00:12"
+  },
+  {
+   "d": "2026-12-23",
+   "title": "モンスターハンターシリーズ",
+   "kind": "配信番組",
+   "t": "ラジオ番組「モンハン部のラジオ -ゆるふわ集会所-」年末スペシャルを2026年12月23日19時から配信（事前収録）。秋葉原のモンハン酒場から、2026年のシリーズの出来事を振り返る内容。YouTube・Spotify・Amazon Music。",
+   "src": "https://prtimes.com/main/html/rd/p/000006256.000013450.html",
+   "srcName": "カプコン プレスリリース（PR TIMES）",
+   "conf": "公式",
+   "found": "2026-12-24 00:12"
   },
   {
    "d": "2026-12-23",

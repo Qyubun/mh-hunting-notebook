@@ -1,7 +1,7 @@
 /* 新作情報（自動収集分）。取り込み\新作情報_追加.py が書く。手で直すときは JSON の形を崩さない */
 window.MHDATA = window.MHDATA || {};
 window.MHDATA.newsAuto = {
- "checked": "2026-12-27 00:11",
+ "checked": "2026-12-27 06:12",
  "items": [
   {
    "title": "モンスターハンターアウトランダーズ",
@@ -52,6 +52,16 @@ window.MHDATA.newsAuto = {
    "srcName": "インサイド",
    "conf": "報道",
    "found": "2026-12-23 18:12"
+  },
+  {
+   "d": "2027-01-01",
+   "title": "モンスターハンターアウトランダーズ",
+   "kind": "イベント",
+   "t": "姿を変えたオリジナル古龍「輝き伏せるルガ・エアルダ」の討伐に、2027年1月1日〜2月18日に挑戦できる予定。iOS/Android。",
+   "src": "https://news.denfaminicogamer.jp/news/2612182i",
+   "srcName": "電ファミニコゲーマー",
+   "conf": "報道",
+   "found": "2026-12-27 06:12"
   },
   {
    "d": "2026-12-29",
